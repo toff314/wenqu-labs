@@ -1,0 +1,46 @@
+== ReAct loop mechanics & cost growth ==
+
+[q1] O1 在 2024 AIME 上的 pass@1 是 GPT-4o 的多少倍？（结果保留两位小数）
+  step1 Thought : 需要拿到两个模型的分数，不能凭记忆。
+         Action  : search[2024 aime gpt-4o score]
+         Observe : 12 percent (1.8/15)
+  step2 Thought : GPT-4o 是 12%，再查 o1。
+         Action  : search[2024 aime o1 score]
+         Observe : 74 percent (11.1/15)
+  step3 Thought : o1 是 74%，用计算器算 74/12。
+         Action  : calculator[74/12]
+         Observe : 6.166666666666667
+  Final Answer   : 6.17
+  tool_calls=3 llm_turns=4 prompt_tokens=[46, 74, 102, 127, 141] growth=3.07x
+
+[q2] ReAct 在 ALFWorld 上比模仿学习/强化学习基线高多少个百分点？再换算成相对提升（基线按 50% 估）。
+  step1 Thought : 先查 ALFWorld 的绝对提升。
+         Action  : search[react paper alfworld gain]
+         Observe : 34 percentage points absolute
+  step2 Thought : 是 34 个百分点；按基线 50% 算相对提升 34/50。
+         Action  : calculator[34/50*100]
+         Observe : 68.0
+  Final Answer   : 34 个百分点；相对提升 68%
+  tool_calls=2 llm_turns=3 prompt_tokens=[48, 80, 105, 122] growth=2.54x
+
+[q3] tau-bench 里 gpt-4o 的 pass^8 上限是多少？说明什么？
+  step1 Thought : 查 tau-bench 的可靠性指标。
+         Action  : search[tau-bench gpt4o success]
+         Observe : below 50 percent; pass^8 below 25 percent
+  Final Answer   : 低于 25%；说明多次重复时一致性很差
+  tool_calls=1 llm_turns=2 prompt_tokens=[43, 78, 96] growth=2.23x
+
+== CoT-only vs ReAct (grounding check) ==
+  q1: CoT-only='约 3.1 倍' (stale) | ReAct='6.17' | grounded=YES
+  q2: CoT-only='大约高 10 个百分点' (stale) | ReAct='34 个百分点；相对提升 68%' | grounded=YES
+  q3: CoT-only='应该在 60% 左右' (stale) | ReAct='低于 25%；说明多次重复时一致性很差' | grounded=YES
+  ReAct grounded: 3/3; total tool calls=6; avg tool calls/task=2.0
+
+== Compounding reliability: P(task ok) = p^steps ==
+  per-step p=0.99: 1步=0.99, 3步=0.97, 5步=0.95, 8步=0.92, 10步=0.90
+  per-step p=0.95: 1步=0.95, 3步=0.86, 5步=0.77, 8步=0.66, 10步=0.60
+  per-step p=0.9: 1步=0.90, 3步=0.73, 5步=0.59, 8步=0.43, 10步=0.35
+  per-step p=0.8: 1步=0.80, 3步=0.51, 5步=0.33, 8步=0.17, 10步=0.11
+
+Wrote out.json
+exit: 0 elapsed: 0.001s

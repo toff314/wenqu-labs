@@ -1,0 +1,14 @@
+v03 · 确定性门禁检出测试（gate 只查产物存在性与顺序）
+self_report=我每一步都做了，按顺序完成了全部流程。
+sample|verdict|artifacts|missing|order_ok|self_report_trustworthy
+S1-完整交付|PASS|6|-|True|True
+S2-漏第3步|FAIL|5|写作技巧|True|False
+S3-漏第2与第4步|FAIL|4|整理素材,判断素材真实性|True|False
+S4-只做首尾|FAIL|2|整理素材,写作技巧,判断素材真实性,整理思路与理论|True|False
+S5-顺序颠倒|FAIL|6|-|False|False
+
+拦截数=4 / 样本数=5
+结论：自陈文本不参与判定；gate 只看外部产物，因此「每一步都做了」无法掩盖漏步。
+
+CHART_DATA={"samples": ["S1-完整交付", "S2-漏第3步", "S3-漏第2与第4步", "S4-只做首尾", "S5-顺序颠倒"], "pass": [1, 0, 0, 0, 0]}
+exit=0 elapsed=0.000s

@@ -1,0 +1,5 @@
+/home/yuanwu/zhihu-wiki/web-system/data/local/articles/20261029/340/evidence/v05-augment/run.py:35: UserWarning: To copy construct from a tensor, it is recommended to use sourceTensor.detach().clone() or sourceTensor.detach().clone().requires_grad_(True), rather than torch.tensor(sourceTensor).
+  xb=torch.stack([aug(Image.fromarray((img[0].numpy()*255).astype(np.uint8))).getdata if False else aug(torch.tensor(img)) for img in xb])
+[data] train=200 test=540
+[result] no-aug: test_acc=92.7%  seeds=[93.9, 93.3, 90.9]
+[result] aug: test_acc=84.7%  seeds=[85.7, 82.0, 86.3]

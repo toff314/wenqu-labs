@@ -1,0 +1,36 @@
+python=3.12.12+
+docs=6 queries=2
+
+[corpus]
+  d1: automobile motor temperature gauge rises when powerplant is hot radiator cooling
+  d2: car wash soap wax vacuum interior detailing
+  d3: engine oil change filter maintenance schedule
+  d4: bicycle chain repair tire pressure
+  d5: how to cool down a car engine when the temperature warning light comes on
+  d6: auto mechanic diagnosis overheating cooling system thermostat
+
+[query] 'car engine overheating'
+doc  overlap     tfidf      bm25  text
+d6         1    0.2992    0.8327  auto mechanic diagnosis overheating cooling system thermos
+d5         2    0.1675    0.7466  how to cool down a car engine when the temperature warning
+d3         1    0.1225    0.5388  engine oil change filter maintenance schedule
+d2         1    0.1125    0.5105  car wash soap wax vacuum interior detailing
+d1         0    0.0000    0.0000  automobile motor temperature gauge rises when powerplant i
+d4         0    0.0000    0.0000  bicycle chain repair tire pressure
+  -> tf-idf top: d6 | BM25 top: d6
+
+[query] 'car wash'
+doc  overlap     tfidf      bm25  text
+d2         2    0.4645    1.3432  car wash soap wax vacuum interior detailing
+d5         1    0.0945    0.3733  how to cool down a car engine when the temperature warning
+d1         0    0.0000    0.0000  automobile motor temperature gauge rises when powerplant i
+d3         0    0.0000    0.0000  engine oil change filter maintenance schedule
+d4         0    0.0000    0.0000  bicycle chain repair tire pressure
+d6         0    0.0000    0.0000  auto mechanic diagnosis overheating cooling system thermos
+  -> tf-idf top: d2 | BM25 top: d2
+
+[conclusion]
+q='car engine overheating': d1 是同义改写（automobile/motor/powerplant/radiator），
+与查询零词项重叠，稀疏打分给它 0；d2 只因含 'car' 就被排到前面。
+q='car wash': 词项完全命中，BM25 正确把 d2 排第一。
+exit_code=0

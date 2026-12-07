@@ -1,0 +1,22 @@
+
+=== lab-03 A: exec 替换 shell（无 fork） ===
+CMD: bash -c exec python3 /home/yuanwu/zhihu-wiki/web-system/data/local/articles/20261202/520/labs/app.py
+[app 2473727] started pid=2473727 ppid=2473725
+[driver] kill -TERM 2473727 (only this pid, like runtime -> PID1) at t=1.00s
+[app 2473727] GOT SIGTERM -> graceful shutdown
+[app 2473727] graceful done, exit 0
+[driver] TOP exit rc=0 at t=1.21s  (graceful/quick)
+
+=== lab-03 B: trap 显式转发 SIGTERM 给子进程 ===
+CMD: bash -c python3 /home/yuanwu/zhihu-wiki/web-system/data/local/articles/20261202/520/labs/app.py & pid=$!; trap 'echo [bash] trap TERM, forwarding to $pid; kill -TERM $pid 2>/dev/null' TERM; wait $pid
+[app 2473750] started pid=2473750 ppid=2473749
+[driver] kill -TERM 2473749 (only this pid, like runtime -> PID1) at t=1.00s
+[bash] trap TERM, forwarding to 2473750
+[app 2473750] GOT SIGTERM -> graceful shutdown
+[driver] TOP exit rc=143 at t=1.00s  (graceful/quick)
+
+=== lab-03 C: trap '' TERM 忽略信号（最坏写法） ===
+CMD: bash -c python3 /home/yuanwu/zhihu-wiki/web-system/data/local/articles/20261202/520/labs/app.py & pid=$!; trap '' TERM; wait $pid
+[app 2473754] started pid=2473754 ppid=2473753
+[driver] kill -TERM 2473753 (only this pid, like runtime -> PID1) at t=1.00s
+[driver] TOP STILL ALIVE after 4.0s -> grace exhausted, SIGKILL

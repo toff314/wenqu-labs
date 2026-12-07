@@ -1,0 +1,26 @@
+python=3.12.12+ numpy=2.4.6
+
+[vectors]  a=(1,0) b=(0,1) c=(0.6,0.8) d=(-0.8,0.6); c⊥d，均为单位向量
+doc_a = [a, b, c, -c]
+doc_b = [a, b, d, -d]
+sum(doc_a)=[1. 1.]  sum(doc_b)=[1. 1.]
+pooled(doc_a)=[0.7071 0.7071]  pooled(doc_b)=[0.7071 0.7071]
+
+[query] q=c
+doc       single(pooled·q)    maxsim   avg_sim
+A                   0.9899    1.0000    0.3500
+B                   0.9899    0.8000    0.3500
+
+[query] q=d
+doc       single(pooled·q)    maxsim   avg_sim
+A                  -0.1414    0.6000   -0.0500
+B                  -0.1414    1.0000   -0.0500
+
+[conclusion]
+1) 两篇文档的词元向量和相同 -> 池化后的单向量完全相同，
+   单向量点积和平均相似度都无法区分 A/B。
+2) MaxSim 对 q=c 给 A=1.0、B=0.8；对 q=d 给 A=0.6、B=1.0，
+   排序发生翻转：它保留了“文档里是否存在一个与查询词元强匹配的词元”。
+3) 但请注意：这个实验只证明 MaxSim 的表达力更强，
+   不证明它在真实语料上一定更准——那取决于词元向量是否被训练成语境表示。
+exit_code=0

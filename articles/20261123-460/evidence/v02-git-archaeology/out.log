@@ -1,0 +1,54 @@
+== EGM git archaeology: anti-sycophancy constraints ==
+repo: /home/yuanwu/zhihu-wiki/.build/egm
+HEAD: 70406c4 2026-11-17 17:40:23 -0800 feat(skills): implement EGM Lite rapid engineering protocol (Stage 2) (#43
+
+== 1. 引入 'No Glazing' 的提交（git log -S）==
+96e9d6f 2026-11-12 12:07:12 -0800 Oliver Newth Derive Claude root source in packaging (#394)
+f91dccb 2026-10-26 21:46:32 -0500 Oliver Newth Prepare runtime packages and permissions for plugin directories
+096e9ad 2026-10-21 16:17:43 +0000 Brian Suchy feat: initial open-source release of Elephant-Goldfish Model (EGM)
+
+== 2. 引入 'Banned Apologies' 的提交 ==
+96e9d6f 2026-11-12 12:07:12 -0800 Oliver Newth Derive Claude root source in packaging (#394)
+f91dccb 2026-10-26 21:46:32 -0500 Oliver Newth Prepare runtime packages and permissions for plugin directories
+096e9ad 2026-10-21 16:17:43 +0000 Brian Suchy feat: initial open-source release of Elephant-Goldfish Model (EGM)
+
+== 3. 引入 'Default to Stress-Testing' 的提交 ==
+96e9d6f 2026-11-12 12:07:12 -0800 Oliver Newth Derive Claude root source in packaging (#394)
+f91dccb 2026-10-26 21:46:32 -0500 Oliver Newth Prepare runtime packages and permissions for plugin directories
+096e9ad 2026-10-21 16:17:43 +0000 Brian Suchy feat: initial open-source release of Elephant-Goldfish Model (EGM)
+
+== 4. 克隆仓库总提交数与最近 5 条提交 ==
+total commits: 207
+70406c4 2026-11-17 17:40:23 -0800 Jonathan Njeunje feat(skills): implement EGM Lite rapid engineering protocol (Stage 2) (#438)
+210977c 2026-11-17 15:39:18 -0800 Oliver Newth Align Claude manifest author with Google LLC directory entries (#466)
+7ee5846 2026-11-17 15:31:01 -0800 Jonathan Njeunje docs(designs): propose EGM Lite rapid engineering protocol (Stage 1) (#419)
+72d06f5 2026-11-15 10:47:36 -0800 Siddhardha Nanda Fix bare-mention neutralization bypass via stray fence backtick (#439)
+e474732 2026-11-14 01:40:00 -0800 dependabot[bot] build(deps): bump astro from 7.4.5 to 7.4.12 in /site (#440)
+
+== 5. 首次引入提交的改动统计 ==
+first commit introducing 'No Glazing': 096e9ad
+096e9ad 2026-10-21 16:17:43 +0000 Brian Suchy
+feat: initial open-source release of Elephant-Goldfish Model (EGM)
+
+
+ .github/CODEOWNERS                                 |    6 +
+ .github/ISSUE_TEMPLATE/feature_proposal.md         |   19 +
+ .github/PULL_REQUEST_TEMPLATE.md                   |   23 +
+ .github/dependabot.yml                             |   38 +
+ .github/workflows/deploy-site.yml                  |   75 +
+ .github/workflows/pr-scope-advisory.yml            |  143 +
+ .github/workflows/tests.yml                        |   39 +
+ .gitignore                                         |    8 +
+ AGENTS.md                                          |   27 +
+ AI_POLICY.md                                       |   29 +
+ CONTRIBUTING.md                                    |   93 +
+ LICENSE                                            |  202 +
+ README.md                                          |   79 +
+ TESTING.md                                         |   44 +
+ agents/bootstrap_orchestrator.md                   |   30 +
+ agents/codebase_details.md                         |   65 +
+ agents/comprehension.md                            |   64 +
+ agents/design_critic.md                            |   63 +
+ agents/implementation_readiness.md                 |   62 +
+ agents/structural.md                               |   65 +
+ agents/style.md                                    |   66 +

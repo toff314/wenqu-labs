@@ -1,0 +1,4 @@
+[data] train (3, 1, 16, 16) test (513, 1, 16, 16) (train only centered; test all far positions)
+[result] MLP(flatten 256)     params= 33283  test_acc= 34.1%  (seeds [np.float64(34.1), np.float64(34.9), np.float64(33.3)])
+[result] CNN+global max-pool  params=   107  test_acc= 99.1%  (seeds [np.float64(100.0), np.float64(97.3), np.float64(100.0)])
+[result] CNN+flatten          params=  6227  test_acc= 32.6%  (seeds [np.float64(32.6), np.float64(33.9), np.float64(31.4)])

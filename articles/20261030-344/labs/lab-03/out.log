@@ -1,0 +1,14 @@
+技能目录数: 276
+Jaccard >= 0.45 的近似重复对: 4
+
+=== Top 15 近似重复对 ===
+  1.00  deep-research                <-> deep-research-v2
+  0.67  humanizer-zh                 <-> humanizer-zh-by-guizang
+  0.57  html-email-builder           <-> html-mail-builder
+  0.57  skill-creator                <-> skill-creator-swarm
+
+=== 描述前120字符完全相同的 skill 组 ===
+  ×2: deep-research, deep-research-v2
+共 1 组
+
+[exit_code=0 elapsed=n/a runner=manual]

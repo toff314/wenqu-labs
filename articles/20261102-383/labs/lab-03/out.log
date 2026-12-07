@@ -1,0 +1,15 @@
+[env] python 3.12.12+  sqlite=3.42.0
+[env] FTS5: available
+[data] 合成语料: 4000 条中文消息, 总字符 531,560
+[test1] 两字中文词「项目」的 tokenizer 行为差异
+  unicode61 MATCH '项目'               命中 0 行                           0.10 ms
+  trigram   MATCH '项目'               命中 0 行                           0.02 ms
+  LIKE 全表扫描 '%项目%'                   命中 2400 行                        3.28 ms
+[test2] 四字以上中文短语「项目会议」
+  unicode61 MATCH '"项目会议"'           命中 0 行                           0.03 ms
+  trigram   MATCH '"项目会议"'           命中 800 行                         0.58 ms
+[test3] 索引查询 vs 全表扫描的性能比（放大语料同比例外推）
+  trigram MATCH '"项目会议"'(索引)         命中 800 行                         0.37 ms
+  LIKE '%项目会议%'(全表扫描)                命中 800 行                         3.52 ms
+[verify] 两种查询结果集一致: PASS  (索引 0.37ms vs 全表扫描 3.52ms, 差 9.4x)
+exit_code=0 elapsed=1793590982

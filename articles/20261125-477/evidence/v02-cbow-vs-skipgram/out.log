@@ -1,0 +1,63 @@
+== v02: CBOW vs Skip-gram, same corpus / dims / window / epochs ==
+corpus: text8 first 6M tokens, vector_size=100, window=5, negative=5, epochs=3, seed=42
+counted 6,000,000 tokens, vocab=140,817
+median answer frequency = 295
+
+[CBOW] trained in 48.0s, vocab=40,935
+  [CBOW] man:woman :: king:? -> pope (expect queen) X
+  [CBOW] man:woman :: prince:? -> duke (expect princess) X
+  [CBOW] man:woman :: he:? -> she (expect she) OK
+  [CBOW] man:woman :: him:? -> herself (expect her) X
+  [CBOW] france:paris :: italy:? -> philadelphia (expect rome) X
+  [CBOW] france:paris :: germany:? -> vienna (expect berlin) X
+  [CBOW] france:paris :: japan:? -> tokyo (expect tokyo) OK
+  [CBOW] france:paris :: england:? -> london (expect london) OK
+  [CBOW] big:bigger :: small:? -> smaller (expect smaller) OK
+  [CBOW] big:biggest :: small:? -> mostly (expect smallest) X
+  [CBOW] good:better :: bad:? -> stronger (expect worse) X
+  [CBOW] good:best :: bad:? -> finest (expect worst) X
+  [CBOW] walk:walked :: swim:? -> sm (expect swam) X
+  [CBOW] walk:walking :: swim:? -> sesame (expect swimming) X
+  [CBOW] mouse:mice :: dollar:? -> annually (expect dollars) X
+  [CBOW] work:works :: speak:? -> cognates (expect speaks) X
+  [CBOW] eat:ate :: drink:? -> fad (expect drank) X
+  [CBOW] go:went :: run:? -> started (expect ran) X
+  [CBOW] china:chinese :: japan:? -> english (expect japanese) X
+  [CBOW] america:american :: france:? -> polish (expect french) X
+  [CBOW] dog:dogs :: cat:? -> seeds (expect cats) X
+  [CBOW] child:children :: man:? -> woman (expect men) X
+  [CBOW] fast:faster :: slow:? -> slower (expect slower) OK
+  [CBOW] rome:italy :: paris:? -> dearborn (expect france) X
+[CBOW] semantic 3/8, syntactic 2/16, total 5/24, rare-answer 2/13
+
+[Skip-gram] trained in 83.3s, vocab=40,935
+  [Skip-gram] man:woman :: king:? -> castile (expect queen) X
+  [Skip-gram] man:woman :: prince:? -> maria (expect princess) X
+  [Skip-gram] man:woman :: he:? -> she (expect she) OK
+  [Skip-gram] man:woman :: him:? -> her (expect her) OK
+  [Skip-gram] france:paris :: italy:? -> bologna (expect rome) X
+  [Skip-gram] france:paris :: germany:? -> munich (expect berlin) X
+  [Skip-gram] france:paris :: japan:? -> tokyo (expect tokyo) OK
+  [Skip-gram] france:paris :: england:? -> edinburgh (expect london) X
+  [Skip-gram] big:bigger :: small:? -> smaller (expect smaller) OK
+  [Skip-gram] big:biggest :: small:? -> large (expect smallest) X
+  [Skip-gram] good:better :: bad:? -> worse (expect worse) OK
+  [Skip-gram] good:best :: bad:? -> worst (expect worst) OK
+  [Skip-gram] walk:walked :: swim:? -> shied (expect swam) X
+  [Skip-gram] walk:walking :: swim:? -> seamless (expect swimming) X
+  [Skip-gram] mouse:mice :: dollar:? -> dollars (expect dollars) OK
+  [Skip-gram] work:works :: speak:? -> speakers (expect speaks) X
+  [Skip-gram] eat:ate :: drink:? -> sporadically (expect drank) X
+  [Skip-gram] go:went :: run:? -> runs (expect ran) X
+  [Skip-gram] china:chinese :: japan:? -> japanese (expect japanese) OK
+  [Skip-gram] america:american :: france:? -> french (expect french) OK
+  [Skip-gram] dog:dogs :: cat:? -> cats (expect cats) OK
+  [Skip-gram] child:children :: man:? -> paradise (expect men) X
+  [Skip-gram] fast:faster :: slow:? -> slower (expect slower) OK
+  [Skip-gram] rome:italy :: paris:? -> france (expect france) OK
+[Skip-gram] semantic 3/8, syntactic 9/16, total 12/24, rare-answer 6/13
+
+== summary ==
+CBOW       time=  48.0s  semantic=3/8  syntactic=2/16  rare=2
+Skip-gram  time=  83.3s  semantic=3/8  syntactic=9/16  rare=6
+DONE

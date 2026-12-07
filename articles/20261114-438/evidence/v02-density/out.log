@@ -1,0 +1,16 @@
+================================================================
+DNA INFORMATION DENSITY
+================================================================
+haploid  : 3099734149 bp -> 6199468298 bits -> 739.03 MB
+diploid  : 6199468298 bp -> 12398936596 bits -> 1.44 GB
+diploid, naive 1 byte/base (FASTQ text-ish): 5.77 GB
+
+physical: ~6.6 pg DNA per diploid cell
+theoretical density: 1.879e+21 bits/g = 234.8 EB/g
+copies of diploid genome in 1 g: 1.515e+11
+
+synthesizing one haploid genome copy at $1e-04/bp = $309973
+  bytes per dollar: 5000.0
+
+synthesizing one haploid genome copy at $2e-05/bp = $61995
+  bytes per dollar: 25000.0

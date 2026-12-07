@@ -1,0 +1,276 @@
+{
+  "query": "Casgevy list price 2.2 million dollar per patient",
+  "queries": [
+    "Casgevy list price 2.2 million dollar per patient",
+    "DNA sequencing cost per genome 2024 200 dollars"
+  ],
+  "mode": "multi_query",
+  "providers": [
+    "tavily"
+  ],
+  "provider_count": 1,
+  "query_count": 2,
+  "requested_count": 3,
+  "fetched_count": 6,
+  "unique_count": 6,
+  "count": 6,
+  "partial": false,
+  "provider_stats": null,
+  "query_stats": [
+    {
+      "query": "Casgevy list price 2.2 million dollar per patient",
+      "fetched_count": 3,
+      "unique_count": 3,
+      "count": 3,
+      "provider_stats": [
+        {
+          "provider": "tavily",
+          "result_count": 3,
+          "results": [
+            {
+              "title": "How Much Do Zynteglo and Casgevy Gene Therapies Cost? | Inciteful Med Resources",
+              "url": "https://incitefulmed.com/resources/questions/how-much-do-zynteglo-casgevy-cost",
+              "snippet": "The list prices for these one-time gene therapies are in the multi-million dollar range: Zynteglo is priced at approximately $2.8 million, and Casgevy is listed at around $2.2 million per patient . These high costs reflect the complex research and development process, the sophisticated manufacturing required to edit your own cells (autologous cells), and the manufacturers’ need to recoup investments from creating a single-use, transformative treatment . [...] Zynteglo is priced at approximately $2.8 million, and Casgevy costs around $2.2 million per patient. These high prices reflect the complex research, sophisticated manufacturing required to edit a patient's own cells, and the nature of creating a one-time transformative treatment.\n\nHow does insurance cover the cost of gene therapy? [...] # How Much Do Zynteglo and Casgevy Gene Therapies Cost?\n\nAt a Glance\n\nZynteglo costs approximately $2.8 million and Casgevy is priced at around $2.2 million. To manage these high costs, insurers often use value-based agreements tied to treatment success. However, patients may still face significant out-of-pocket expenses for travel, lodging, and caregiver support.\n\n## In this answer\n\n4 sections\n\n01\n\nValue-Based Agreements Explained02\n\nHow Insurance and Medicaid Navigate Approvals03",
+              "provider": "tavily",
+              "providers": [
+                "tavily"
+              ],
+              "score": 0.83548355,
+              "rank": 1,
+              "retrieved_at": "2026-11-14T08:29:15.806372806+08:00"
+            },
+            {
+              "title": "Science Simplified",
+              "url": "https://www.facebook.com/ScienceSimplified1/posts/casgevy-edits-genes-to-cure-sickle-cell-disease-but-costs-22-million-per-patient/122340037142010907",
+              "snippet": "Log in\n\nLog in\n\nForgotten account?\n\n## Science Simplified's post\n\n  \n\n[](\n\n### Science Simplified\n\nFriday 23 October 2026 at 13:01\n\n23 October at 13:01 · \n\nCasgevy edits genes to cure sickle cell disease, but costs $2.2 million per patient\n\nCasgevy, the world's first approved CRISPR therapy, edits patients' own stem cells to cure sickle cell disease — and it carries a US list price of $2.2 million.",
+              "provider": "tavily",
+              "providers": [
+                "tavily"
+              ],
+              "score": 0.82190347,
+              "rank": 2,
+              "retrieved_at": "2026-11-14T08:29:15.80637322+08:00"
+            },
+            {
+              "title": "Casgevy: First CRISPR gene-editing treatment approved in U.S.",
+              "url": "https://www.cnbc.com/amp/2023/12/08/casgevy-first-crispr-gene-editing-treatment-approved-in-us.html",
+              "snippet": "Vertex will take the lead on launching the drug and estimates about 16,000 people with severe cases of sickle cell will be eligible.\n\nEven among the people who could benefit the most, analysts worry few will clamor for a treatment that takes months to complete, carries the risk of infertility and could be cost prohibitive. Vertex said in a regulatory filing Friday it will charge $2.2 million per patient for the treatment. [...] The approval comes about a decade after the discovery of CRISPR technology for editing human DNA, representing a significant scientific advancement. Yet reaching the tens of thousands of people who could benefit from the treatment could be challenging given the potential hurdles — including cost, at $2.2 million per patient — of administering the complex therapy.",
+              "provider": "tavily",
+              "providers": [
+                "tavily"
+              ],
+              "score": 0.81479084,
+              "rank": 3,
+              "retrieved_at": "2026-11-14T08:29:15.806373388+08:00"
+            }
+          ],
+          "duration": 867
+        }
+      ],
+      "results": [
+        {
+          "title": "How Much Do Zynteglo and Casgevy Gene Therapies Cost? | Inciteful Med Resources",
+          "url": "https://incitefulmed.com/resources/questions/how-much-do-zynteglo-casgevy-cost",
+          "snippet": "The list prices for these one-time gene therapies are in the multi-million dollar range: Zynteglo is priced at approximately $2.8 million, and Casgevy is listed at around $2.2 million per patient . These high costs reflect the complex research and development process, the sophisticated manufacturing required to edit your own cells (autologous cells), and the manufacturers’ need to recoup investments from creating a single-use, transformative treatment . [...] Zynteglo is priced at approximately $2.8 million, and Casgevy costs around $2.2 million per patient. These high prices reflect the complex research, sophisticated manufacturing required to edit a patient's own cells, and the nature of creating a one-time transformative treatment.\n\nHow does insurance cover the cost of gene therapy? [...] # How Much Do Zynteglo and Casgevy Gene Therapies Cost?\n\nAt a Glance\n\nZynteglo costs approximately $2.8 million and Casgevy is priced at around $2.2 million. To manage these high costs, insurers often use value-based agreements tied to treatment success. However, patients may still face significant out-of-pocket expenses for travel, lodging, and caregiver support.\n\n## In this answer\n\n4 sections\n\n01\n\nValue-Based Agreements Explained02\n\nHow Insurance and Medicaid Navigate Approvals03",
+          "provider": "tavily",
+          "providers": [
+            "tavily"
+          ],
+          "score": 0.83548355,
+          "rank": 1,
+          "retrieved_at": "2026-11-14T08:29:15.806372806+08:00"
+        },
+        {
+          "title": "Science Simplified",
+          "url": "https://www.facebook.com/ScienceSimplified1/posts/casgevy-edits-genes-to-cure-sickle-cell-disease-but-costs-22-million-per-patient/122340037142010907",
+          "snippet": "Log in\n\nLog in\n\nForgotten account?\n\n## Science Simplified's post\n\n  \n\n[](\n\n### Science Simplified\n\nFriday 23 October 2026 at 13:01\n\n23 October at 13:01 · \n\nCasgevy edits genes to cure sickle cell disease, but costs $2.2 million per patient\n\nCasgevy, the world's first approved CRISPR therapy, edits patients' own stem cells to cure sickle cell disease — and it carries a US list price of $2.2 million.",
+          "provider": "tavily",
+          "providers": [
+            "tavily"
+          ],
+          "score": 0.82190347,
+          "rank": 2,
+          "retrieved_at": "2026-11-14T08:29:15.80637322+08:00"
+        },
+        {
+          "title": "Casgevy: First CRISPR gene-editing treatment approved in U.S.",
+          "url": "https://www.cnbc.com/amp/2023/12/08/casgevy-first-crispr-gene-editing-treatment-approved-in-us.html",
+          "snippet": "Vertex will take the lead on launching the drug and estimates about 16,000 people with severe cases of sickle cell will be eligible.\n\nEven among the people who could benefit the most, analysts worry few will clamor for a treatment that takes months to complete, carries the risk of infertility and could be cost prohibitive. Vertex said in a regulatory filing Friday it will charge $2.2 million per patient for the treatment. [...] The approval comes about a decade after the discovery of CRISPR technology for editing human DNA, representing a significant scientific advancement. Yet reaching the tens of thousands of people who could benefit from the treatment could be challenging given the potential hurdles — including cost, at $2.2 million per patient — of administering the complex therapy.",
+          "provider": "tavily",
+          "providers": [
+            "tavily"
+          ],
+          "score": 0.81479084,
+          "rank": 3,
+          "retrieved_at": "2026-11-14T08:29:15.806373388+08:00"
+        }
+      ],
+      "duration": 0
+    },
+    {
+      "query": "DNA sequencing cost per genome 2024 200 dollars",
+      "fetched_count": 3,
+      "unique_count": 3,
+      "count": 3,
+      "provider_stats": [
+        {
+          "provider": "tavily",
+          "result_count": 3,
+          "results": [
+            {
+              "title": "The $100 Genome: Where’s the Limit?",
+              "url": "https://frontlinegenomics.com/the-100-genome-wheres-the-limit",
+              "snippet": "decreased the cost of sequencing throughout the 2010s. As of 2024, sequencing giant Illumina claimed it could achieve whole genome sequencing for as little as $200. [...] The National Human Genome Research Institute tracks the cost of sequencing at all centres they fund. This data is available on their website and currently covers the period between 2001-2022. The cost per megabase of DNA and cost per genome can be seen in the graphs below. In each case, the declining costs are compared to the predicted outcome should the cost of sequencing follow Moore’s Law, a computational hypothesis that assumes ‘compute power’ doubles every two years. Technologies that keep [...] But with 3 billion base pairs in the human genome, this was still an unattainable expense for those looking to sequence individual genomes. Continued technological advancement championed by companies such as Illumina, BGI and Roche led to further decreases in the cost of sequencing, and by 2010, high-throughput next generation sequencing could be achieved for less than $100,000 per genome. Emerging technologies such as those pioneered by PacBio, Oxford Nanopore and others further decreased the",
+              "provider": "tavily",
+              "providers": [
+                "tavily"
+              ],
+              "score": 0.684053,
+              "rank": 1,
+              "retrieved_at": "2026-11-14T08:29:15.951286811+08:00"
+            },
+            {
+              "title": "Element Delivers $200 Genome | Element Biosciences",
+              "url": "https://www.elementbiosciences.com/200-dollar-genome",
+              "snippet": "Element is proud to offer a new throughput-based option for its AVITI System that provides the highest quality sequencing on a benchtop for as low as $200 a genome, or $2 per gigabase. For single cell sequencing, the new model offers potential costs as low as $0.60 per million reads, with sequencing runs finishing in less than 24 hours. [...] Scale without the premium. Introducing VITARI™\n\nContact Us\n\n# Element Delivers $200 Genome on AVITI™ Benchtop Sequencing System\n\nShawn Levy, PhD, Chief Scientific Officer - Explains Element's $200 Genome\n\n### New throughput-based model allows customers of all sizes to benefit from flexibility and lowest cost today",
+              "provider": "tavily",
+              "providers": [
+                "tavily"
+              ],
+              "score": 0.54737335,
+              "rank": 2,
+              "retrieved_at": "2026-11-14T08:29:15.951287267+08:00"
+            },
+            {
+              "title": "How much does genome sequencing cost in 2026? | ProteinIQ",
+              "url": "https://proteiniq.io/guides/genome-sequencing-cost",
+              "snippet": "Counting only the reagents consumed on the instrument, a human genome now costs about $80 to $200 on high-throughput short-read sequencers and about $345 on a long-read system, according to manufacturers' list prices. Illumina advertises a $200 genome on its NovaSeq X Series using the largest 25B flow cell.(#source-5) Ultima Genomics advertises an $80 genome on the UG 100 with its Solaris chemistry, calculated from list prices over four wafers, down from $100 in 2024.(#source-6) [...] As of September 2026, a research-grade 30x human genome costs about $220 to $450 per sample, consumer 30x tests are listed at $399 to $595, and published clinical estimates range from about £2,100 to £4,400 per genome in 2024 prices. At the low end, the University of Minnesota Genomics Center charges external customers $221 for a 30x genome including sample quality control, library preparation, sequencing and variant analysis.(#source-1) Half of the university core facilities in our survey [...] ProteinIQ\n\n# How much does it cost to sequence a genome?\n\nA research-grade 30x human genome can cost about $200. Consumer whole-genome tests are about $550 to $600, while clinical interpretation can raise the full cost into the thousands.\n\nMatic Broz, PhD··16 min\n\nDNA and sequencing-read motifs beside coins representing genome sequencing cost.",
+              "provider": "tavily",
+              "providers": [
+                "tavily"
+              ],
+              "score": 0.5448619,
+              "rank": 3,
+              "retrieved_at": "2026-11-14T08:29:15.951287448+08:00"
+            }
+          ],
+          "duration": 375
+        }
+      ],
+      "results": [
+        {
+          "title": "The $100 Genome: Where’s the Limit?",
+          "url": "https://frontlinegenomics.com/the-100-genome-wheres-the-limit",
+          "snippet": "decreased the cost of sequencing throughout the 2010s. As of 2024, sequencing giant Illumina claimed it could achieve whole genome sequencing for as little as $200. [...] The National Human Genome Research Institute tracks the cost of sequencing at all centres they fund. This data is available on their website and currently covers the period between 2001-2022. The cost per megabase of DNA and cost per genome can be seen in the graphs below. In each case, the declining costs are compared to the predicted outcome should the cost of sequencing follow Moore’s Law, a computational hypothesis that assumes ‘compute power’ doubles every two years. Technologies that keep [...] But with 3 billion base pairs in the human genome, this was still an unattainable expense for those looking to sequence individual genomes. Continued technological advancement championed by companies such as Illumina, BGI and Roche led to further decreases in the cost of sequencing, and by 2010, high-throughput next generation sequencing could be achieved for less than $100,000 per genome. Emerging technologies such as those pioneered by PacBio, Oxford Nanopore and others further decreased the",
+          "provider": "tavily",
+          "providers": [
+            "tavily"
+          ],
+          "score": 0.684053,
+          "rank": 1,
+          "retrieved_at": "2026-11-14T08:29:15.951286811+08:00"
+        },
+        {
+          "title": "Element Delivers $200 Genome | Element Biosciences",
+          "url": "https://www.elementbiosciences.com/200-dollar-genome",
+          "snippet": "Element is proud to offer a new throughput-based option for its AVITI System that provides the highest quality sequencing on a benchtop for as low as $200 a genome, or $2 per gigabase. For single cell sequencing, the new model offers potential costs as low as $0.60 per million reads, with sequencing runs finishing in less than 24 hours. [...] Scale without the premium. Introducing VITARI™\n\nContact Us\n\n# Element Delivers $200 Genome on AVITI™ Benchtop Sequencing System\n\nShawn Levy, PhD, Chief Scientific Officer - Explains Element's $200 Genome\n\n### New throughput-based model allows customers of all sizes to benefit from flexibility and lowest cost today",
+          "provider": "tavily",
+          "providers": [
+            "tavily"
+          ],
+          "score": 0.54737335,
+          "rank": 2,
+          "retrieved_at": "2026-11-14T08:29:15.951287267+08:00"
+        },
+        {
+          "title": "How much does genome sequencing cost in 2026? | ProteinIQ",
+          "url": "https://proteiniq.io/guides/genome-sequencing-cost",
+          "snippet": "Counting only the reagents consumed on the instrument, a human genome now costs about $80 to $200 on high-throughput short-read sequencers and about $345 on a long-read system, according to manufacturers' list prices. Illumina advertises a $200 genome on its NovaSeq X Series using the largest 25B flow cell.(#source-5) Ultima Genomics advertises an $80 genome on the UG 100 with its Solaris chemistry, calculated from list prices over four wafers, down from $100 in 2024.(#source-6) [...] As of September 2026, a research-grade 30x human genome costs about $220 to $450 per sample, consumer 30x tests are listed at $399 to $595, and published clinical estimates range from about £2,100 to £4,400 per genome in 2024 prices. At the low end, the University of Minnesota Genomics Center charges external customers $221 for a 30x genome including sample quality control, library preparation, sequencing and variant analysis.(#source-1) Half of the university core facilities in our survey [...] ProteinIQ\n\n# How much does it cost to sequence a genome?\n\nA research-grade 30x human genome can cost about $200. Consumer whole-genome tests are about $550 to $600, while clinical interpretation can raise the full cost into the thousands.\n\nMatic Broz, PhD··16 min\n\nDNA and sequencing-read motifs beside coins representing genome sequencing cost.",
+          "provider": "tavily",
+          "providers": [
+            "tavily"
+          ],
+          "score": 0.5448619,
+          "rank": 3,
+          "retrieved_at": "2026-11-14T08:29:15.951287448+08:00"
+        }
+      ],
+      "duration": 0
+    }
+  ],
+  "results": [
+    {
+      "title": "How Much Do Zynteglo and Casgevy Gene Therapies Cost? | Inciteful Med Resources",
+      "url": "https://incitefulmed.com/resources/questions/how-much-do-zynteglo-casgevy-cost",
+      "snippet": "The list prices for these one-time gene therapies are in the multi-million dollar range: Zynteglo is priced at approximately $2.8 million, and Casgevy is listed at around $2.2 million per patient . These high costs reflect the complex research and development process, the sophisticated manufacturing required to edit your own cells (autologous cells), and the manufacturers’ need to recoup investments from creating a single-use, transformative treatment . [...] Zynteglo is priced at approximately $2.8 million, and Casgevy costs around $2.2 million per patient. These high prices reflect the complex research, sophisticated manufacturing required to edit a patient's own cells, and the nature of creating a one-time transformative treatment.\n\nHow does insurance cover the cost of gene therapy? [...] # How Much Do Zynteglo and Casgevy Gene Therapies Cost?\n\nAt a Glance\n\nZynteglo costs approximately $2.8 million and Casgevy is priced at around $2.2 million. To manage these high costs, insurers often use value-based agreements tied to treatment success. However, patients may still face significant out-of-pocket expenses for travel, lodging, and caregiver support.\n\n## In this answer\n\n4 sections\n\n01\n\nValue-Based Agreements Explained02\n\nHow Insurance and Medicaid Navigate Approvals03",
+      "provider": "tavily",
+      "providers": [
+        "tavily"
+      ],
+      "score": 0.83548355,
+      "rank": 1,
+      "retrieved_at": "2026-11-14T08:29:15.806372806+08:00"
+    },
+    {
+      "title": "Science Simplified",
+      "url": "https://www.facebook.com/ScienceSimplified1/posts/casgevy-edits-genes-to-cure-sickle-cell-disease-but-costs-22-million-per-patient/122340037142010907",
+      "snippet": "Log in\n\nLog in\n\nForgotten account?\n\n## Science Simplified's post\n\n  \n\n[](\n\n### Science Simplified\n\nFriday 23 October 2026 at 13:01\n\n23 October at 13:01 · \n\nCasgevy edits genes to cure sickle cell disease, but costs $2.2 million per patient\n\nCasgevy, the world's first approved CRISPR therapy, edits patients' own stem cells to cure sickle cell disease — and it carries a US list price of $2.2 million.",
+      "provider": "tavily",
+      "providers": [
+        "tavily"
+      ],
+      "score": 0.82190347,
+      "rank": 2,
+      "retrieved_at": "2026-11-14T08:29:15.80637322+08:00"
+    },
+    {
+      "title": "Casgevy: First CRISPR gene-editing treatment approved in U.S.",
+      "url": "https://www.cnbc.com/amp/2023/12/08/casgevy-first-crispr-gene-editing-treatment-approved-in-us.html",
+      "snippet": "Vertex will take the lead on launching the drug and estimates about 16,000 people with severe cases of sickle cell will be eligible.\n\nEven among the people who could benefit the most, analysts worry few will clamor for a treatment that takes months to complete, carries the risk of infertility and could be cost prohibitive. Vertex said in a regulatory filing Friday it will charge $2.2 million per patient for the treatment. [...] The approval comes about a decade after the discovery of CRISPR technology for editing human DNA, representing a significant scientific advancement. Yet reaching the tens of thousands of people who could benefit from the treatment could be challenging given the potential hurdles — including cost, at $2.2 million per patient — of administering the complex therapy.",
+      "provider": "tavily",
+      "providers": [
+        "tavily"
+      ],
+      "score": 0.81479084,
+      "rank": 3,
+      "retrieved_at": "2026-11-14T08:29:15.806373388+08:00"
+    },
+    {
+      "title": "The $100 Genome: Where’s the Limit?",
+      "url": "https://frontlinegenomics.com/the-100-genome-wheres-the-limit",
+      "snippet": "decreased the cost of sequencing throughout the 2010s. As of 2024, sequencing giant Illumina claimed it could achieve whole genome sequencing for as little as $200. [...] The National Human Genome Research Institute tracks the cost of sequencing at all centres they fund. This data is available on their website and currently covers the period between 2001-2022. The cost per megabase of DNA and cost per genome can be seen in the graphs below. In each case, the declining costs are compared to the predicted outcome should the cost of sequencing follow Moore’s Law, a computational hypothesis that assumes ‘compute power’ doubles every two years. Technologies that keep [...] But with 3 billion base pairs in the human genome, this was still an unattainable expense for those looking to sequence individual genomes. Continued technological advancement championed by companies such as Illumina, BGI and Roche led to further decreases in the cost of sequencing, and by 2010, high-throughput next generation sequencing could be achieved for less than $100,000 per genome. Emerging technologies such as those pioneered by PacBio, Oxford Nanopore and others further decreased the",
+      "provider": "tavily",
+      "providers": [
+        "tavily"
+      ],
+      "score": 0.684053,
+      "rank": 1,
+      "retrieved_at": "2026-11-14T08:29:15.951286811+08:00"
+    },
+    {
+      "title": "Element Delivers $200 Genome | Element Biosciences",
+      "url": "https://www.elementbiosciences.com/200-dollar-genome",
+      "snippet": "Element is proud to offer a new throughput-based option for its AVITI System that provides the highest quality sequencing on a benchtop for as low as $200 a genome, or $2 per gigabase. For single cell sequencing, the new model offers potential costs as low as $0.60 per million reads, with sequencing runs finishing in less than 24 hours. [...] Scale without the premium. Introducing VITARI™\n\nContact Us\n\n# Element Delivers $200 Genome on AVITI™ Benchtop Sequencing System\n\nShawn Levy, PhD, Chief Scientific Officer - Explains Element's $200 Genome\n\n### New throughput-based model allows customers of all sizes to benefit from flexibility and lowest cost today",
+      "provider": "tavily",
+      "providers": [
+        "tavily"
+      ],
+      "score": 0.54737335,
+      "rank": 2,
+      "retrieved_at": "2026-11-14T08:29:15.951287267+08:00"
+    },
+    {
+      "title": "How much does genome sequencing cost in 2026? | ProteinIQ",
+      "url": "https://proteiniq.io/guides/genome-sequencing-cost",
+      "snippet": "Counting only the reagents consumed on the instrument, a human genome now costs about $80 to $200 on high-throughput short-read sequencers and about $345 on a long-read system, according to manufacturers' list prices. Illumina advertises a $200 genome on its NovaSeq X Series using the largest 25B flow cell.(#source-5) Ultima Genomics advertises an $80 genome on the UG 100 with its Solaris chemistry, calculated from list prices over four wafers, down from $100 in 2024.(#source-6) [...] As of September 2026, a research-grade 30x human genome costs about $220 to $450 per sample, consumer 30x tests are listed at $399 to $595, and published clinical estimates range from about £2,100 to £4,400 per genome in 2024 prices. At the low end, the University of Minnesota Genomics Center charges external customers $221 for a 30x genome including sample quality control, library preparation, sequencing and variant analysis.(#source-1) Half of the university core facilities in our survey [...] ProteinIQ\n\n# How much does it cost to sequence a genome?\n\nA research-grade 30x human genome can cost about $200. Consumer whole-genome tests are about $550 to $600, while clinical interpretation can raise the full cost into the thousands.\n\nMatic Broz, PhD··16 min\n\nDNA and sequencing-read motifs beside coins representing genome sequencing cost.",
+      "provider": "tavily",
+      "providers": [
+        "tavily"
+      ],
+      "score": 0.5448619,
+      "rank": 3,
+      "retrieved_at": "2026-11-14T08:29:15.951287448+08:00"
+    }
+  ],
+  "duration": 2866444665
+}

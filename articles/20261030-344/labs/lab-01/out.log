@@ -1,0 +1,42 @@
+May 快照技能目录数: 231
+HEAD 快照技能目录数: 276
+新增: 48  移除: 3  共同: 228
+
+=== 移除的 skill ===
+  - pptx
+  - pptx-swarm
+  - search-expert
+
+=== 新增 skill 按领域 ===
+  [其他] (11): 3d-printing, content-creation, domain-glossary, edge-tts, game, html-mailer-builder, kimi-skills-finder, musepool, storage-analyzer-khazix, website-ai, website-storage
+  [写作/内容] (7): copy-editing, creative-writing, humanizer-zh, journalistic-portrait, photo-magazine, podcast-episode-writer, professional-email-composer
+  [设计/视觉] (6): about-me-avatar, fashion-sketch, interface-design-lab, kimi-design, retro-tech-illustration, theme-factory
+  [开发/代码] (4): astro-observation-report, gitlab-cli-skills, interactive-research-report-en, work-report-writer
+  [研究/学术] (4): deep-probe, deep-research-v2, market-research-brief, sci-paper
+  [营销/SEO/运营] (3): ad-creative, campaign-plan, lp-proto-gen
+  [效率/办公] (3): cronjob, flashcard-studio, obsidian-markdown
+  [金融投研] (3): equity-research-report, stock-research-report, value-invest-scorer
+  [文档/演示生成] (3): geo-magazine-slides, guizang-ppt-skill, kimi-slides
+  [多Agent/Swarm] (2): backend-building-swarm, swarm-workspace
+  [法律/合规] (2): legal-risk-assessment, tos-clause-scanner
+
+=== 领域分布对比 (May -> HEAD) ===
+  其他                44 ->  54  (+10)
+  写作/内容             37 ->  44  (+7)
+  多Agent/Swarm       7 ->   8  (+1)
+  开发/代码             46 ->  50  (+4)
+  效率/办公             27 ->  30  (+3)
+  文档/演示生成            8 ->  10  (+2)
+  法律/合规              6 ->   8  (+2)
+  研究/学术              9 ->  13  (+4)
+  营销/SEO/运营         13 ->  16  (+3)
+  设计/视觉              7 ->  13  (+6)
+  金融投研              27 ->  30  (+3)
+
+=== 特殊命名模式对比 ===
+  swarm 多Agent   May=6  HEAD=6
+  kimi- 官方       May=3  HEAD=6
+  中文专用(-cn)      May=9  HEAD=9
+  版本化v2          May=0  HEAD=1
+
+[exit_code=0 elapsed=n/a runner=manual]

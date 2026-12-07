@@ -1,0 +1,17 @@
+seed=7 logical=32 redundant=8 physical=40 ranks=5 local=8 steps=10
+replica counts: [6, 3, 2, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
+deterministic: True
+initial   : {'sum_of_step_max': 1191055.0, 'mean_step_max': 119105.5, 'peak_step_max': 133668.833, 'imbalance_peak_over_mean': 1.122}
+rebalanced: {'sum_of_step_max': 722756.667, 'mean_step_max': 72275.667, 'peak_step_max': 82526.5, 'imbalance_peak_over_mean': 1.142}
+sum_of_step_max improvement: 39.32%
+slow-rank id=2 speed=0.65
+token-balanced (time): {'sum_of_step_max': 1029872.051, 'mean_step_max': 102987.205, 'peak_step_max': 126963.846, 'imbalance_peak_over_mean': 1.233}
+time-aware     (time): {'sum_of_step_max': 785924.526, 'mean_step_max': 78592.453, 'peak_step_max': 88334.359, 'imbalance_peak_over_mean': 1.124}
+slow-rank penalty recovery: 23.69%
+token-balanced rank load per step (first 3 steps):
+  rank 0: 68430, 65380, 64276  speed=1.00
+  rank 1: 63010, 67746, 63026  speed=1.00
+  rank 2: 62101, 57510, 52210  speed=0.65
+  rank 3: 62611, 63720, 62030  speed=1.00
+  rank 4: 62932, 60660, 62435  speed=1.00
+elapsed=0.0046s exit=0

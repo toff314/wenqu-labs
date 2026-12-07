@@ -1,0 +1,1702 @@
+{
+  "query": "base editing prime editing David Liu 2024 clinical trial",
+  "queries": [
+    "base editing prime editing David Liu 2024 clinical trial",
+    "mRNA vaccine Nobel Prize 2023 Kariko Weissman",
+    "gene therapy price per patient 2024 Zolgensma Hemgenix",
+    "DNA synthesis cost per base pair 2024",
+    "synthetic biology market size 2024"
+  ],
+  "mode": "multi_query_parallel",
+  "providers": [
+    "brave",
+    "tavily"
+  ],
+  "provider_count": 2,
+  "query_count": 5,
+  "requested_count": 5,
+  "fetched_count": 50,
+  "unique_count": 42,
+  "count": 42,
+  "partial": false,
+  "provider_stats": null,
+  "query_stats": [
+    {
+      "query": "base editing prime editing David Liu 2024 clinical trial",
+      "fetched_count": 10,
+      "unique_count": 9,
+      "count": 9,
+      "provider_stats": [
+        {
+          "provider": "brave",
+          "result_count": 5,
+          "results": [
+            {
+              "title": "At Chardan Conference, David Liu Foresees First Prime Editing Clinical Trial in 2024",
+              "url": "https://www.genengnews.com/gen-edge/at-chardan-conference-david-liu-foresees-first-prime-editing-clinical-trial-in-2024/",
+              "snippet": "NEW YORK—David R. Liu, PhD, the ... to join base editing in human clinical trials in less than a year. “\u003cstrong\u003eLikely the first clinical trial will be in 2024\u003c/strong\u003e,” Liu said, speaking via video at the Chardan 7th Annual Genetic Medicines ...",
+              "provider": "brave",
+              "providers": [
+                "brave"
+              ],
+              "rank": 1,
+              "retrieved_at": "2026-11-14T08:28:57.911363543+08:00"
+            },
+            {
+              "title": "The Rockefeller University » Base Editing and Prime Editing: Engineered Proteins that Precisely Correct Pathogenic Mutations in Cells, Animals, and Patients",
+              "url": "https://www.rockefeller.edu/events-and-lectures/56946-tba-240/",
+              "snippet": "Prime editing has recently been used to rescue animal models of genetic diseases including sickle-cell disease, metabolic liver diseases, and genetic blindness, and is \u003cstrong\u003eanticipated to be cleared for clinical trials in 2024\u003c/strong\u003e. Base editing and prime editing enable precise target gene correction, ...",
+              "provider": "brave",
+              "providers": [
+                "brave"
+              ],
+              "rank": 2,
+              "retrieved_at": "2026-11-14T08:28:57.911364068+08:00"
+            },
+            {
+              "title": "David Liu Wins 2025 Breakthrough Prize for Base Editing and Prime Editing | The Scientist",
+              "url": "https://www.the-scientist.com/david-liu-wins-2025-breakthrough-prize-for-base-editing-and-prime-editing-72888",
+              "snippet": "In 2019, the same year that the ... the first clinical trial of a prime editing therapy, which was \u003cstrong\u003edesigned to treat chronic granulomatous disease\u003c/strong\u003e, a genetic immune deficiency that leads to recurrent life-threatening ...",
+              "provider": "brave",
+              "providers": [
+                "brave"
+              ],
+              "rank": 3,
+              "retrieved_at": "2026-11-14T08:28:57.911364278+08:00"
+            },
+            {
+              "title": "Q\u0026A: David Liu’s bold vision to make on-demand treatments routine for life-threatening rare genetic diseases | Broad Institute",
+              "url": "https://www.broadinstitute.org/news/qa-one-scientists-bold-vision-make-demand-treatments-routine-life-threatening-rare-genetic",
+              "snippet": "Others use prime editing, a technique Liu’s group pioneered three years later that can make any kind of small DNA correction. Together, these technologies have entered at least 19 clinical trials, with clinical results from seven of those trials reported so far — all showing that the base edit or prime edit resulted in patient benefit.",
+              "provider": "brave",
+              "providers": [
+                "brave"
+              ],
+              "rank": 4,
+              "retrieved_at": "2026-11-14T08:28:57.911364379+08:00"
+            },
+            {
+              "title": "ASGCT 2024: David Liu Touts Rapid Evolution of Gene-Sized Programmable Editing Technologies",
+              "url": "https://www.genengnews.com/topics/genome-editing/asgct-2024-david-liu-touts-rapid-evolution-of-gene-sized-programmable-editing-technologies/",
+              "snippet": "David Liu, PhD, \u003cstrong\u003edevoted a few slides summarizing the clinical progress of base and prime editing platforms in diseases as wide ranging as spinal muscular atrophy, sickle cell disease, and progeria. There are at least nine base editing clinical trials underway, with three having reported initial findings\u003c/strong\u003e...",
+              "provider": "brave",
+              "providers": [
+                "brave"
+              ],
+              "rank": 5,
+              "retrieved_at": "2026-11-14T08:28:57.911364479+08:00"
+            }
+          ],
+          "duration": 2333548381
+        },
+        {
+          "provider": "tavily",
+          "result_count": 5,
+          "results": [
+            {
+              "title": "‘Prime Editing’ Corrects Genetic Mutations Causing Rare Childhood Brain Disease | HHMI",
+              "url": "https://www.hhmi.org/news/prime-editing-corrects-genetic-mutations-causing-rare-childhood-brain-disease",
+              "snippet": "### The Background\n\nPrime editing, which can make insertions, deletions, and substitutions up to hundreds of base pairs long in the genome, was developed in 2019 by Liu’s team and has already been successfully tested in a clinical trial for another rare genetic disease.\n\n### The Impact\n\nThis marks the first time that prime editing has been used to address a neurological disease in animals, offering hope for treating people with AHC and other genetic brain disorders. [...] HHMI Investigator David R. Liu and researchers at the Broad Institute and Jackson Laboratory developed prime editing treatments to directly repair five different genetic mutations that cause alternating hemiplegia of childhood or AHC — a rare genetic disease that causes paralysis and seizures in infants and leads to developmental delays and intellectual disability. Mice that received the treatment had far fewer and less severe symptomsexternal link, opens in a new tab of AHC and survived more [...] A team led by HHMI Investigator David Liu used prime editing — a precise and versatile form of gene editing — to correct the root cause of a rare and severe neurological disorder in a laboratory model. The new research suggests a potential path to treating the disease that currently has no cure or effective treatment.\n\n \n \n\nInvestigator, Harvard University",
+              "provider": "tavily",
+              "providers": [
+                "tavily"
+              ],
+              "score": 0.61254144,
+              "rank": 1,
+              "retrieved_at": "2026-11-14T08:28:58.175274215+08:00"
+            },
+            {
+              "title": "The Rockefeller University » Base Editing and Prime Editing: Engineered Proteins that Precisely Correct Pathogenic Mutations in Cells, Animals, and Patients",
+              "url": "https://www.rockefeller.edu/events-and-lectures/56946-tba-240",
+              "snippet": "benefit to T-cell leukemia patients and to hypercholesterolemia patients, respectively. Dr. Liu will also describe prime editors, engineered proteins that directly write new genetic information into a specified DNA site, replacing the original sequence, without requiring double-strand DNA breaks or donor DNA templates. Prime editing can mediate any base substitutions, deletions, and/or insertions of up to ~200 base pairs in living cells in vitro and in vivo, and has been applied to directly [...] each evolved to specialize in different types of prime edits. The combination of prime editing and site-specific recombinases enable programmable gene-sized (\u003e5 kb) integration and inversion at loci of our choosing in human cells. Prime editing has recently been used to rescue animal models of genetic diseases including sickle-cell disease, metabolic liver diseases, and genetic blindness, and is anticipated to be cleared for clinical trials in 2024. Base editing and prime editing enable precise [...] :   Dr. Liu will describe the development and therapeutic application of two precision gene editing technologies that install or correct targeted mutations without requiring double-strand DNA breaks, thereby minimizing undesired consequences of chromosomal cleavage. His team developed base editors, proteins that directly perform chemistry on individual DNA bases in living cells to install or correct mutations at targeted positions in genomic DNA. They recently engineered CRISPR-free,",
+              "provider": "tavily",
+              "providers": [
+                "tavily"
+              ],
+              "score": 0.5643986,
+              "rank": 2,
+              "retrieved_at": "2026-11-14T08:28:58.175274601+08:00"
+            },
+            {
+              "title": "Prime editing: therapeutic advances and mechanistic insights | Gene Therapy",
+              "url": "https://www.nature.com/articles/s41434-024-00499-1",
+              "snippet": "Since the Liu lab’s original paper , a litany of studies has contributed towards enhancing the efficiency of prime editing – a key aspect towards shifting this tech to the clinic. These range from targeting cellular processes, sequence optimisation and design, through to spatial reconfiguration of each functional component of the PE system. One of the best examples of this came through a Repair-seq CRISPRi library screen by Liu’s group, indicating that repression of the MMR pathway could [...] The secondary structure of RNA duplexes can impact prime editing efficiency. In creating a 3’ trimmed evopreQ1 (tevopreQ1) or mpknot RNA pseudoknot to stabilise plasmid-expressed pegRNAs, David Liu’s team provided a mechanism for limiting 3’ exonuclease degradation of the pegRNA . Addition of these 3’ motifs to a pegRNA is denoted as an engineered pegRNA (epegRNA). In some cases, a linker sequence between the PBS and 3’ motif was shown to further improve editing efficiency; however, this too [...] David Liu and colleagues have added to the suite of smaller PEs to overcome the challenge of cargo size. However, having initially tried screening a large range of naturally occurring RTs from diverse phylogenetic origins, as well as a rational engineering approach to create improved PEs without improvements on the original, the authors switched to a phage-assisted continuous evolution (PACE) approach . One aim was to make a more compact PE to enhance delivery options using two different",
+              "provider": "tavily",
+              "providers": [
+                "tavily"
+              ],
+              "score": 0.50491315,
+              "rank": 3,
+              "retrieved_at": "2026-11-14T08:28:58.175274714+08:00"
+            },
+            {
+              "title": "Gene Editing Pioneer David Liu Developing Drug to Prevent Alzheimer's - Business Insider",
+              "url": "https://www.businessinsider.com/gene-editing-pioneer-david-liu-developing-drug-to-prevent-alzheimers-2021-11",
+              "snippet": "David Liu is best known as one of the pioneers of the experimental science of editing people's genes.\n\nLiu's laboratory at the Broad Institute of MIT and Harvard was the birthplace of two new types of gene-editing called base and prime editing, that swap out segments of the DNA strand without cutting into it. He and other experts estimate could be more precise and have less unintended effects than other forms of gene-editing like CRISPR. [...] Liu and his research team zeroed in on this gene as they were developing the first base editing technology between 2013 and 2015. It was a somewhat arbitrary idea initially, Liu said, but checked all of the boxes: There was strong science linking APOE2 to Alzheimer's disease and promising signs that base editing could tweak that gene.",
+              "provider": "tavily",
+              "providers": [
+                "tavily"
+              ],
+              "score": 0.43734282,
+              "rank": 4,
+              "retrieved_at": "2026-11-14T08:28:58.175274956+08:00"
+            },
+            {
+              "title": "Genome Editing – Liu Group",
+              "url": "https://www.liugroup.us/research-overview/genome-editing",
+              "snippet": "In 2019 the Liu group developed prime editing, a new approach to genome editing in which a reverse transcriptase directly copies edited DNA sequences into a specified target site from an extended guide RNA without requiring double-stranded DNA breaks or donor DNA templates. Prime editing is highly versatile, and can mediate all possible base-to-base conversions, insertions, deletions, and combinations thereof, at target locations near or far from PAM sequences, in a variety of human cell lines [...] of human cell lines and primary mouse cortical neurons. Prime editing shows higher or similar efficiency and fewer byproducts than homology-directed repair, complementary strengths and weaknesses compared to base editing, and much lower off-target editing than Cas9 nuclease at known Cas9 off-target sites. Prime editing substantially expands the scope and capabilities of genome editing, and in principle can correct the vast majority of known genetic variants associated with human diseases. [...] Video Description (from TED Talks): In a story of scientific discovery, chemical biologist David R. Liu shares a breakthrough: his lab’s development of base editors that can rewrite DNA. This crucial step in genome editing takes the promise of CRISPR to the next level: if CRISPR proteins are molecular scissors, programmed to cut specific DNA sequences, then base editors are pencils, capable of directly rewriting one DNA letter into another. Learn more about how these molecular machines work —",
+              "provider": "tavily",
+              "providers": [
+                "tavily"
+              ],
+              "score": 0.4358415,
+              "rank": 5,
+              "retrieved_at": "2026-11-14T08:28:58.175275142+08:00"
+            }
+          ],
+          "duration": 296
+        }
+      ],
+      "results": [
+        {
+          "title": "At Chardan Conference, David Liu Foresees First Prime Editing Clinical Trial in 2024",
+          "url": "https://www.genengnews.com/gen-edge/at-chardan-conference-david-liu-foresees-first-prime-editing-clinical-trial-in-2024/",
+          "snippet": "NEW YORK—David R. Liu, PhD, the ... to join base editing in human clinical trials in less than a year. “\u003cstrong\u003eLikely the first clinical trial will be in 2024\u003c/strong\u003e,” Liu said, speaking via video at the Chardan 7th Annual Genetic Medicines ...",
+          "provider": "brave",
+          "providers": [
+            "brave"
+          ],
+          "rank": 1,
+          "retrieved_at": "2026-11-14T08:28:57.911363543+08:00"
+        },
+        {
+          "title": "The Rockefeller University » Base Editing and Prime Editing: Engineered Proteins that Precisely Correct Pathogenic Mutations in Cells, Animals, and Patients",
+          "url": "https://www.rockefeller.edu/events-and-lectures/56946-tba-240/",
+          "snippet": "Prime editing has recently been used to rescue animal models of genetic diseases including sickle-cell disease, metabolic liver diseases, and genetic blindness, and is \u003cstrong\u003eanticipated to be cleared for clinical trials in 2024\u003c/strong\u003e. Base editing and prime editing enable precise target gene correction, ...",
+          "provider": "brave",
+          "providers": [
+            "brave",
+            "tavily"
+          ],
+          "rank": 2,
+          "retrieved_at": "2026-11-14T08:28:57.911364068+08:00"
+        },
+        {
+          "title": "David Liu Wins 2025 Breakthrough Prize for Base Editing and Prime Editing | The Scientist",
+          "url": "https://www.the-scientist.com/david-liu-wins-2025-breakthrough-prize-for-base-editing-and-prime-editing-72888",
+          "snippet": "In 2019, the same year that the ... the first clinical trial of a prime editing therapy, which was \u003cstrong\u003edesigned to treat chronic granulomatous disease\u003c/strong\u003e, a genetic immune deficiency that leads to recurrent life-threatening ...",
+          "provider": "brave",
+          "providers": [
+            "brave"
+          ],
+          "rank": 3,
+          "retrieved_at": "2026-11-14T08:28:57.911364278+08:00"
+        },
+        {
+          "title": "Q\u0026A: David Liu’s bold vision to make on-demand treatments routine for life-threatening rare genetic diseases | Broad Institute",
+          "url": "https://www.broadinstitute.org/news/qa-one-scientists-bold-vision-make-demand-treatments-routine-life-threatening-rare-genetic",
+          "snippet": "Others use prime editing, a technique Liu’s group pioneered three years later that can make any kind of small DNA correction. Together, these technologies have entered at least 19 clinical trials, with clinical results from seven of those trials reported so far — all showing that the base edit or prime edit resulted in patient benefit.",
+          "provider": "brave",
+          "providers": [
+            "brave"
+          ],
+          "rank": 4,
+          "retrieved_at": "2026-11-14T08:28:57.911364379+08:00"
+        },
+        {
+          "title": "ASGCT 2024: David Liu Touts Rapid Evolution of Gene-Sized Programmable Editing Technologies",
+          "url": "https://www.genengnews.com/topics/genome-editing/asgct-2024-david-liu-touts-rapid-evolution-of-gene-sized-programmable-editing-technologies/",
+          "snippet": "David Liu, PhD, \u003cstrong\u003edevoted a few slides summarizing the clinical progress of base and prime editing platforms in diseases as wide ranging as spinal muscular atrophy, sickle cell disease, and progeria. There are at least nine base editing clinical trials underway, with three having reported initial findings\u003c/strong\u003e...",
+          "provider": "brave",
+          "providers": [
+            "brave"
+          ],
+          "rank": 5,
+          "retrieved_at": "2026-11-14T08:28:57.911364479+08:00"
+        },
+        {
+          "title": "‘Prime Editing’ Corrects Genetic Mutations Causing Rare Childhood Brain Disease | HHMI",
+          "url": "https://www.hhmi.org/news/prime-editing-corrects-genetic-mutations-causing-rare-childhood-brain-disease",
+          "snippet": "### The Background\n\nPrime editing, which can make insertions, deletions, and substitutions up to hundreds of base pairs long in the genome, was developed in 2019 by Liu’s team and has already been successfully tested in a clinical trial for another rare genetic disease.\n\n### The Impact\n\nThis marks the first time that prime editing has been used to address a neurological disease in animals, offering hope for treating people with AHC and other genetic brain disorders. [...] HHMI Investigator David R. Liu and researchers at the Broad Institute and Jackson Laboratory developed prime editing treatments to directly repair five different genetic mutations that cause alternating hemiplegia of childhood or AHC — a rare genetic disease that causes paralysis and seizures in infants and leads to developmental delays and intellectual disability. Mice that received the treatment had far fewer and less severe symptomsexternal link, opens in a new tab of AHC and survived more [...] A team led by HHMI Investigator David Liu used prime editing — a precise and versatile form of gene editing — to correct the root cause of a rare and severe neurological disorder in a laboratory model. The new research suggests a potential path to treating the disease that currently has no cure or effective treatment.\n\n \n \n\nInvestigator, Harvard University",
+          "provider": "tavily",
+          "providers": [
+            "tavily"
+          ],
+          "score": 0.61254144,
+          "rank": 1,
+          "retrieved_at": "2026-11-14T08:28:58.175274215+08:00"
+        },
+        {
+          "title": "Prime editing: therapeutic advances and mechanistic insights | Gene Therapy",
+          "url": "https://www.nature.com/articles/s41434-024-00499-1",
+          "snippet": "Since the Liu lab’s original paper , a litany of studies has contributed towards enhancing the efficiency of prime editing – a key aspect towards shifting this tech to the clinic. These range from targeting cellular processes, sequence optimisation and design, through to spatial reconfiguration of each functional component of the PE system. One of the best examples of this came through a Repair-seq CRISPRi library screen by Liu’s group, indicating that repression of the MMR pathway could [...] The secondary structure of RNA duplexes can impact prime editing efficiency. In creating a 3’ trimmed evopreQ1 (tevopreQ1) or mpknot RNA pseudoknot to stabilise plasmid-expressed pegRNAs, David Liu’s team provided a mechanism for limiting 3’ exonuclease degradation of the pegRNA . Addition of these 3’ motifs to a pegRNA is denoted as an engineered pegRNA (epegRNA). In some cases, a linker sequence between the PBS and 3’ motif was shown to further improve editing efficiency; however, this too [...] David Liu and colleagues have added to the suite of smaller PEs to overcome the challenge of cargo size. However, having initially tried screening a large range of naturally occurring RTs from diverse phylogenetic origins, as well as a rational engineering approach to create improved PEs without improvements on the original, the authors switched to a phage-assisted continuous evolution (PACE) approach . One aim was to make a more compact PE to enhance delivery options using two different",
+          "provider": "tavily",
+          "providers": [
+            "tavily"
+          ],
+          "score": 0.50491315,
+          "rank": 3,
+          "retrieved_at": "2026-11-14T08:28:58.175274714+08:00"
+        },
+        {
+          "title": "Gene Editing Pioneer David Liu Developing Drug to Prevent Alzheimer's - Business Insider",
+          "url": "https://www.businessinsider.com/gene-editing-pioneer-david-liu-developing-drug-to-prevent-alzheimers-2021-11",
+          "snippet": "David Liu is best known as one of the pioneers of the experimental science of editing people's genes.\n\nLiu's laboratory at the Broad Institute of MIT and Harvard was the birthplace of two new types of gene-editing called base and prime editing, that swap out segments of the DNA strand without cutting into it. He and other experts estimate could be more precise and have less unintended effects than other forms of gene-editing like CRISPR. [...] Liu and his research team zeroed in on this gene as they were developing the first base editing technology between 2013 and 2015. It was a somewhat arbitrary idea initially, Liu said, but checked all of the boxes: There was strong science linking APOE2 to Alzheimer's disease and promising signs that base editing could tweak that gene.",
+          "provider": "tavily",
+          "providers": [
+            "tavily"
+          ],
+          "score": 0.43734282,
+          "rank": 4,
+          "retrieved_at": "2026-11-14T08:28:58.175274956+08:00"
+        },
+        {
+          "title": "Genome Editing – Liu Group",
+          "url": "https://www.liugroup.us/research-overview/genome-editing",
+          "snippet": "In 2019 the Liu group developed prime editing, a new approach to genome editing in which a reverse transcriptase directly copies edited DNA sequences into a specified target site from an extended guide RNA without requiring double-stranded DNA breaks or donor DNA templates. Prime editing is highly versatile, and can mediate all possible base-to-base conversions, insertions, deletions, and combinations thereof, at target locations near or far from PAM sequences, in a variety of human cell lines [...] of human cell lines and primary mouse cortical neurons. Prime editing shows higher or similar efficiency and fewer byproducts than homology-directed repair, complementary strengths and weaknesses compared to base editing, and much lower off-target editing than Cas9 nuclease at known Cas9 off-target sites. Prime editing substantially expands the scope and capabilities of genome editing, and in principle can correct the vast majority of known genetic variants associated with human diseases. [...] Video Description (from TED Talks): In a story of scientific discovery, chemical biologist David R. Liu shares a breakthrough: his lab’s development of base editors that can rewrite DNA. This crucial step in genome editing takes the promise of CRISPR to the next level: if CRISPR proteins are molecular scissors, programmed to cut specific DNA sequences, then base editors are pencils, capable of directly rewriting one DNA letter into another. Learn more about how these molecular machines work —",
+          "provider": "tavily",
+          "providers": [
+            "tavily"
+          ],
+          "score": 0.4358415,
+          "rank": 5,
+          "retrieved_at": "2026-11-14T08:28:58.175275142+08:00"
+        }
+      ],
+      "duration": 0
+    },
+    {
+      "query": "mRNA vaccine Nobel Prize 2023 Kariko Weissman",
+      "fetched_count": 10,
+      "unique_count": 8,
+      "count": 8,
+      "provider_stats": [
+        {
+          "provider": "brave",
+          "result_count": 5,
+          "results": [
+            {
+              "title": "Press release: The Nobel Prize in Physiology or Medicine 2023 - NobelPrize.org",
+              "url": "https://www.nobelprize.org/prizes/medicine/2023/press-release/",
+              "snippet": "The Nobel Prize in Physiology or Medicine 2023 was awarded jointly to Katalin Karikó and Drew Weissman \u0026quot;\u003cstrong\u003efor their discoveries concerning nucleoside base modifications that enabled the development of effective mRNA vaccines against COVID-19\u003c/strong\u003e\u0026quot;",
+              "provider": "brave",
+              "providers": [
+                "brave"
+              ],
+              "rank": 1,
+              "retrieved_at": "2026-11-14T08:28:57.931922047+08:00"
+            },
+            {
+              "title": "The Nobel Prize in Physiology or Medicine 2023 - Advanced information - NobelPrize.org",
+              "url": "https://www.nobelprize.org/prizes/medicine/2023/advanced-information/",
+              "snippet": "The Nobel Prize in Physiology or Medicine 2023 was awarded jointly to Katalin Karikó and Drew Weissman \u0026quot;\u003cstrong\u003efor their discoveries concerning nucleoside base modifications that enabled the development of effective mRNA vaccines against COVID-19\u003c/strong\u003e\u0026quot;",
+              "provider": "brave",
+              "providers": [
+                "brave"
+              ],
+              "rank": 2,
+              "retrieved_at": "2026-11-14T08:28:57.931922741+08:00"
+            },
+            {
+              "title": "From rejection to the Nobel Prize: Karikó and Weissman’s pioneering work on mRNA vaccines, and the need for diversity and inclusion in translational immunology - PMC",
+              "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10663363/",
+              "snippet": "Katalin Karikó and Drew Weissman were given the 2023 Nobel Prize in Physiology or Medicine \u003cstrong\u003efor their findings of nucleoside base modifications that lead to the development of effective mRNA vaccines against COVID-19.\u003c/strong\u003e This was a remarkable ...",
+              "provider": "brave",
+              "providers": [
+                "brave"
+              ],
+              "rank": 3,
+              "retrieved_at": "2026-11-14T08:28:57.93192297+08:00"
+            },
+            {
+              "title": "Nobel Prize in medicine awarded to Katalin Kariko and Drew Weissman - The Washington Post",
+              "url": "https://www.washingtonpost.com/science/2023/10/02/nobel-prize-medicine/",
+              "snippet": "The Nobel Prize in medicine was awarded Monday to two scientists whose \u003cstrong\u003eresearch laid the groundwork for messenger RNA vaccines that transformed the threat of the coronavirus pandemic\u003c/strong\u003e.",
+              "provider": "brave",
+              "providers": [
+                "brave"
+              ],
+              "rank": 4,
+              "retrieved_at": "2026-11-14T08:28:57.931923119+08:00"
+            },
+            {
+              "title": "The Nobel Prize in Physiology or Medicine 2023 - NobelPrize.org",
+              "url": "https://www.nobelprize.org/prizes/medicine/2023/summary/",
+              "snippet": "The Nobel Prize in Physiology or Medicine 2023 was awarded jointly to Katalin Karikó and Drew Weissman \u0026quot;\u003cstrong\u003efor their discoveries concerning nucleoside base modifications that enabled the development of effective mRNA vaccines against COVID-19\u003c/strong\u003e\u0026quot;",
+              "provider": "brave",
+              "providers": [
+                "brave"
+              ],
+              "rank": 5,
+              "retrieved_at": "2026-11-14T08:28:57.931923327+08:00"
+            }
+          ],
+          "duration": 2354348801
+        },
+        {
+          "provider": "tavily",
+          "result_count": 5,
+          "results": [
+            {
+              "title": "From rejection to the Nobel Prize: Karikó and Weissman’s pioneering work on mRNA vaccines, and the need for diversity and inclusion in translational immunology",
+              "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10663363",
+              "snippet": "Katalin Karikó and Drew Weissman were given the 2023 Nobel Prize in Physiology or Medicine for their findings of nucleoside base modifications that lead to the development of effective mRNA vaccines against COVID-19. This was a remarkable achievement, given that their initial manuscript was rejected by Nature and Science in 2005. The development of mRNA vaccines lagged for more than a decade for several reasons, including the lack of funding, the perceived risks of the technology, and the [...] On October 2, 2023, Katalin Karikó and Drew Weissman were awarded the Nobel Prize in Physiology or Medicine (1) “for their discoveries concerning nucleoside base modifications that enabled the development of effective mRNA vaccines against COVID-19”. This was a remarkable achievement, given that their initial manuscript on the topic was rejected by Nature and Science in 2005 (2), with the reviewers stating that the work was “not novel” and “not of interest to the broad readership.” Dr. Karikó [...] technology, and the scepticism of many scientists. Furthermore, Karikó and Weissman’s study appeared to be technical and difficult to understand. The COVID-19 pandemic, on the other hand, has shown the importance of mRNA vaccine technology. COVID-19 mRNA vaccines have been highly effective in preventing serious illness, hospitalization, and death. The Nobel Prize for Karikó and Weissman highlights the importance of perseverance, diversity, and inclusion in translational immunology. We need to",
+              "provider": "tavily",
+              "providers": [
+                "tavily"
+              ],
+              "score": 0.84273374,
+              "rank": 1,
+              "retrieved_at": "2026-11-14T08:28:58.372357624+08:00"
+            },
+            {
+              "title": "Agostini, Krausz and L'Huillier win 2023 Nobel Prize in Physics",
+              "url": "https://www.cnbc.com/2023/10/03/agostini-krausz-and-lhuillier-win-2023-nobel-prize-in-physics.html",
+              "snippet": "Physics is the second Nobel to be awarded this week after Hungarian scientist Katalin Kariko and U.S. colleague Drew Weissman won the medicine prize for making mRNA molecule discoveries that paved the way for COVID-19 vaccines.\n\nCreated in the will of dynamite inventor and businessman Alfred Nobel, the prizes for achievements in science, literature and peace have been awarded since 1901 with a few interruptions, becoming the arguably highest honour for scientists everywhere.",
+              "provider": "tavily",
+              "providers": [
+                "tavily"
+              ],
+              "score": 0.78199726,
+              "rank": 2,
+              "retrieved_at": "2026-11-14T08:28:58.372358265+08:00"
+            },
+            {
+              "title": "Press release: The Nobel Prize in Physiology or Medicine 2023 - NobelPrize.org",
+              "url": "https://www.nobelprize.org/prizes/medicine/2023/press-release",
+              "snippet": "## The breakthrough\n\nKarikó and Weissman noticed that dendritic cells recognize in vitro transcribed mRNA as a foreign substance, which leads to their activation and the release of inflammatory signaling molecules. They wondered why the in vitro transcribed mRNA was recognized as foreign while mRNA from mammalian cells did not give rise to the same reaction. Karikó and Weissman realized that some critical properties must distinguish the different types of mRNA. [...] alterations in their bases, which they delivered to dendritic cells. The results were striking: The inflammatory response was almost abolished when base modifications were included in the mRNA. This was a paradigm change in our understanding of how cells recognize and respond to different forms of mRNA. Karikó and Weissman immediately understood that their discovery had profound significance for using mRNA as therapy. These seminal results were published in 2005, fifteen years before the [...] In further studies published in 2008 and 2010, Karikó and Weissman showed that the delivery of mRNA generated with base modifications markedly increased protein production compared to unmodified mRNA. The effect was due to the reduced activation of an enzyme that regulates protein production. Through their discoveries that base modifications both reduced inflammatory responses and increased protein production, Karikó and Weissman had eliminated critical obstacles on the way to clinical",
+              "provider": "tavily",
+              "providers": [
+                "tavily"
+              ],
+              "score": 0.77321637,
+              "rank": 3,
+              "retrieved_at": "2026-11-14T08:28:58.372358478+08:00"
+            },
+            {
+              "title": "The scientist whose research was key to developing the COVID vaccines was demoted, had her salary cut, and threatened with deportation. Today, she won the Nobel Prize",
+              "url": "https://finance.yahoo.com/news/scientist-whose-research-key-developing-201756793.html",
+              "snippet": "Katalin Karikó, now a vicepresident at BioNTech, and her colleague Drew Weissman of the University of Pennsylvania, received this year's Nobel Prize for Physiology or Medicine for work on messenger RNA, or mRNA. Announced Monday, the Nobel Foundation said their work was \"critical\" to the rapid development of the first vaccines against the coronavirus in 2020. [...] This marked a \"'paradigm change,\" the Nobel Foundation wrote, praising Karikó for staying \"true to her vision of realizing mRNA as a therapeutic despite encountering difficulties in convincing research funders of the significance of her project.\" (Penn still holds the patent to the duo's research, local station WHYY reported.) [...] In a statement, a UPenn spokesperson called Kariko and Weissman \"outstanding scientists\" and called their Nobel \"deeply deserved.\"",
+              "provider": "tavily",
+              "providers": [
+                "tavily"
+              ],
+              "score": 0.72661966,
+              "rank": 4,
+              "retrieved_at": "2026-11-14T08:28:58.372358596+08:00"
+            },
+            {
+              "title": "Nobel Prize winner raised a two-time Olympic gold medalist",
+              "url": "https://www.cnbc.com/2023/10/08/nobel-prize-winner-raised-a-two-time-olympic-gold-medalist-.html",
+              "snippet": "Related Stories\n\nOn Monday, Katalin Karikó won the Nobel Prize in Physiology and Medicine. Her research with Drew Weissman, with whom she shares the prize, laid the foundation for the Covid-19 vaccines developed by BioNTech-Pfizer and Moderna. [...] Karikó's career serves as a lesson in perseverance. Her work on mRNA, the genetic messenger that sends DNA instructions to make specific proteins, was often dismissed. During her time at the University of Pennsylvania she had trouble securing grant funding and bounced from lab to lab.\n\nDespite being \"demoted four times,\" she says she never considered shifting her focus. [...] \"When I was doing the research I could see the promise,\" she tells CNBC Make It. \"In 1989, no one thought that mRNA was useful.\"\n\nTo her, the constant, albeit tiny, progress made the late hours worth it.\n\n\"I felt successful when others considered me unsuccessful because I was in full control of what I was doing,\" she says.\n\nHer persistence and confidence didn't just make her a good scientist, she says. Those qualities also made her a good parent.",
+              "provider": "tavily",
+              "providers": [
+                "tavily"
+              ],
+              "score": 0.62509483,
+              "rank": 5,
+              "retrieved_at": "2026-11-14T08:28:58.372358714+08:00"
+            }
+          ],
+          "duration": 597
+        }
+      ],
+      "results": [
+        {
+          "title": "Press release: The Nobel Prize in Physiology or Medicine 2023 - NobelPrize.org",
+          "url": "https://www.nobelprize.org/prizes/medicine/2023/press-release/",
+          "snippet": "The Nobel Prize in Physiology or Medicine 2023 was awarded jointly to Katalin Karikó and Drew Weissman \u0026quot;\u003cstrong\u003efor their discoveries concerning nucleoside base modifications that enabled the development of effective mRNA vaccines against COVID-19\u003c/strong\u003e\u0026quot;",
+          "provider": "brave",
+          "providers": [
+            "brave",
+            "tavily"
+          ],
+          "rank": 1,
+          "retrieved_at": "2026-11-14T08:28:57.931922047+08:00"
+        },
+        {
+          "title": "The Nobel Prize in Physiology or Medicine 2023 - Advanced information - NobelPrize.org",
+          "url": "https://www.nobelprize.org/prizes/medicine/2023/advanced-information/",
+          "snippet": "The Nobel Prize in Physiology or Medicine 2023 was awarded jointly to Katalin Karikó and Drew Weissman \u0026quot;\u003cstrong\u003efor their discoveries concerning nucleoside base modifications that enabled the development of effective mRNA vaccines against COVID-19\u003c/strong\u003e\u0026quot;",
+          "provider": "brave",
+          "providers": [
+            "brave"
+          ],
+          "rank": 2,
+          "retrieved_at": "2026-11-14T08:28:57.931922741+08:00"
+        },
+        {
+          "title": "From rejection to the Nobel Prize: Karikó and Weissman’s pioneering work on mRNA vaccines, and the need for diversity and inclusion in translational immunology - PMC",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10663363/",
+          "snippet": "Katalin Karikó and Drew Weissman were given the 2023 Nobel Prize in Physiology or Medicine \u003cstrong\u003efor their findings of nucleoside base modifications that lead to the development of effective mRNA vaccines against COVID-19.\u003c/strong\u003e This was a remarkable ...",
+          "provider": "brave",
+          "providers": [
+            "brave",
+            "tavily"
+          ],
+          "rank": 3,
+          "retrieved_at": "2026-11-14T08:28:57.93192297+08:00"
+        },
+        {
+          "title": "Nobel Prize in medicine awarded to Katalin Kariko and Drew Weissman - The Washington Post",
+          "url": "https://www.washingtonpost.com/science/2023/10/02/nobel-prize-medicine/",
+          "snippet": "The Nobel Prize in medicine was awarded Monday to two scientists whose \u003cstrong\u003eresearch laid the groundwork for messenger RNA vaccines that transformed the threat of the coronavirus pandemic\u003c/strong\u003e.",
+          "provider": "brave",
+          "providers": [
+            "brave"
+          ],
+          "rank": 4,
+          "retrieved_at": "2026-11-14T08:28:57.931923119+08:00"
+        },
+        {
+          "title": "The Nobel Prize in Physiology or Medicine 2023 - NobelPrize.org",
+          "url": "https://www.nobelprize.org/prizes/medicine/2023/summary/",
+          "snippet": "The Nobel Prize in Physiology or Medicine 2023 was awarded jointly to Katalin Karikó and Drew Weissman \u0026quot;\u003cstrong\u003efor their discoveries concerning nucleoside base modifications that enabled the development of effective mRNA vaccines against COVID-19\u003c/strong\u003e\u0026quot;",
+          "provider": "brave",
+          "providers": [
+            "brave"
+          ],
+          "rank": 5,
+          "retrieved_at": "2026-11-14T08:28:57.931923327+08:00"
+        },
+        {
+          "title": "Agostini, Krausz and L'Huillier win 2023 Nobel Prize in Physics",
+          "url": "https://www.cnbc.com/2023/10/03/agostini-krausz-and-lhuillier-win-2023-nobel-prize-in-physics.html",
+          "snippet": "Physics is the second Nobel to be awarded this week after Hungarian scientist Katalin Kariko and U.S. colleague Drew Weissman won the medicine prize for making mRNA molecule discoveries that paved the way for COVID-19 vaccines.\n\nCreated in the will of dynamite inventor and businessman Alfred Nobel, the prizes for achievements in science, literature and peace have been awarded since 1901 with a few interruptions, becoming the arguably highest honour for scientists everywhere.",
+          "provider": "tavily",
+          "providers": [
+            "tavily"
+          ],
+          "score": 0.78199726,
+          "rank": 2,
+          "retrieved_at": "2026-11-14T08:28:58.372358265+08:00"
+        },
+        {
+          "title": "The scientist whose research was key to developing the COVID vaccines was demoted, had her salary cut, and threatened with deportation. Today, she won the Nobel Prize",
+          "url": "https://finance.yahoo.com/news/scientist-whose-research-key-developing-201756793.html",
+          "snippet": "Katalin Karikó, now a vicepresident at BioNTech, and her colleague Drew Weissman of the University of Pennsylvania, received this year's Nobel Prize for Physiology or Medicine for work on messenger RNA, or mRNA. Announced Monday, the Nobel Foundation said their work was \"critical\" to the rapid development of the first vaccines against the coronavirus in 2020. [...] This marked a \"'paradigm change,\" the Nobel Foundation wrote, praising Karikó for staying \"true to her vision of realizing mRNA as a therapeutic despite encountering difficulties in convincing research funders of the significance of her project.\" (Penn still holds the patent to the duo's research, local station WHYY reported.) [...] In a statement, a UPenn spokesperson called Kariko and Weissman \"outstanding scientists\" and called their Nobel \"deeply deserved.\"",
+          "provider": "tavily",
+          "providers": [
+            "tavily"
+          ],
+          "score": 0.72661966,
+          "rank": 4,
+          "retrieved_at": "2026-11-14T08:28:58.372358596+08:00"
+        },
+        {
+          "title": "Nobel Prize winner raised a two-time Olympic gold medalist",
+          "url": "https://www.cnbc.com/2023/10/08/nobel-prize-winner-raised-a-two-time-olympic-gold-medalist-.html",
+          "snippet": "Related Stories\n\nOn Monday, Katalin Karikó won the Nobel Prize in Physiology and Medicine. Her research with Drew Weissman, with whom she shares the prize, laid the foundation for the Covid-19 vaccines developed by BioNTech-Pfizer and Moderna. [...] Karikó's career serves as a lesson in perseverance. Her work on mRNA, the genetic messenger that sends DNA instructions to make specific proteins, was often dismissed. During her time at the University of Pennsylvania she had trouble securing grant funding and bounced from lab to lab.\n\nDespite being \"demoted four times,\" she says she never considered shifting her focus. [...] \"When I was doing the research I could see the promise,\" she tells CNBC Make It. \"In 1989, no one thought that mRNA was useful.\"\n\nTo her, the constant, albeit tiny, progress made the late hours worth it.\n\n\"I felt successful when others considered me unsuccessful because I was in full control of what I was doing,\" she says.\n\nHer persistence and confidence didn't just make her a good scientist, she says. Those qualities also made her a good parent.",
+          "provider": "tavily",
+          "providers": [
+            "tavily"
+          ],
+          "score": 0.62509483,
+          "rank": 5,
+          "retrieved_at": "2026-11-14T08:28:58.372358714+08:00"
+        }
+      ],
+      "duration": 0
+    },
+    {
+      "query": "gene therapy price per patient 2024 Zolgensma Hemgenix",
+      "fetched_count": 10,
+      "unique_count": 9,
+      "count": 9,
+      "provider_stats": [
+        {
+          "provider": "brave",
+          "result_count": 5,
+          "results": [
+            {
+              "title": "Gene Therapy Pricing: The Economics of Million-Dollar Cures | IntuitionLabs",
+              "url": "https://intuitionlabs.ai/articles/gene-therapy-pricing-economics",
+              "snippet": "For HemA, Roctavian (valoctocogene roxaparvovec, BioMarin) was approved in the EU in 2022 and the US in June 2023 at $2.9M; non-gene options include Emicizumab (Hemlibra). For HemB, Hemgenix (CSL Behring, \u003cstrong\u003e$3.5M\u003c/strong\u003e) was approved in late 2022, and ...",
+              "provider": "brave",
+              "providers": [
+                "brave"
+              ],
+              "rank": 1,
+              "retrieved_at": "2026-11-14T08:28:57.931907346+08:00"
+            },
+            {
+              "title": "With costs up to $4.5M, cell and gene therapies redefine norms",
+              "url": "https://www.drugdiscoverytrends.com/how-price-safety-and-efficacy-shape-the-cell-and-gene-therapy-landscape/",
+              "snippet": "For instance, ICER suggested a price benchmark of $2.9 million for Hemgenix (actual cost is $3,5 million), considering potential cost offsets, and a range of \u003cstrong\u003e$1.1 to $2.1 million\u003c/strong\u003e for Zolgensma (actual cost is $2.125 million).",
+              "provider": "brave",
+              "providers": [
+                "brave"
+              ],
+              "rank": 2,
+              "retrieved_at": "2026-11-14T08:28:57.931907923+08:00"
+            },
+            {
+              "title": "Gene therapies and genetically modified cellular therapies",
+              "url": "https://www.cvshealth.com/content/dam/enterprise/cvs-enterprise/pdfs/2024/gene-therapies/CVS-Gene-Therapy-White-Paper-Aug-2024-Updates.pdf",
+              "snippet": "Gene therapies and · genetically modified · cellular therapies · Balancing access, coverage · and affordability for · breakthrough therapeutics · Gene therapies and genetically modified cellular therapies · In this · white paper · • The basics. . . . . . . . . . . . . . . 3",
+              "provider": "brave",
+              "providers": [
+                "brave"
+              ],
+              "rank": 3,
+              "retrieved_at": "2026-11-14T08:28:57.931908027+08:00"
+            },
+            {
+              "title": "Value and Pricing Models for Gene Therapy Replacements:",
+              "url": "https://pioneerinstitute.org/wp-content/uploads/GeneTherapy-WP-3-24-R.pdf",
+              "snippet": "whether this is an equivalent price ... $776,000 annually,42,43 or $1.5 to · $3.8 million for five years. One-time treatment with Hemgenix is priced at \u003cstrong\u003e$3.5 million\u003c/strong\u003e,44 which...",
+              "provider": "brave",
+              "providers": [
+                "brave"
+              ],
+              "rank": 4,
+              "retrieved_at": "2026-11-14T08:28:57.93190813+08:00"
+            },
+            {
+              "title": "Who’s Paying for Million-Dollar Gene Therapies? - BioSpace",
+              "url": "https://www.biospace.com/who-s-paying-for-million-dollar-gene-therapies",
+              "snippet": "Bob Lojewski, senior vice president and general manager of CSL Behring North America, said that private payers have been largely receptive to the \u003cstrong\u003e$3.5 million\u003c/strong\u003e price tag of the company’s HEMGENIX, a gene therapy treatment for hemophilia B.",
+              "provider": "brave",
+              "providers": [
+                "brave"
+              ],
+              "rank": 5,
+              "retrieved_at": "2026-11-14T08:28:57.931908226+08:00"
+            }
+          ],
+          "duration": 2354349821
+        },
+        {
+          "provider": "tavily",
+          "result_count": 5,
+          "results": [
+            {
+              "title": "With costs up to $4.5M, cell and gene therapies redefine norms",
+              "url": "https://www.drugdiscoverytrends.com/how-price-safety-and-efficacy-shape-the-cell-and-gene-therapy-landscape",
+              "snippet": "While many therapies offer significant clinical benefits, their cost-effectiveness remains a concern. The Institute for Clinical and Economic Review (ICER) has conducted analyses on several products, often recommending lower prices to meet commonly accepted cost-effectiveness thresholds. For instance, ICER suggested a price benchmark of $2.9 million for Hemgenix (actual cost is $3,5 million), considering potential cost offsets, and a range of $1.1 to $2.1 million for Zolgensma (actual cost is [...] | Drug Name | Type | Indication | Efficacy | Price (USD) | Approval Regions | FDA Approval Year |\n ---  ---  --- \n| BEQVEZ | Gene therapy | Hemophilia B | Significant reduction in annualized bleeding rate compared to pre-treatment period | To be announced | U.S. | 2024 |\n| ZOLGENSMA | Gene therapy | Spinal muscular atrophy | Sustained efficacy up to 7.5 years | $2,125,000 | U.S., EU, Japan | 2019 | [...] Cell and gene therapies often promise unparalleled treatment options for patients, but sometimes those benefits come at an extraordinary cost. The therapy class is responsible for the world’s most expensive drugs, including the recently FDA-approved gene therapy, Libmeldy, with a wholesale acquisition cost of $4.25 million. The prior record holder, Hemgenix, had a $3.5 million price tag. Similarly, the gene therapies Zynteglo and Skysona are priced at $2.8 million and $3 million per dose,",
+              "provider": "tavily",
+              "providers": [
+                "tavily"
+              ],
+              "score": 0.585516,
+              "rank": 1,
+              "retrieved_at": "2026-11-14T08:28:58.072501531+08:00"
+            },
+            {
+              "title": "Novartis data suggest payers getting breaks on gene therapy Zolgensma",
+              "url": "https://ca.finance.yahoo.com/news/novartis-data-suggest-payers-getting-151259274.html",
+              "snippet": "The figures would suggest it is receiving around $1.75 million per patient on average, a 17% discount to the U.S. list price. Novartis has said previously it was offering discounts to U.S. insurers on the condition they add Zolgensma to their policies to ensure quick authorisation. [...] Narasimhan also told reporters on Tuesday that insurers are seeking to tie payments to Zolgensma's long-term efficacy, but said he has seen no \"material uptake\" of five-year instalment plans that Novartis has suggested to help soften the financial burden.\n\nNovartis declined to confirm the average per-patient cost figure based on revenue and patients treated.\n\n(Reporting by John Miller; Editing by Michael Shields)\n\nTerms  and Privacy Policy\n\nPrivacy Dashboard\n\n## Recommended Stories [...] Reuters\n\n# Novartis data suggest payers getting breaks on gene therapy Zolgensma\n\nFILE PHOTO: Switzerland's national flag flies in front of the logo of Swiss drugmaker Novartis in Basel · Reuters\n\nReuters\n\n1 min read\n\n NOVN.SW\n\nZURICH (Reuters) - Novartis sales data on Tuesday suggested the Swiss drugmaker is reaping less than the $2.1 million U.S. list price for its gene therapy Zolgensma, as insurers may be getting breaks on the world's most-expensive one-time treatment.",
+              "provider": "tavily",
+              "providers": [
+                "tavily"
+              ],
+              "score": 0.52331376,
+              "rank": 2,
+              "retrieved_at": "2026-11-14T08:28:58.072502069+08:00"
+            },
+            {
+              "title": "Novartis' gene therapy Zolgensma will cost $2.1 million",
+              "url": "https://www.cnbc.com/2019/05/24/fda-approves-novartis-2-million-spinal-muscular-atrophy-gene-therapy.html",
+              "snippet": "The Food and Drug Administration on Friday approved Novartis' $2.1 million gene therapy for spinal muscular atrophy — making it the world's most expensive drug.\n\nThe therapy, Zolgensma, is a one-time treatment for spinal muscular atrophy, a muscle-wasting disease and leading genetic cause of infant mortality that affects one in every 11,000 births. Novartis had previously said it could price the treatment between $1.5 million to $5 million. [...] Novartis said the treatment will cost $2.1 million — or $425,000 a year spread out over five years. The company said it's \"working closely with insurers to create 5-year agreements based on success of the treatment as well as other novel pay-over-time options.\" It's currently in \"advanced discussions\" with more than 15 insurers on payment options. Shares of Novartis were up nearly 4% late-afternoon Friday. [...] \"Zolgensma is a historic advance for the treatment of SMA and a landmark one-time gene therapy,\" Novartis CEO Vas Narasimhan said a statement Friday. \"Our goal is to ensure broad patient access to this transformational medicine and to share value with the healthcare system.\"\n\nIn rationalizing the expensive price, Novartis said the one-time treatment costs 50% less than the 10-year cost of current chronic management of the disease.",
+              "provider": "tavily",
+              "providers": [
+                "tavily"
+              ],
+              "score": 0.49991667,
+              "rank": 3,
+              "retrieved_at": "2026-11-14T08:28:58.072502199+08:00"
+            },
+            {
+              "title": "Zolgensma and Gene Therapy: What is the Cost? — Summit Re",
+              "url": "https://www.summit-re.com/blog/2020/1/27/zolgensma-and-gene-therapy-what-is-the-cost",
+              "snippet": "Cost and Payment Plan: Zolgensma is a one-time infusion with an average whole price (AWP) of $2.4 million. If given to the appropriate individual at the right time, it would essentially cure that individual and eliminate the need for a lifetime of ongoing, expensive therapies. Summit Re contacted Novartis, which confirmed that Zolgensma is distributed by a limited number of pharmacies. In September 2019, we contacted each of the pharmacies for pricing, extended payment programs, etc. If [...] Zolgensma is the most recent gene therapy approved by the FDA on May 24, 2019. It is intended for use in children less than 2 years old with spinal muscular atrophy (SMA). It comes with a price of $2.4 million average whole price (AWP), and is believed to be the highest price set in pharmaceutical history for a one-time treatment. The next gene therapies anticipated to be approved by the FDA in 2020 are Zynteglo, which treats beta-thalassemia, and Valrox for Hemophilia A. Zynteglo has already [...] for three years. The predicted cost for Valrox is $2 million for the one-time treatment. Per the Wall Street Journal dated 16 January 2020, BioMarin Pharmaceutical Inc.is exploring pricing of its experimental gene therapy for hemophilia patients at between $2 million and $3 million. If it is approved, it may exceed Zolgensma as the most expensive drug in the world. Estimated sales of $1,210 million by 2024 are anticipated if approved.",
+              "provider": "tavily",
+              "providers": [
+                "tavily"
+              ],
+              "score": 0.4737333,
+              "rank": 4,
+              "retrieved_at": "2026-11-14T08:28:58.072502339+08:00"
+            },
+            {
+              "title": "AveXis Announces Innovative Zolgensma® Gene Therapy Access Programs for US Payers and Families",
+              "url": "https://finance.yahoo.com/news/avexis-announces-innovative-zolgensma-gene-164301786.html",
+              "snippet": "50% of the 10-year cost of current chronic SMA treatment (estimated at USD 4.1 million)\n 50% below 10-year treatment costs for genetic pediatric ultra-rare diseases (estimated at USD 4.4 million to USD 5.7 million)\\\n 50% below the ICER ultra-rare disease cost-effectiveness threshold; Zolgensma pricing places it at approximately USD 250,000 per quality-adjusted life-year (QALY) [...] One-time treatment with Zolgensma (onasemnogene abeparvovec-xioi) is designed to replace lifetime of chronic therapy for all pediatric patients with SMA\n Annualized cost of Zolgensma is USD 425,000 per year for 5 years: 50% less than multiple established value-based pricing benchmarks including the 10-year current cost of chronic SMA therapy [...] \"Zolgensma is a historic advance for the treatment of SMA and a landmark one-time gene therapy. Our goal is to ensure broad patient access to this transformational medicine and to share value with the healthcare system,\" said Vas Narasimhan, CEO of Novartis. \"We have used value based pricing frameworks to price Zolgensma at around 50% less than multiple established benchmarks including the 10-year current cost of chronic SMA therapy. In addition, the price of Zolgensma is expected to be within",
+              "provider": "tavily",
+              "providers": [
+                "tavily"
+              ],
+              "score": 0.43980747,
+              "rank": 5,
+              "retrieved_at": "2026-11-14T08:28:58.072502489+08:00"
+            }
+          ],
+          "duration": 284
+        }
+      ],
+      "results": [
+        {
+          "title": "Gene Therapy Pricing: The Economics of Million-Dollar Cures | IntuitionLabs",
+          "url": "https://intuitionlabs.ai/articles/gene-therapy-pricing-economics",
+          "snippet": "For HemA, Roctavian (valoctocogene roxaparvovec, BioMarin) was approved in the EU in 2022 and the US in June 2023 at $2.9M; non-gene options include Emicizumab (Hemlibra). For HemB, Hemgenix (CSL Behring, \u003cstrong\u003e$3.5M\u003c/strong\u003e) was approved in late 2022, and ...",
+          "provider": "brave",
+          "providers": [
+            "brave"
+          ],
+          "rank": 1,
+          "retrieved_at": "2026-11-14T08:28:57.931907346+08:00"
+        },
+        {
+          "title": "With costs up to $4.5M, cell and gene therapies redefine norms",
+          "url": "https://www.drugdiscoverytrends.com/how-price-safety-and-efficacy-shape-the-cell-and-gene-therapy-landscape/",
+          "snippet": "For instance, ICER suggested a price benchmark of $2.9 million for Hemgenix (actual cost is $3,5 million), considering potential cost offsets, and a range of \u003cstrong\u003e$1.1 to $2.1 million\u003c/strong\u003e for Zolgensma (actual cost is $2.125 million).",
+          "provider": "brave",
+          "providers": [
+            "brave",
+            "tavily"
+          ],
+          "rank": 2,
+          "retrieved_at": "2026-11-14T08:28:57.931907923+08:00"
+        },
+        {
+          "title": "Gene therapies and genetically modified cellular therapies",
+          "url": "https://www.cvshealth.com/content/dam/enterprise/cvs-enterprise/pdfs/2024/gene-therapies/CVS-Gene-Therapy-White-Paper-Aug-2024-Updates.pdf",
+          "snippet": "Gene therapies and · genetically modified · cellular therapies · Balancing access, coverage · and affordability for · breakthrough therapeutics · Gene therapies and genetically modified cellular therapies · In this · white paper · • The basics. . . . . . . . . . . . . . . 3",
+          "provider": "brave",
+          "providers": [
+            "brave"
+          ],
+          "rank": 3,
+          "retrieved_at": "2026-11-14T08:28:57.931908027+08:00"
+        },
+        {
+          "title": "Value and Pricing Models for Gene Therapy Replacements:",
+          "url": "https://pioneerinstitute.org/wp-content/uploads/GeneTherapy-WP-3-24-R.pdf",
+          "snippet": "whether this is an equivalent price ... $776,000 annually,42,43 or $1.5 to · $3.8 million for five years. One-time treatment with Hemgenix is priced at \u003cstrong\u003e$3.5 million\u003c/strong\u003e,44 which...",
+          "provider": "brave",
+          "providers": [
+            "brave"
+          ],
+          "rank": 4,
+          "retrieved_at": "2026-11-14T08:28:57.93190813+08:00"
+        },
+        {
+          "title": "Who’s Paying for Million-Dollar Gene Therapies? - BioSpace",
+          "url": "https://www.biospace.com/who-s-paying-for-million-dollar-gene-therapies",
+          "snippet": "Bob Lojewski, senior vice president and general manager of CSL Behring North America, said that private payers have been largely receptive to the \u003cstrong\u003e$3.5 million\u003c/strong\u003e price tag of the company’s HEMGENIX, a gene therapy treatment for hemophilia B.",
+          "provider": "brave",
+          "providers": [
+            "brave"
+          ],
+          "rank": 5,
+          "retrieved_at": "2026-11-14T08:28:57.931908226+08:00"
+        },
+        {
+          "title": "Novartis data suggest payers getting breaks on gene therapy Zolgensma",
+          "url": "https://ca.finance.yahoo.com/news/novartis-data-suggest-payers-getting-151259274.html",
+          "snippet": "The figures would suggest it is receiving around $1.75 million per patient on average, a 17% discount to the U.S. list price. Novartis has said previously it was offering discounts to U.S. insurers on the condition they add Zolgensma to their policies to ensure quick authorisation. [...] Narasimhan also told reporters on Tuesday that insurers are seeking to tie payments to Zolgensma's long-term efficacy, but said he has seen no \"material uptake\" of five-year instalment plans that Novartis has suggested to help soften the financial burden.\n\nNovartis declined to confirm the average per-patient cost figure based on revenue and patients treated.\n\n(Reporting by John Miller; Editing by Michael Shields)\n\nTerms  and Privacy Policy\n\nPrivacy Dashboard\n\n## Recommended Stories [...] Reuters\n\n# Novartis data suggest payers getting breaks on gene therapy Zolgensma\n\nFILE PHOTO: Switzerland's national flag flies in front of the logo of Swiss drugmaker Novartis in Basel · Reuters\n\nReuters\n\n1 min read\n\n NOVN.SW\n\nZURICH (Reuters) - Novartis sales data on Tuesday suggested the Swiss drugmaker is reaping less than the $2.1 million U.S. list price for its gene therapy Zolgensma, as insurers may be getting breaks on the world's most-expensive one-time treatment.",
+          "provider": "tavily",
+          "providers": [
+            "tavily"
+          ],
+          "score": 0.52331376,
+          "rank": 2,
+          "retrieved_at": "2026-11-14T08:28:58.072502069+08:00"
+        },
+        {
+          "title": "Novartis' gene therapy Zolgensma will cost $2.1 million",
+          "url": "https://www.cnbc.com/2019/05/24/fda-approves-novartis-2-million-spinal-muscular-atrophy-gene-therapy.html",
+          "snippet": "The Food and Drug Administration on Friday approved Novartis' $2.1 million gene therapy for spinal muscular atrophy — making it the world's most expensive drug.\n\nThe therapy, Zolgensma, is a one-time treatment for spinal muscular atrophy, a muscle-wasting disease and leading genetic cause of infant mortality that affects one in every 11,000 births. Novartis had previously said it could price the treatment between $1.5 million to $5 million. [...] Novartis said the treatment will cost $2.1 million — or $425,000 a year spread out over five years. The company said it's \"working closely with insurers to create 5-year agreements based on success of the treatment as well as other novel pay-over-time options.\" It's currently in \"advanced discussions\" with more than 15 insurers on payment options. Shares of Novartis were up nearly 4% late-afternoon Friday. [...] \"Zolgensma is a historic advance for the treatment of SMA and a landmark one-time gene therapy,\" Novartis CEO Vas Narasimhan said a statement Friday. \"Our goal is to ensure broad patient access to this transformational medicine and to share value with the healthcare system.\"\n\nIn rationalizing the expensive price, Novartis said the one-time treatment costs 50% less than the 10-year cost of current chronic management of the disease.",
+          "provider": "tavily",
+          "providers": [
+            "tavily"
+          ],
+          "score": 0.49991667,
+          "rank": 3,
+          "retrieved_at": "2026-11-14T08:28:58.072502199+08:00"
+        },
+        {
+          "title": "Zolgensma and Gene Therapy: What is the Cost? — Summit Re",
+          "url": "https://www.summit-re.com/blog/2020/1/27/zolgensma-and-gene-therapy-what-is-the-cost",
+          "snippet": "Cost and Payment Plan: Zolgensma is a one-time infusion with an average whole price (AWP) of $2.4 million. If given to the appropriate individual at the right time, it would essentially cure that individual and eliminate the need for a lifetime of ongoing, expensive therapies. Summit Re contacted Novartis, which confirmed that Zolgensma is distributed by a limited number of pharmacies. In September 2019, we contacted each of the pharmacies for pricing, extended payment programs, etc. If [...] Zolgensma is the most recent gene therapy approved by the FDA on May 24, 2019. It is intended for use in children less than 2 years old with spinal muscular atrophy (SMA). It comes with a price of $2.4 million average whole price (AWP), and is believed to be the highest price set in pharmaceutical history for a one-time treatment. The next gene therapies anticipated to be approved by the FDA in 2020 are Zynteglo, which treats beta-thalassemia, and Valrox for Hemophilia A. Zynteglo has already [...] for three years. The predicted cost for Valrox is $2 million for the one-time treatment. Per the Wall Street Journal dated 16 January 2020, BioMarin Pharmaceutical Inc.is exploring pricing of its experimental gene therapy for hemophilia patients at between $2 million and $3 million. If it is approved, it may exceed Zolgensma as the most expensive drug in the world. Estimated sales of $1,210 million by 2024 are anticipated if approved.",
+          "provider": "tavily",
+          "providers": [
+            "tavily"
+          ],
+          "score": 0.4737333,
+          "rank": 4,
+          "retrieved_at": "2026-11-14T08:28:58.072502339+08:00"
+        },
+        {
+          "title": "AveXis Announces Innovative Zolgensma® Gene Therapy Access Programs for US Payers and Families",
+          "url": "https://finance.yahoo.com/news/avexis-announces-innovative-zolgensma-gene-164301786.html",
+          "snippet": "50% of the 10-year cost of current chronic SMA treatment (estimated at USD 4.1 million)\n 50% below 10-year treatment costs for genetic pediatric ultra-rare diseases (estimated at USD 4.4 million to USD 5.7 million)\\\n 50% below the ICER ultra-rare disease cost-effectiveness threshold; Zolgensma pricing places it at approximately USD 250,000 per quality-adjusted life-year (QALY) [...] One-time treatment with Zolgensma (onasemnogene abeparvovec-xioi) is designed to replace lifetime of chronic therapy for all pediatric patients with SMA\n Annualized cost of Zolgensma is USD 425,000 per year for 5 years: 50% less than multiple established value-based pricing benchmarks including the 10-year current cost of chronic SMA therapy [...] \"Zolgensma is a historic advance for the treatment of SMA and a landmark one-time gene therapy. Our goal is to ensure broad patient access to this transformational medicine and to share value with the healthcare system,\" said Vas Narasimhan, CEO of Novartis. \"We have used value based pricing frameworks to price Zolgensma at around 50% less than multiple established benchmarks including the 10-year current cost of chronic SMA therapy. In addition, the price of Zolgensma is expected to be within",
+          "provider": "tavily",
+          "providers": [
+            "tavily"
+          ],
+          "score": 0.43980747,
+          "rank": 5,
+          "retrieved_at": "2026-11-14T08:28:58.072502489+08:00"
+        }
+      ],
+      "duration": 0
+    },
+    {
+      "query": "DNA synthesis cost per base pair 2024",
+      "fetched_count": 10,
+      "unique_count": 8,
+      "count": 8,
+      "provider_stats": [
+        {
+          "provider": "brave",
+          "result_count": 5,
+          "results": [
+            {
+              "title": "Pricing - Gene Synthesis Cost| Bio Basic",
+              "url": "https://www.biobasic.com/genes-pricing/",
+              "snippet": "Why pay more for research? Gene synthesis cost begins at \u003cstrong\u003e$0.07 per base pair\u003c/strong\u003e here at Bio Basic, offers the highest quality genes at the most affordable rates",
+              "provider": "brave",
+              "providers": [
+                "brave"
+              ],
+              "rank": 1,
+              "retrieved_at": "2026-11-14T08:28:58.275055535+08:00"
+            },
+            {
+              "title": "Gene Synthesis Services | Twist Bioscience",
+              "url": "https://www.twistbioscience.com/products/genes",
+              "snippet": "You never need to compromise on gene synthesis again. We deliver affordable, reliable, quality DNA fast. Every time. ... Get the most from your budget with \u003cstrong\u003eGene Fragments from 7¢ per base, Clonal Genes from 9¢ per base, and Complex Clonal Genes from 12¢ per base\u003c/strong\u003e.",
+              "provider": "brave",
+              "providers": [
+                "brave"
+              ],
+              "rank": 2,
+              "retrieved_at": "2026-11-14T08:28:58.27505603+08:00"
+            },
+            {
+              "title": "Gene Fragment Synthesis Cost Guide: What You Pay and Why It Varies-Nucleic Acid Synthesis Technology | Custom Oligo Pool - Dynegene",
+              "url": "https://www.dynegene.com/en/detail-499.html",
+              "snippet": "The price of synthetic gene fragments has fallen dramatically over the past decade. What cost more than $1.00 per base pair in the early 2000s now starts at \u003cstrong\u003e$0.07–$0.09 per base pair\u003c/strong\u003e for standard gene fragments from major synthesis providers, with the market increasingly competitive as new ...",
+              "provider": "brave",
+              "providers": [
+                "brave"
+              ],
+              "rank": 3,
+              "retrieved_at": "2026-11-14T08:28:58.275056153+08:00"
+            },
+            {
+              "title": "Carlson curve",
+              "url": "https://grokipedia.com/page/carlson_curve",
+              "snippet": "As of 2024, the cost of sequencing a human genome has fallen to \u003cstrong\u003eapproximately $200\u003c/strong\u003e, a dramatic reduction that has fueled the rise of direct-to-consumer genetic testing services such as 23andMe, which now serve millions of users annually.",
+              "provider": "brave",
+              "providers": [
+                "brave"
+              ],
+              "rank": 4,
+              "retrieved_at": "2026-11-14T08:28:58.275056463+08:00"
+            },
+            {
+              "title": "Cost-Effective Method of Gene Synthesis by Sequencing from Microchip-Derived Oligos for Droplet Cloning",
+              "url": "https://www.scirp.org/journal/paperinformation?paperid=135556",
+              "snippet": "Current genes are \u003cstrong\u003e7 - 30 cents\u003c/strong\u003e depending on the assembly and sequencing methods performed. Demand for gene synthesis has been increasing for the past few decades, yet available methods remain expensive.",
+              "provider": "brave",
+              "providers": [
+                "brave"
+              ],
+              "rank": 5,
+              "retrieved_at": "2026-11-14T08:28:58.275056561+08:00"
+            }
+          ],
+          "duration": 2697135169
+        },
+        {
+          "provider": "tavily",
+          "result_count": 5,
+          "results": [
+            {
+              "title": "Gene Synthesis Services | Twist Bioscience",
+              "url": "https://www.twistbioscience.com/products/genes",
+              "snippet": "Scale: 1 µg – 4 µg | 4 µg – 10 µg | 10 µg – 100 µg | 100 µg – 1 mg†\n\nPrice (by complexity level):  \n 0.3 – 1.8 kb: 9¢/bp (Low/Medium) | 12¢/bp (High)‡  \n 1.8 – 3.2 kb: 13¢/bp (Low/Medium) | 18¢/bp (High)  \n 3.2 – 7.0 kb: 18¢/bp (Low/Medium) | 23¢/bp (High)  \n Cloning: Cloning vector: $35 | Expression vector: $55 | Custom vector: $75\n\nTurnaround time (in business days): Express: 4 – 7 | Standard: 10 | High complexity: 15 [...] You never need to compromise on gene synthesis again.  \nWe deliver affordable, reliable, quality DNA fast. Every time.\n\nStart order\n\n## Keep your projects on track with Twist Gene Synthesis\n\n \n\n  ### Affordable pricing at every level of complexity\n\n  Get the most from your budget with Gene Fragments from 7¢ per base, Clonal Genes from 9¢ per base, and Complex Clonal Genes from 12¢ per base.\n \n\n  ### Reliable synthesis with predictable turnaround [...] Keep to plan with detailed order tracking. Get realistic manufacturability data before you order. Get status updates in real time as your DNA is made.\n\nGene synthesis from\n\n$0.07/bp\n\nDelivered as fast as\n\n2 BD\\\n\nWith an acceptance rate of\n\n\u003e99.5%\n\nGene synthesis offerings\n\n## The best way to get your DNA\n\n \n\n### Clonal Genes\n\nFor researchers that need reliable, sequence-perfect DNA they can drop into downstream workflows\n\nLength: 0.3 kb – 7.0 kb",
+              "provider": "tavily",
+              "providers": [
+                "tavily"
+              ],
+              "score": 0.46742296,
+              "rank": 1,
+              "retrieved_at": "2026-11-14T08:28:57.937510453+08:00"
+            },
+            {
+              "title": "The Long and Winding Road: On-Demand DNA Synthesis in High Demand",
+              "url": "https://www.genengnews.com/topics/genome-editing/the-long-and-winding-road-on-demand-dna-synthesis-in-high-demand",
+              "snippet": "DNA synthesis companies such as Twist offer the ability to make complex and large amounts of DNA quickly at prices that are finally becoming more affordable. Twist’s silicon-based high-throughput gene synthesis platform makes high-quality gene fragments for as little as $0.07 per bp and perfect clonal gene sequences verified by Next-Generation Sequencing for as little as $0.09 per bp. [...] years, there has been a general trend toward gene synthesis costs falling to $0.01 per bp, as opposed to less than the $1–2 per Gigabase offered by the latest next-generation sequencing tools.7 [...] The cost of sequencing has plummeted for the past 10–15 years at a pace that has outstripped Moore’s law. The cost of a human genome sequence decreased from an estimated $1 million in 2007, to $1000 in 2014, and today it is nearing $100, with the Illumina NovaSeq X series and Ultima Genomics UG100 claiming costs of $200 and $100 per genome, respectively. But the affordability of custom DNA synthesis has not kept pace and the cost remains relatively high. For the past several years, there has",
+              "provider": "tavily",
+              "providers": [
+                "tavily"
+              ],
+              "score": 0.46532673,
+              "rank": 2,
+              "retrieved_at": "2026-11-14T08:28:57.937510741+08:00"
+            },
+            {
+              "title": "Cost-Effective Method of Gene Synthesis by Sequencing from Microchip-Derived Oligos for Droplet Cloning",
+              "url": "https://www.scirp.org/journal/paperinformation?paperid=135556",
+              "snippet": "to $0.01/base pair (bp) for large-scale applications. Presently, these genes range from $0.07 to $0.30, depending on the sequencing and assembly methods applied (#ref3). Therefore, new methods should be developed to progress toward the goal of minimizing the cost of constructing genes with high accuracy and widespread use (#ref3) (#ref5) (#ref6). [...] Gene synthesis allows for mutagenesis and molecular cloning without the need for an original template, which has great potential to facilitate high-throughput screening of genetic variants. However, the current methods used for gene synthesis, especially for longer sequences, are expensive and time-consuming (#ref3) (#ref5) (#ref6). Scientists and industry stakeholders have worked to decrease the cost of gene synthesis for multiple decades, potentially reducing the cost down to $0.01/base pair [...] The cost of gene synthesis in this study aims to reach the goal of under $0.01/bp. Here, we demonstrate that with low viabilities of accurate sequences manually, future methods of gene synthesis can perform these methods digitally or incorporate more machines. Additionally, this method exceeds expectations of current gene synthesis costs. Compared to present costs of 7 - 30 cents/base, this method with 0.8 cents/base is cheaper and more efficient. There were a few limitations to this study. Due",
+              "provider": "tavily",
+              "providers": [
+                "tavily"
+              ],
+              "score": 0.45910648,
+              "rank": 3,
+              "retrieved_at": "2026-11-14T08:28:57.937510857+08:00"
+            },
+            {
+              "title": "Securing Benchtop DNA Synthesizers | IFP",
+              "url": "https://ifp.org/securing-benchtop-dna-synthesizers",
+              "snippet": "| Cost of cheapest 5 kbp benchtop DNA synthesizer in 2030 (2024 USD) | $190,000 [25th-75th %: $112,000-$298,000] | Significant uncertainty. Averaging between the base rate provided by cheapest available oligo synthesizers and expensive additions to existing machines |\n| Number of benchtops sold worldwide that can synthesize 1 kbp | 92 [25th – 75th %: 17 – 297] | Significant uncertainty about demand and existence of these capabilities by 2030 | [...] Fig 1. The probability distributions for expected availability of 5kbp and 10kbp benchtop DNA synthesizers. 5kbp synthesizers (purple) are expected around 2029, while 10kbp synthesizers (green) are expected 2030-2031. Overlapping widespread curves reflect significant uncertainty.\n\n \n\nFig 2. The predicted cost distribution for a 5kbp benchtop DNA synthesizer in 2030. The probability density peaks around $190,000 (2024 USD), with the 25th-75th percentile range spanning from $112,000 to $298,000.",
+              "provider": "tavily",
+              "providers": [
+                "tavily"
+              ],
+              "score": 0.4056842,
+              "rank": 4,
+              "retrieved_at": "2026-11-14T08:28:57.937511049+08:00"
+            },
+            {
+              "title": "DNA Synthesis and Sequencing Costs and Productivity for 2025 — synthesis",
+              "url": "http://www.synthesis.cc/synthesis/2025/5/dna-synthesis-and-sequencing-costs-and-productivity-for-2025",
+              "snippet": "asserted to fall in the range from $.00001 to $.001 per base. [...] The price per base of DNA sequencing and synthesis — reading and writing DNA — based on price surveys and industry interviews. Until recently, most synthetic genes (the red line) were assembled from short oligonucleotides (oligos) synthesized in large volumes on columns (pink line). Now genes can be readily assembled from oligos synthesized in very small volumes on arrays, though data on the usage and price of array oligos is difficult to pin down; prices for array oligos are asserted to fall [...] The productivity of DNA synthesis and sequencing, measured as bases per person per day, using commercially available instruments, and compared to Moore's Law, which is a proxy for IT productivity. Productivity in sequencing DNA has increased much faster than Moore's Law in recent years. Productivity in synthesizing DNA must certainly have increased substantially for privately developed and assembled synthesizers, but no new synthesis instruments, and no relevant performance figures, have been",
+              "provider": "tavily",
+              "providers": [
+                "tavily"
+              ],
+              "score": 0.37364724,
+              "rank": 5,
+              "retrieved_at": "2026-11-14T08:28:57.937511146+08:00"
+            }
+          ],
+          "duration": 515
+        }
+      ],
+      "results": [
+        {
+          "title": "Pricing - Gene Synthesis Cost| Bio Basic",
+          "url": "https://www.biobasic.com/genes-pricing/",
+          "snippet": "Why pay more for research? Gene synthesis cost begins at \u003cstrong\u003e$0.07 per base pair\u003c/strong\u003e here at Bio Basic, offers the highest quality genes at the most affordable rates",
+          "provider": "brave",
+          "providers": [
+            "brave"
+          ],
+          "rank": 1,
+          "retrieved_at": "2026-11-14T08:28:58.275055535+08:00"
+        },
+        {
+          "title": "Gene Synthesis Services | Twist Bioscience",
+          "url": "https://www.twistbioscience.com/products/genes",
+          "snippet": "You never need to compromise on gene synthesis again. We deliver affordable, reliable, quality DNA fast. Every time. ... Get the most from your budget with \u003cstrong\u003eGene Fragments from 7¢ per base, Clonal Genes from 9¢ per base, and Complex Clonal Genes from 12¢ per base\u003c/strong\u003e.",
+          "provider": "brave",
+          "providers": [
+            "brave",
+            "tavily"
+          ],
+          "rank": 2,
+          "retrieved_at": "2026-11-14T08:28:58.27505603+08:00"
+        },
+        {
+          "title": "Gene Fragment Synthesis Cost Guide: What You Pay and Why It Varies-Nucleic Acid Synthesis Technology | Custom Oligo Pool - Dynegene",
+          "url": "https://www.dynegene.com/en/detail-499.html",
+          "snippet": "The price of synthetic gene fragments has fallen dramatically over the past decade. What cost more than $1.00 per base pair in the early 2000s now starts at \u003cstrong\u003e$0.07–$0.09 per base pair\u003c/strong\u003e for standard gene fragments from major synthesis providers, with the market increasingly competitive as new ...",
+          "provider": "brave",
+          "providers": [
+            "brave"
+          ],
+          "rank": 3,
+          "retrieved_at": "2026-11-14T08:28:58.275056153+08:00"
+        },
+        {
+          "title": "Carlson curve",
+          "url": "https://grokipedia.com/page/carlson_curve",
+          "snippet": "As of 2024, the cost of sequencing a human genome has fallen to \u003cstrong\u003eapproximately $200\u003c/strong\u003e, a dramatic reduction that has fueled the rise of direct-to-consumer genetic testing services such as 23andMe, which now serve millions of users annually.",
+          "provider": "brave",
+          "providers": [
+            "brave"
+          ],
+          "rank": 4,
+          "retrieved_at": "2026-11-14T08:28:58.275056463+08:00"
+        },
+        {
+          "title": "Cost-Effective Method of Gene Synthesis by Sequencing from Microchip-Derived Oligos for Droplet Cloning",
+          "url": "https://www.scirp.org/journal/paperinformation?paperid=135556",
+          "snippet": "Current genes are \u003cstrong\u003e7 - 30 cents\u003c/strong\u003e depending on the assembly and sequencing methods performed. Demand for gene synthesis has been increasing for the past few decades, yet available methods remain expensive.",
+          "provider": "brave",
+          "providers": [
+            "brave",
+            "tavily"
+          ],
+          "rank": 5,
+          "retrieved_at": "2026-11-14T08:28:58.275056561+08:00"
+        },
+        {
+          "title": "The Long and Winding Road: On-Demand DNA Synthesis in High Demand",
+          "url": "https://www.genengnews.com/topics/genome-editing/the-long-and-winding-road-on-demand-dna-synthesis-in-high-demand",
+          "snippet": "DNA synthesis companies such as Twist offer the ability to make complex and large amounts of DNA quickly at prices that are finally becoming more affordable. Twist’s silicon-based high-throughput gene synthesis platform makes high-quality gene fragments for as little as $0.07 per bp and perfect clonal gene sequences verified by Next-Generation Sequencing for as little as $0.09 per bp. [...] years, there has been a general trend toward gene synthesis costs falling to $0.01 per bp, as opposed to less than the $1–2 per Gigabase offered by the latest next-generation sequencing tools.7 [...] The cost of sequencing has plummeted for the past 10–15 years at a pace that has outstripped Moore’s law. The cost of a human genome sequence decreased from an estimated $1 million in 2007, to $1000 in 2014, and today it is nearing $100, with the Illumina NovaSeq X series and Ultima Genomics UG100 claiming costs of $200 and $100 per genome, respectively. But the affordability of custom DNA synthesis has not kept pace and the cost remains relatively high. For the past several years, there has",
+          "provider": "tavily",
+          "providers": [
+            "tavily"
+          ],
+          "score": 0.46532673,
+          "rank": 2,
+          "retrieved_at": "2026-11-14T08:28:57.937510741+08:00"
+        },
+        {
+          "title": "Securing Benchtop DNA Synthesizers | IFP",
+          "url": "https://ifp.org/securing-benchtop-dna-synthesizers",
+          "snippet": "| Cost of cheapest 5 kbp benchtop DNA synthesizer in 2030 (2024 USD) | $190,000 [25th-75th %: $112,000-$298,000] | Significant uncertainty. Averaging between the base rate provided by cheapest available oligo synthesizers and expensive additions to existing machines |\n| Number of benchtops sold worldwide that can synthesize 1 kbp | 92 [25th – 75th %: 17 – 297] | Significant uncertainty about demand and existence of these capabilities by 2030 | [...] Fig 1. The probability distributions for expected availability of 5kbp and 10kbp benchtop DNA synthesizers. 5kbp synthesizers (purple) are expected around 2029, while 10kbp synthesizers (green) are expected 2030-2031. Overlapping widespread curves reflect significant uncertainty.\n\n \n\nFig 2. The predicted cost distribution for a 5kbp benchtop DNA synthesizer in 2030. The probability density peaks around $190,000 (2024 USD), with the 25th-75th percentile range spanning from $112,000 to $298,000.",
+          "provider": "tavily",
+          "providers": [
+            "tavily"
+          ],
+          "score": 0.4056842,
+          "rank": 4,
+          "retrieved_at": "2026-11-14T08:28:57.937511049+08:00"
+        },
+        {
+          "title": "DNA Synthesis and Sequencing Costs and Productivity for 2025 — synthesis",
+          "url": "http://www.synthesis.cc/synthesis/2025/5/dna-synthesis-and-sequencing-costs-and-productivity-for-2025",
+          "snippet": "asserted to fall in the range from $.00001 to $.001 per base. [...] The price per base of DNA sequencing and synthesis — reading and writing DNA — based on price surveys and industry interviews. Until recently, most synthetic genes (the red line) were assembled from short oligonucleotides (oligos) synthesized in large volumes on columns (pink line). Now genes can be readily assembled from oligos synthesized in very small volumes on arrays, though data on the usage and price of array oligos is difficult to pin down; prices for array oligos are asserted to fall [...] The productivity of DNA synthesis and sequencing, measured as bases per person per day, using commercially available instruments, and compared to Moore's Law, which is a proxy for IT productivity. Productivity in sequencing DNA has increased much faster than Moore's Law in recent years. Productivity in synthesizing DNA must certainly have increased substantially for privately developed and assembled synthesizers, but no new synthesis instruments, and no relevant performance figures, have been",
+          "provider": "tavily",
+          "providers": [
+            "tavily"
+          ],
+          "score": 0.37364724,
+          "rank": 5,
+          "retrieved_at": "2026-11-14T08:28:57.937511146+08:00"
+        }
+      ],
+      "duration": 0
+    },
+    {
+      "query": "synthetic biology market size 2024",
+      "fetched_count": 10,
+      "unique_count": 8,
+      "count": 8,
+      "provider_stats": [
+        {
+          "provider": "brave",
+          "result_count": 5,
+          "results": [
+            {
+              "title": "Synthetic Biology Market Report 2024-2029, By Tools, Technology, and Geo",
+              "url": "https://www.marketsandmarkets.com/Market-Reports/synthetic-biology-market-889.html",
+              "snippet": "The global synthetic biology market, valued at US$11.97 billion in 2023, stood at \u003cstrong\u003eUS$12.33 billion\u003c/strong\u003e in 2024 and is projected to advance at a resilient CAGR of 20.6% from 2024 to 2029, culminating in a forecasted valuation of US$31.52 billion ...",
+              "provider": "brave",
+              "providers": [
+                "brave"
+              ],
+              "rank": 1,
+              "retrieved_at": "2026-11-14T08:28:57.778073021+08:00"
+            },
+            {
+              "title": "Global Synthetic Biology Market Size and Industry Analysis",
+              "url": "https://www.bccresearch.com/market-research/biotechnology/synthetic-biology-global-markets.html",
+              "snippet": "BCC Research Market Analyst says global market for synthetic biology products was valued at $15.4 billion in 2023. The market is projected to grow from \u003cstrong\u003e$19.3 billion\u003c/strong\u003e in 2024 to $61.6 billion by the end of 2029.",
+              "provider": "brave",
+              "providers": [
+                "brave"
+              ],
+              "rank": 2,
+              "retrieved_at": "2026-11-14T08:28:57.778073552+08:00"
+            },
+            {
+              "title": "Synthetic Biology Market Size to Hit USD 80.70 Billion by 2034 - BioSpace",
+              "url": "https://www.biospace.com/press-releases/synthetic-biology-market-size-to-hit-usd-80-70-billion-by-2034",
+              "snippet": "According to Nova One Advisor, the global synthetic biology market size was estimated at \u003cstrong\u003eUSD 16.35 billion\u003c/strong\u003e in 2024 and is expected to hit around USD 80.70 billion by 2034, poised to grow at a CAGR of 17.31% from 2025 to 2034.",
+              "provider": "brave",
+              "providers": [
+                "brave"
+              ],
+              "rank": 3,
+              "retrieved_at": "2026-11-14T08:28:57.778073797+08:00"
+            },
+            {
+              "title": "Synthetic Biology Market Size, Share, Trends, Forecasts 2034",
+              "url": "https://www.zionmarketresearch.com/report/synthetic-biology-market-size",
+              "snippet": "The Global Synthetic Biology Market Size Was Worth \u003cstrong\u003eUSD 14.16 Billion\u003c/strong\u003e in 2024 and Is Expected To Reach USD 75.74 Billion by 2034, CAGR of 18.26%.",
+              "provider": "brave",
+              "providers": [
+                "brave"
+              ],
+              "rank": 4,
+              "retrieved_at": "2026-11-14T08:28:57.778073933+08:00"
+            },
+            {
+              "title": "Synthetic Biology Market Size | CAGR of 19.3%",
+              "url": "https://market.us/report/synthetic-biology-market/",
+              "snippet": "The Global Synthetic Biology Market Size is expected to be worth around \u003cstrong\u003eUS$ 96.4 Billion\u003c/strong\u003e by 2033, from US$ 16.5 Billion in 2023, growing at a CAGR of 19.3% during the forecast period from 2024 to 2033.",
+              "provider": "brave",
+              "providers": [
+                "brave"
+              ],
+              "rank": 5,
+              "retrieved_at": "2026-11-14T08:28:57.778074097+08:00"
+            }
+          ],
+          "duration": 2199653440
+        },
+        {
+          "provider": "tavily",
+          "result_count": 5,
+          "results": [
+            {
+              "title": "Synthetic Biology Market Report 2024-2029, By Tools, Technology, and Geo",
+              "url": "https://www.marketsandmarkets.com/Market-Reports/synthetic-biology-market-889.html",
+              "snippet": "The global synthetic biology market, valued at US$11.97 billion in 2023, stood at US$12.33 billion in 2024 and is projected to advance at a resilient CAGR of 20.6% from 2024 to 2029, culminating in a forecasted valuation of US$31.52 billion by the end of the period. Rising demand for bio-based products, growing demand for personalized therapies, especially in gene and cell therapies, and advancements in DNA sequencing and synthesis technologies are some of the factors accelerating the market [...] The global synthetic biology market is projected to grow from USD 12.33 billion in 2024 to USD 31.52 billion in 2029, demonstrating a robust CAGR of 20.6%.\n\nThe key drivers of the synthetic biology market include the rising demand for bio-based products, advancements in DNA sequencing, personalized therapies, and innovations in biopharmaceutical production and agricultural biotechnology. [...] The following is a breakdown of the primary respondents:\n\nTo know about the assumptions considered for the study, download the pdf brochure\n\n## Market Size Estimation\n\nBoth top-down and bottom-up approaches were used to estimate and validate the total size of the synthetic biology market. These methods were also used extensively to estimate the size of various subsegments in the market. The research methodology used to estimate the market size includes the following:\n\n## Data Triangulation",
+              "provider": "tavily",
+              "providers": [
+                "tavily"
+              ],
+              "score": 0.8272706,
+              "rank": 1,
+              "retrieved_at": "2026-11-14T08:28:58.173584383+08:00"
+            },
+            {
+              "title": "Synthetic Biology Market Size to Hit USD 80.70 Billion by 2034 - BioSpace",
+              "url": "https://www.biospace.com/press-releases/synthetic-biology-market-size-to-hit-usd-80-70-billion-by-2034",
+              "snippet": "According to Nova One Advisor, the global synthetic biology market size was estimated at USD 16.35 billion in 2024 and is expected to hit around USD 80.70 billion by 2034, poised to grow at a CAGR of 17.31% from 2025 to 2034. Synthetic biology has a wide range of applications across various fields such as medicine, agriculture, biofuel production, renewable energy, bioremediation, biosensors, and Industrial biotechnology. Synthetic biology has main goals in medicine such as enhancing treatment, [...] The Complete Study is Now Available for Immediate Access | Download the Sample Pages of this Report@\n\nSynthetic Biology Market Highlights:\n\n·         North America led the global market in 2024.\n\n·         Europe is projected to expand at a notable CAGR during the forecast period.\n\n·         The oligonucleotide/oligo pools and synthetic DNA segment contributed the highest market share in 2024. [...] North America held the dominant share of the synthetic biology market in 2024 due to recent developments in genetic engineering and growing demand for sustainable healthcare solutions. Rising spending in private organizations, government assistance, and favorable regulations. Scientists in North America from many industries have formed and commercialized products using synthetic biology, which contributes to the growth of the market.",
+              "provider": "tavily",
+              "providers": [
+                "tavily"
+              ],
+              "score": 0.7761143,
+              "rank": 2,
+              "retrieved_at": "2026-11-14T08:28:58.173584944+08:00"
+            },
+            {
+              "title": "Synthetic Biology Market Size, Trends, Growth Report 2032",
+              "url": "https://www.databridgemarketresearch.com/reports/global-synthetic-biology-market",
+              "snippet": "## Synthetic Biology Market Size\n\nGlobal synthetic biology market size was valued at USD 17.55 billion in 2024 and is projected to reach USD 90.16 billion by 2032, with a CAGR of 22.70% during the forecast period of 2025 to 2032.\n\nReport Scope and Market Segmentation [...] With a strong focus on precision, insight generation, and client impact, Tauqeer consistently delivers consulting outputs that meet the highest standards of quality and strategic relevance.\n\nLinkedin : Tauqeer Ahmad | LinkedIn\n\nDomain Assigned: Healthcare\n\nForecast Period 2025 - 2032\n\nCAGR 22.70%\n\n2024 Market Size USD 17.55 Billion\n\n2032 Market Size USD 90.16 Billion\n\nMarket Size Trend\n\n2024 USD 17.55 Billion\n\n2028 USD 39.78 Billion\n\n2032 USD 90.16 Billion\n\nRegional Dominance",
+              "provider": "tavily",
+              "providers": [
+                "tavily"
+              ],
+              "score": 0.76401234,
+              "rank": 3,
+              "retrieved_at": "2026-11-14T08:28:58.173585156+08:00"
+            },
+            {
+              "title": "Synthetic Biology Market Companies, Size \u0026 Trends 2026-2035",
+              "url": "https://www.precedenceresearch.com/synthetic-biology-market",
+              "snippet": "Global Synthetic Biology Market Revenue, By Product, 2022-2024 (US$ Bn)\n\n|  |  |  |  |\n ---  --- |\n| Product | 2023 | 2024 | 2025 |\n| Enzymes | 4.09 | 5.01 | 6.16 |\n| Oligonucleotide/Oligo Pools \u0026 Synthetic DNA | 5.83 | 7.16 | 8.83 |\n| Xeno-Nucleic Acids | 1.95 | 2.38 | 2.91 |\n| Cloning Technologies Kits | 3.27 | 3.99 | 4.90 |\n| Chassis Organism | 1.21 | 1.47 | 1.78 |\n\n### Application Insights\n\nWhy Did the Healthcare Segment Hold the Largest Share of the Synthetic Biology Market? [...] Global Synthetic Biology Market Revenue, By Application, 2022-2024 (US$ Bn)\n\n|  |  |  |  |\n ---  --- |\n| Application | 2023 | 2024 | 2025 |\n| Healthcare | 9.42 | 11.47 | 14.00 |\n| Non-Healthcare | 6.92 | 8.54 | 10.58 |\n\n### End-User Insights\n\nHow the Pharmaceutical and Biotechnology Companies Segment Dominated the Synthetic Biology Market? [...] Global Synthetic Biology Market Revenue, By Technology, 2022-2024 (US$ Bn)\n\n|  |  |  |  |\n ---  --- |\n| Technology | 2023 | 2024 | 2025 |\n| PCR | 4.59 | 5.63 | 6.92 |\n| NGS | 3.59 | 4.39 | 5.39 |\n| Bioprocessing | 1.96 | 2.39 | 2.92 |\n| Genome Editing | 2.96 | 3.64 | 4.49 |\n| Others | 3.26 | 3.97 | 4.85 |\n\n### Product Insights\n\nWhat Made Oligonucleotides the Leading Segment in the Synthetic Biology Market?",
+              "provider": "tavily",
+              "providers": [
+                "tavily"
+              ],
+              "score": 0.6338636,
+              "rank": 4,
+              "retrieved_at": "2026-11-14T08:28:58.173585318+08:00"
+            },
+            {
+              "title": "Synthetic Biology Market Size \u0026 Growth, Industry Report",
+              "url": "https://www.rootsanalysis.com/reports/synthetic-biology-market.html",
+              "snippet": "Currently, the synthetic biology market is valued at USD 23.88 billion and is poised to reach USD 130.67 billion by 2035. With growing interest of industrial players in synthetic biology for the development of green chemicals, biodegradable materials and biofuels, this market is continually expanding at a steady rate. In order to fulfill the demand, several industrial players have taken strategic initiatives including collaborations and partnerships. For instance, in June 2024, Bota Biosciences [...] In August 2024, Biomatter (a leading company in enzyme designing) raised €6.5 million during seed funding round co-led by the UVC Partners and Inventure. This investment will be utilized for advancements in the application of generative AI in synthetic biology.\n In September 2024, Constructive Bio, a company using deeply recoded synthetic genomes, engineered cellular machinery, and novel chemistry for novel drug development, raised USD 58 million in Series A financing. [...] ### Frequently Asked Questions\n\n### What is meant by synthetic biology?\n\nIt refers to the scientific field that harness the power of genetic engineering for modifying genes of the organism to use for a variety of purposes.\n\n### What is the current synthetic biology market size?\n\nThe synthetic biology market is expected to be valued at USD 23.88 billion in 2025.\n\n### How big is the synthetic biology market projected to reach by 2035?",
+              "provider": "tavily",
+              "providers": [
+                "tavily"
+              ],
+              "score": 0.60434055,
+              "rank": 5,
+              "retrieved_at": "2026-11-14T08:28:58.173585446+08:00"
+            }
+          ],
+          "duration": 559
+        }
+      ],
+      "results": [
+        {
+          "title": "Synthetic Biology Market Report 2024-2029, By Tools, Technology, and Geo",
+          "url": "https://www.marketsandmarkets.com/Market-Reports/synthetic-biology-market-889.html",
+          "snippet": "The global synthetic biology market, valued at US$11.97 billion in 2023, stood at \u003cstrong\u003eUS$12.33 billion\u003c/strong\u003e in 2024 and is projected to advance at a resilient CAGR of 20.6% from 2024 to 2029, culminating in a forecasted valuation of US$31.52 billion ...",
+          "provider": "brave",
+          "providers": [
+            "brave",
+            "tavily"
+          ],
+          "rank": 1,
+          "retrieved_at": "2026-11-14T08:28:57.778073021+08:00"
+        },
+        {
+          "title": "Global Synthetic Biology Market Size and Industry Analysis",
+          "url": "https://www.bccresearch.com/market-research/biotechnology/synthetic-biology-global-markets.html",
+          "snippet": "BCC Research Market Analyst says global market for synthetic biology products was valued at $15.4 billion in 2023. The market is projected to grow from \u003cstrong\u003e$19.3 billion\u003c/strong\u003e in 2024 to $61.6 billion by the end of 2029.",
+          "provider": "brave",
+          "providers": [
+            "brave"
+          ],
+          "rank": 2,
+          "retrieved_at": "2026-11-14T08:28:57.778073552+08:00"
+        },
+        {
+          "title": "Synthetic Biology Market Size to Hit USD 80.70 Billion by 2034 - BioSpace",
+          "url": "https://www.biospace.com/press-releases/synthetic-biology-market-size-to-hit-usd-80-70-billion-by-2034",
+          "snippet": "According to Nova One Advisor, the global synthetic biology market size was estimated at \u003cstrong\u003eUSD 16.35 billion\u003c/strong\u003e in 2024 and is expected to hit around USD 80.70 billion by 2034, poised to grow at a CAGR of 17.31% from 2025 to 2034.",
+          "provider": "brave",
+          "providers": [
+            "brave",
+            "tavily"
+          ],
+          "rank": 3,
+          "retrieved_at": "2026-11-14T08:28:57.778073797+08:00"
+        },
+        {
+          "title": "Synthetic Biology Market Size, Share, Trends, Forecasts 2034",
+          "url": "https://www.zionmarketresearch.com/report/synthetic-biology-market-size",
+          "snippet": "The Global Synthetic Biology Market Size Was Worth \u003cstrong\u003eUSD 14.16 Billion\u003c/strong\u003e in 2024 and Is Expected To Reach USD 75.74 Billion by 2034, CAGR of 18.26%.",
+          "provider": "brave",
+          "providers": [
+            "brave"
+          ],
+          "rank": 4,
+          "retrieved_at": "2026-11-14T08:28:57.778073933+08:00"
+        },
+        {
+          "title": "Synthetic Biology Market Size | CAGR of 19.3%",
+          "url": "https://market.us/report/synthetic-biology-market/",
+          "snippet": "The Global Synthetic Biology Market Size is expected to be worth around \u003cstrong\u003eUS$ 96.4 Billion\u003c/strong\u003e by 2033, from US$ 16.5 Billion in 2023, growing at a CAGR of 19.3% during the forecast period from 2024 to 2033.",
+          "provider": "brave",
+          "providers": [
+            "brave"
+          ],
+          "rank": 5,
+          "retrieved_at": "2026-11-14T08:28:57.778074097+08:00"
+        },
+        {
+          "title": "Synthetic Biology Market Size, Trends, Growth Report 2032",
+          "url": "https://www.databridgemarketresearch.com/reports/global-synthetic-biology-market",
+          "snippet": "## Synthetic Biology Market Size\n\nGlobal synthetic biology market size was valued at USD 17.55 billion in 2024 and is projected to reach USD 90.16 billion by 2032, with a CAGR of 22.70% during the forecast period of 2025 to 2032.\n\nReport Scope and Market Segmentation [...] With a strong focus on precision, insight generation, and client impact, Tauqeer consistently delivers consulting outputs that meet the highest standards of quality and strategic relevance.\n\nLinkedin : Tauqeer Ahmad | LinkedIn\n\nDomain Assigned: Healthcare\n\nForecast Period 2025 - 2032\n\nCAGR 22.70%\n\n2024 Market Size USD 17.55 Billion\n\n2032 Market Size USD 90.16 Billion\n\nMarket Size Trend\n\n2024 USD 17.55 Billion\n\n2028 USD 39.78 Billion\n\n2032 USD 90.16 Billion\n\nRegional Dominance",
+          "provider": "tavily",
+          "providers": [
+            "tavily"
+          ],
+          "score": 0.76401234,
+          "rank": 3,
+          "retrieved_at": "2026-11-14T08:28:58.173585156+08:00"
+        },
+        {
+          "title": "Synthetic Biology Market Companies, Size \u0026 Trends 2026-2035",
+          "url": "https://www.precedenceresearch.com/synthetic-biology-market",
+          "snippet": "Global Synthetic Biology Market Revenue, By Product, 2022-2024 (US$ Bn)\n\n|  |  |  |  |\n ---  --- |\n| Product | 2023 | 2024 | 2025 |\n| Enzymes | 4.09 | 5.01 | 6.16 |\n| Oligonucleotide/Oligo Pools \u0026 Synthetic DNA | 5.83 | 7.16 | 8.83 |\n| Xeno-Nucleic Acids | 1.95 | 2.38 | 2.91 |\n| Cloning Technologies Kits | 3.27 | 3.99 | 4.90 |\n| Chassis Organism | 1.21 | 1.47 | 1.78 |\n\n### Application Insights\n\nWhy Did the Healthcare Segment Hold the Largest Share of the Synthetic Biology Market? [...] Global Synthetic Biology Market Revenue, By Application, 2022-2024 (US$ Bn)\n\n|  |  |  |  |\n ---  --- |\n| Application | 2023 | 2024 | 2025 |\n| Healthcare | 9.42 | 11.47 | 14.00 |\n| Non-Healthcare | 6.92 | 8.54 | 10.58 |\n\n### End-User Insights\n\nHow the Pharmaceutical and Biotechnology Companies Segment Dominated the Synthetic Biology Market? [...] Global Synthetic Biology Market Revenue, By Technology, 2022-2024 (US$ Bn)\n\n|  |  |  |  |\n ---  --- |\n| Technology | 2023 | 2024 | 2025 |\n| PCR | 4.59 | 5.63 | 6.92 |\n| NGS | 3.59 | 4.39 | 5.39 |\n| Bioprocessing | 1.96 | 2.39 | 2.92 |\n| Genome Editing | 2.96 | 3.64 | 4.49 |\n| Others | 3.26 | 3.97 | 4.85 |\n\n### Product Insights\n\nWhat Made Oligonucleotides the Leading Segment in the Synthetic Biology Market?",
+          "provider": "tavily",
+          "providers": [
+            "tavily"
+          ],
+          "score": 0.6338636,
+          "rank": 4,
+          "retrieved_at": "2026-11-14T08:28:58.173585318+08:00"
+        },
+        {
+          "title": "Synthetic Biology Market Size \u0026 Growth, Industry Report",
+          "url": "https://www.rootsanalysis.com/reports/synthetic-biology-market.html",
+          "snippet": "Currently, the synthetic biology market is valued at USD 23.88 billion and is poised to reach USD 130.67 billion by 2035. With growing interest of industrial players in synthetic biology for the development of green chemicals, biodegradable materials and biofuels, this market is continually expanding at a steady rate. In order to fulfill the demand, several industrial players have taken strategic initiatives including collaborations and partnerships. For instance, in June 2024, Bota Biosciences [...] In August 2024, Biomatter (a leading company in enzyme designing) raised €6.5 million during seed funding round co-led by the UVC Partners and Inventure. This investment will be utilized for advancements in the application of generative AI in synthetic biology.\n In September 2024, Constructive Bio, a company using deeply recoded synthetic genomes, engineered cellular machinery, and novel chemistry for novel drug development, raised USD 58 million in Series A financing. [...] ### Frequently Asked Questions\n\n### What is meant by synthetic biology?\n\nIt refers to the scientific field that harness the power of genetic engineering for modifying genes of the organism to use for a variety of purposes.\n\n### What is the current synthetic biology market size?\n\nThe synthetic biology market is expected to be valued at USD 23.88 billion in 2025.\n\n### How big is the synthetic biology market projected to reach by 2035?",
+          "provider": "tavily",
+          "providers": [
+            "tavily"
+          ],
+          "score": 0.60434055,
+          "rank": 5,
+          "retrieved_at": "2026-11-14T08:28:58.173585446+08:00"
+        }
+      ],
+      "duration": 0
+    }
+  ],
+  "results": [
+    {
+      "title": "Gene Therapy Pricing: The Economics of Million-Dollar Cures | IntuitionLabs",
+      "url": "https://intuitionlabs.ai/articles/gene-therapy-pricing-economics",
+      "snippet": "For HemA, Roctavian (valoctocogene roxaparvovec, BioMarin) was approved in the EU in 2022 and the US in June 2023 at $2.9M; non-gene options include Emicizumab (Hemlibra). For HemB, Hemgenix (CSL Behring, \u003cstrong\u003e$3.5M\u003c/strong\u003e) was approved in late 2022, and ...",
+      "provider": "brave",
+      "providers": [
+        "brave"
+      ],
+      "rank": 1,
+      "retrieved_at": "2026-11-14T08:28:57.931907346+08:00"
+    },
+    {
+      "title": "With costs up to $4.5M, cell and gene therapies redefine norms",
+      "url": "https://www.drugdiscoverytrends.com/how-price-safety-and-efficacy-shape-the-cell-and-gene-therapy-landscape/",
+      "snippet": "For instance, ICER suggested a price benchmark of $2.9 million for Hemgenix (actual cost is $3,5 million), considering potential cost offsets, and a range of \u003cstrong\u003e$1.1 to $2.1 million\u003c/strong\u003e for Zolgensma (actual cost is $2.125 million).",
+      "provider": "brave",
+      "providers": [
+        "brave",
+        "tavily"
+      ],
+      "rank": 2,
+      "retrieved_at": "2026-11-14T08:28:57.931907923+08:00"
+    },
+    {
+      "title": "Gene therapies and genetically modified cellular therapies",
+      "url": "https://www.cvshealth.com/content/dam/enterprise/cvs-enterprise/pdfs/2024/gene-therapies/CVS-Gene-Therapy-White-Paper-Aug-2024-Updates.pdf",
+      "snippet": "Gene therapies and · genetically modified · cellular therapies · Balancing access, coverage · and affordability for · breakthrough therapeutics · Gene therapies and genetically modified cellular therapies · In this · white paper · • The basics. . . . . . . . . . . . . . . 3",
+      "provider": "brave",
+      "providers": [
+        "brave"
+      ],
+      "rank": 3,
+      "retrieved_at": "2026-11-14T08:28:57.931908027+08:00"
+    },
+    {
+      "title": "Value and Pricing Models for Gene Therapy Replacements:",
+      "url": "https://pioneerinstitute.org/wp-content/uploads/GeneTherapy-WP-3-24-R.pdf",
+      "snippet": "whether this is an equivalent price ... $776,000 annually,42,43 or $1.5 to · $3.8 million for five years. One-time treatment with Hemgenix is priced at \u003cstrong\u003e$3.5 million\u003c/strong\u003e,44 which...",
+      "provider": "brave",
+      "providers": [
+        "brave"
+      ],
+      "rank": 4,
+      "retrieved_at": "2026-11-14T08:28:57.93190813+08:00"
+    },
+    {
+      "title": "Who’s Paying for Million-Dollar Gene Therapies? - BioSpace",
+      "url": "https://www.biospace.com/who-s-paying-for-million-dollar-gene-therapies",
+      "snippet": "Bob Lojewski, senior vice president and general manager of CSL Behring North America, said that private payers have been largely receptive to the \u003cstrong\u003e$3.5 million\u003c/strong\u003e price tag of the company’s HEMGENIX, a gene therapy treatment for hemophilia B.",
+      "provider": "brave",
+      "providers": [
+        "brave"
+      ],
+      "rank": 5,
+      "retrieved_at": "2026-11-14T08:28:57.931908226+08:00"
+    },
+    {
+      "title": "Novartis data suggest payers getting breaks on gene therapy Zolgensma",
+      "url": "https://ca.finance.yahoo.com/news/novartis-data-suggest-payers-getting-151259274.html",
+      "snippet": "The figures would suggest it is receiving around $1.75 million per patient on average, a 17% discount to the U.S. list price. Novartis has said previously it was offering discounts to U.S. insurers on the condition they add Zolgensma to their policies to ensure quick authorisation. [...] Narasimhan also told reporters on Tuesday that insurers are seeking to tie payments to Zolgensma's long-term efficacy, but said he has seen no \"material uptake\" of five-year instalment plans that Novartis has suggested to help soften the financial burden.\n\nNovartis declined to confirm the average per-patient cost figure based on revenue and patients treated.\n\n(Reporting by John Miller; Editing by Michael Shields)\n\nTerms  and Privacy Policy\n\nPrivacy Dashboard\n\n## Recommended Stories [...] Reuters\n\n# Novartis data suggest payers getting breaks on gene therapy Zolgensma\n\nFILE PHOTO: Switzerland's national flag flies in front of the logo of Swiss drugmaker Novartis in Basel · Reuters\n\nReuters\n\n1 min read\n\n NOVN.SW\n\nZURICH (Reuters) - Novartis sales data on Tuesday suggested the Swiss drugmaker is reaping less than the $2.1 million U.S. list price for its gene therapy Zolgensma, as insurers may be getting breaks on the world's most-expensive one-time treatment.",
+      "provider": "tavily",
+      "providers": [
+        "tavily"
+      ],
+      "score": 0.52331376,
+      "rank": 2,
+      "retrieved_at": "2026-11-14T08:28:58.072502069+08:00"
+    },
+    {
+      "title": "Novartis' gene therapy Zolgensma will cost $2.1 million",
+      "url": "https://www.cnbc.com/2019/05/24/fda-approves-novartis-2-million-spinal-muscular-atrophy-gene-therapy.html",
+      "snippet": "The Food and Drug Administration on Friday approved Novartis' $2.1 million gene therapy for spinal muscular atrophy — making it the world's most expensive drug.\n\nThe therapy, Zolgensma, is a one-time treatment for spinal muscular atrophy, a muscle-wasting disease and leading genetic cause of infant mortality that affects one in every 11,000 births. Novartis had previously said it could price the treatment between $1.5 million to $5 million. [...] Novartis said the treatment will cost $2.1 million — or $425,000 a year spread out over five years. The company said it's \"working closely with insurers to create 5-year agreements based on success of the treatment as well as other novel pay-over-time options.\" It's currently in \"advanced discussions\" with more than 15 insurers on payment options. Shares of Novartis were up nearly 4% late-afternoon Friday. [...] \"Zolgensma is a historic advance for the treatment of SMA and a landmark one-time gene therapy,\" Novartis CEO Vas Narasimhan said a statement Friday. \"Our goal is to ensure broad patient access to this transformational medicine and to share value with the healthcare system.\"\n\nIn rationalizing the expensive price, Novartis said the one-time treatment costs 50% less than the 10-year cost of current chronic management of the disease.",
+      "provider": "tavily",
+      "providers": [
+        "tavily"
+      ],
+      "score": 0.49991667,
+      "rank": 3,
+      "retrieved_at": "2026-11-14T08:28:58.072502199+08:00"
+    },
+    {
+      "title": "Zolgensma and Gene Therapy: What is the Cost? — Summit Re",
+      "url": "https://www.summit-re.com/blog/2020/1/27/zolgensma-and-gene-therapy-what-is-the-cost",
+      "snippet": "Cost and Payment Plan: Zolgensma is a one-time infusion with an average whole price (AWP) of $2.4 million. If given to the appropriate individual at the right time, it would essentially cure that individual and eliminate the need for a lifetime of ongoing, expensive therapies. Summit Re contacted Novartis, which confirmed that Zolgensma is distributed by a limited number of pharmacies. In September 2019, we contacted each of the pharmacies for pricing, extended payment programs, etc. If [...] Zolgensma is the most recent gene therapy approved by the FDA on May 24, 2019. It is intended for use in children less than 2 years old with spinal muscular atrophy (SMA). It comes with a price of $2.4 million average whole price (AWP), and is believed to be the highest price set in pharmaceutical history for a one-time treatment. The next gene therapies anticipated to be approved by the FDA in 2020 are Zynteglo, which treats beta-thalassemia, and Valrox for Hemophilia A. Zynteglo has already [...] for three years. The predicted cost for Valrox is $2 million for the one-time treatment. Per the Wall Street Journal dated 16 January 2020, BioMarin Pharmaceutical Inc.is exploring pricing of its experimental gene therapy for hemophilia patients at between $2 million and $3 million. If it is approved, it may exceed Zolgensma as the most expensive drug in the world. Estimated sales of $1,210 million by 2024 are anticipated if approved.",
+      "provider": "tavily",
+      "providers": [
+        "tavily"
+      ],
+      "score": 0.4737333,
+      "rank": 4,
+      "retrieved_at": "2026-11-14T08:28:58.072502339+08:00"
+    },
+    {
+      "title": "AveXis Announces Innovative Zolgensma® Gene Therapy Access Programs for US Payers and Families",
+      "url": "https://finance.yahoo.com/news/avexis-announces-innovative-zolgensma-gene-164301786.html",
+      "snippet": "50% of the 10-year cost of current chronic SMA treatment (estimated at USD 4.1 million)\n 50% below 10-year treatment costs for genetic pediatric ultra-rare diseases (estimated at USD 4.4 million to USD 5.7 million)\\\n 50% below the ICER ultra-rare disease cost-effectiveness threshold; Zolgensma pricing places it at approximately USD 250,000 per quality-adjusted life-year (QALY) [...] One-time treatment with Zolgensma (onasemnogene abeparvovec-xioi) is designed to replace lifetime of chronic therapy for all pediatric patients with SMA\n Annualized cost of Zolgensma is USD 425,000 per year for 5 years: 50% less than multiple established value-based pricing benchmarks including the 10-year current cost of chronic SMA therapy [...] \"Zolgensma is a historic advance for the treatment of SMA and a landmark one-time gene therapy. Our goal is to ensure broad patient access to this transformational medicine and to share value with the healthcare system,\" said Vas Narasimhan, CEO of Novartis. \"We have used value based pricing frameworks to price Zolgensma at around 50% less than multiple established benchmarks including the 10-year current cost of chronic SMA therapy. In addition, the price of Zolgensma is expected to be within",
+      "provider": "tavily",
+      "providers": [
+        "tavily"
+      ],
+      "score": 0.43980747,
+      "rank": 5,
+      "retrieved_at": "2026-11-14T08:28:58.072502489+08:00"
+    },
+    {
+      "title": "Synthetic Biology Market Report 2024-2029, By Tools, Technology, and Geo",
+      "url": "https://www.marketsandmarkets.com/Market-Reports/synthetic-biology-market-889.html",
+      "snippet": "The global synthetic biology market, valued at US$11.97 billion in 2023, stood at \u003cstrong\u003eUS$12.33 billion\u003c/strong\u003e in 2024 and is projected to advance at a resilient CAGR of 20.6% from 2024 to 2029, culminating in a forecasted valuation of US$31.52 billion ...",
+      "provider": "brave",
+      "providers": [
+        "brave",
+        "tavily"
+      ],
+      "rank": 1,
+      "retrieved_at": "2026-11-14T08:28:57.778073021+08:00"
+    },
+    {
+      "title": "Global Synthetic Biology Market Size and Industry Analysis",
+      "url": "https://www.bccresearch.com/market-research/biotechnology/synthetic-biology-global-markets.html",
+      "snippet": "BCC Research Market Analyst says global market for synthetic biology products was valued at $15.4 billion in 2023. The market is projected to grow from \u003cstrong\u003e$19.3 billion\u003c/strong\u003e in 2024 to $61.6 billion by the end of 2029.",
+      "provider": "brave",
+      "providers": [
+        "brave"
+      ],
+      "rank": 2,
+      "retrieved_at": "2026-11-14T08:28:57.778073552+08:00"
+    },
+    {
+      "title": "Synthetic Biology Market Size to Hit USD 80.70 Billion by 2034 - BioSpace",
+      "url": "https://www.biospace.com/press-releases/synthetic-biology-market-size-to-hit-usd-80-70-billion-by-2034",
+      "snippet": "According to Nova One Advisor, the global synthetic biology market size was estimated at \u003cstrong\u003eUSD 16.35 billion\u003c/strong\u003e in 2024 and is expected to hit around USD 80.70 billion by 2034, poised to grow at a CAGR of 17.31% from 2025 to 2034.",
+      "provider": "brave",
+      "providers": [
+        "brave",
+        "tavily"
+      ],
+      "rank": 3,
+      "retrieved_at": "2026-11-14T08:28:57.778073797+08:00"
+    },
+    {
+      "title": "Synthetic Biology Market Size, Share, Trends, Forecasts 2034",
+      "url": "https://www.zionmarketresearch.com/report/synthetic-biology-market-size",
+      "snippet": "The Global Synthetic Biology Market Size Was Worth \u003cstrong\u003eUSD 14.16 Billion\u003c/strong\u003e in 2024 and Is Expected To Reach USD 75.74 Billion by 2034, CAGR of 18.26%.",
+      "provider": "brave",
+      "providers": [
+        "brave"
+      ],
+      "rank": 4,
+      "retrieved_at": "2026-11-14T08:28:57.778073933+08:00"
+    },
+    {
+      "title": "Synthetic Biology Market Size | CAGR of 19.3%",
+      "url": "https://market.us/report/synthetic-biology-market/",
+      "snippet": "The Global Synthetic Biology Market Size is expected to be worth around \u003cstrong\u003eUS$ 96.4 Billion\u003c/strong\u003e by 2033, from US$ 16.5 Billion in 2023, growing at a CAGR of 19.3% during the forecast period from 2024 to 2033.",
+      "provider": "brave",
+      "providers": [
+        "brave"
+      ],
+      "rank": 5,
+      "retrieved_at": "2026-11-14T08:28:57.778074097+08:00"
+    },
+    {
+      "title": "Synthetic Biology Market Size, Trends, Growth Report 2032",
+      "url": "https://www.databridgemarketresearch.com/reports/global-synthetic-biology-market",
+      "snippet": "## Synthetic Biology Market Size\n\nGlobal synthetic biology market size was valued at USD 17.55 billion in 2024 and is projected to reach USD 90.16 billion by 2032, with a CAGR of 22.70% during the forecast period of 2025 to 2032.\n\nReport Scope and Market Segmentation [...] With a strong focus on precision, insight generation, and client impact, Tauqeer consistently delivers consulting outputs that meet the highest standards of quality and strategic relevance.\n\nLinkedin : Tauqeer Ahmad | LinkedIn\n\nDomain Assigned: Healthcare\n\nForecast Period 2025 - 2032\n\nCAGR 22.70%\n\n2024 Market Size USD 17.55 Billion\n\n2032 Market Size USD 90.16 Billion\n\nMarket Size Trend\n\n2024 USD 17.55 Billion\n\n2028 USD 39.78 Billion\n\n2032 USD 90.16 Billion\n\nRegional Dominance",
+      "provider": "tavily",
+      "providers": [
+        "tavily"
+      ],
+      "score": 0.76401234,
+      "rank": 3,
+      "retrieved_at": "2026-11-14T08:28:58.173585156+08:00"
+    },
+    {
+      "title": "Synthetic Biology Market Companies, Size \u0026 Trends 2026-2035",
+      "url": "https://www.precedenceresearch.com/synthetic-biology-market",
+      "snippet": "Global Synthetic Biology Market Revenue, By Product, 2022-2024 (US$ Bn)\n\n|  |  |  |  |\n ---  --- |\n| Product | 2023 | 2024 | 2025 |\n| Enzymes | 4.09 | 5.01 | 6.16 |\n| Oligonucleotide/Oligo Pools \u0026 Synthetic DNA | 5.83 | 7.16 | 8.83 |\n| Xeno-Nucleic Acids | 1.95 | 2.38 | 2.91 |\n| Cloning Technologies Kits | 3.27 | 3.99 | 4.90 |\n| Chassis Organism | 1.21 | 1.47 | 1.78 |\n\n### Application Insights\n\nWhy Did the Healthcare Segment Hold the Largest Share of the Synthetic Biology Market? [...] Global Synthetic Biology Market Revenue, By Application, 2022-2024 (US$ Bn)\n\n|  |  |  |  |\n ---  --- |\n| Application | 2023 | 2024 | 2025 |\n| Healthcare | 9.42 | 11.47 | 14.00 |\n| Non-Healthcare | 6.92 | 8.54 | 10.58 |\n\n### End-User Insights\n\nHow the Pharmaceutical and Biotechnology Companies Segment Dominated the Synthetic Biology Market? [...] Global Synthetic Biology Market Revenue, By Technology, 2022-2024 (US$ Bn)\n\n|  |  |  |  |\n ---  --- |\n| Technology | 2023 | 2024 | 2025 |\n| PCR | 4.59 | 5.63 | 6.92 |\n| NGS | 3.59 | 4.39 | 5.39 |\n| Bioprocessing | 1.96 | 2.39 | 2.92 |\n| Genome Editing | 2.96 | 3.64 | 4.49 |\n| Others | 3.26 | 3.97 | 4.85 |\n\n### Product Insights\n\nWhat Made Oligonucleotides the Leading Segment in the Synthetic Biology Market?",
+      "provider": "tavily",
+      "providers": [
+        "tavily"
+      ],
+      "score": 0.6338636,
+      "rank": 4,
+      "retrieved_at": "2026-11-14T08:28:58.173585318+08:00"
+    },
+    {
+      "title": "Synthetic Biology Market Size \u0026 Growth, Industry Report",
+      "url": "https://www.rootsanalysis.com/reports/synthetic-biology-market.html",
+      "snippet": "Currently, the synthetic biology market is valued at USD 23.88 billion and is poised to reach USD 130.67 billion by 2035. With growing interest of industrial players in synthetic biology for the development of green chemicals, biodegradable materials and biofuels, this market is continually expanding at a steady rate. In order to fulfill the demand, several industrial players have taken strategic initiatives including collaborations and partnerships. For instance, in June 2024, Bota Biosciences [...] In August 2024, Biomatter (a leading company in enzyme designing) raised €6.5 million during seed funding round co-led by the UVC Partners and Inventure. This investment will be utilized for advancements in the application of generative AI in synthetic biology.\n In September 2024, Constructive Bio, a company using deeply recoded synthetic genomes, engineered cellular machinery, and novel chemistry for novel drug development, raised USD 58 million in Series A financing. [...] ### Frequently Asked Questions\n\n### What is meant by synthetic biology?\n\nIt refers to the scientific field that harness the power of genetic engineering for modifying genes of the organism to use for a variety of purposes.\n\n### What is the current synthetic biology market size?\n\nThe synthetic biology market is expected to be valued at USD 23.88 billion in 2025.\n\n### How big is the synthetic biology market projected to reach by 2035?",
+      "provider": "tavily",
+      "providers": [
+        "tavily"
+      ],
+      "score": 0.60434055,
+      "rank": 5,
+      "retrieved_at": "2026-11-14T08:28:58.173585446+08:00"
+    },
+    {
+      "title": "At Chardan Conference, David Liu Foresees First Prime Editing Clinical Trial in 2024",
+      "url": "https://www.genengnews.com/gen-edge/at-chardan-conference-david-liu-foresees-first-prime-editing-clinical-trial-in-2024/",
+      "snippet": "NEW YORK—David R. Liu, PhD, the ... to join base editing in human clinical trials in less than a year. “\u003cstrong\u003eLikely the first clinical trial will be in 2024\u003c/strong\u003e,” Liu said, speaking via video at the Chardan 7th Annual Genetic Medicines ...",
+      "provider": "brave",
+      "providers": [
+        "brave"
+      ],
+      "rank": 1,
+      "retrieved_at": "2026-11-14T08:28:57.911363543+08:00"
+    },
+    {
+      "title": "The Rockefeller University » Base Editing and Prime Editing: Engineered Proteins that Precisely Correct Pathogenic Mutations in Cells, Animals, and Patients",
+      "url": "https://www.rockefeller.edu/events-and-lectures/56946-tba-240/",
+      "snippet": "Prime editing has recently been used to rescue animal models of genetic diseases including sickle-cell disease, metabolic liver diseases, and genetic blindness, and is \u003cstrong\u003eanticipated to be cleared for clinical trials in 2024\u003c/strong\u003e. Base editing and prime editing enable precise target gene correction, ...",
+      "provider": "brave",
+      "providers": [
+        "brave",
+        "tavily"
+      ],
+      "rank": 2,
+      "retrieved_at": "2026-11-14T08:28:57.911364068+08:00"
+    },
+    {
+      "title": "David Liu Wins 2025 Breakthrough Prize for Base Editing and Prime Editing | The Scientist",
+      "url": "https://www.the-scientist.com/david-liu-wins-2025-breakthrough-prize-for-base-editing-and-prime-editing-72888",
+      "snippet": "In 2019, the same year that the ... the first clinical trial of a prime editing therapy, which was \u003cstrong\u003edesigned to treat chronic granulomatous disease\u003c/strong\u003e, a genetic immune deficiency that leads to recurrent life-threatening ...",
+      "provider": "brave",
+      "providers": [
+        "brave"
+      ],
+      "rank": 3,
+      "retrieved_at": "2026-11-14T08:28:57.911364278+08:00"
+    },
+    {
+      "title": "Q\u0026A: David Liu’s bold vision to make on-demand treatments routine for life-threatening rare genetic diseases | Broad Institute",
+      "url": "https://www.broadinstitute.org/news/qa-one-scientists-bold-vision-make-demand-treatments-routine-life-threatening-rare-genetic",
+      "snippet": "Others use prime editing, a technique Liu’s group pioneered three years later that can make any kind of small DNA correction. Together, these technologies have entered at least 19 clinical trials, with clinical results from seven of those trials reported so far — all showing that the base edit or prime edit resulted in patient benefit.",
+      "provider": "brave",
+      "providers": [
+        "brave"
+      ],
+      "rank": 4,
+      "retrieved_at": "2026-11-14T08:28:57.911364379+08:00"
+    },
+    {
+      "title": "ASGCT 2024: David Liu Touts Rapid Evolution of Gene-Sized Programmable Editing Technologies",
+      "url": "https://www.genengnews.com/topics/genome-editing/asgct-2024-david-liu-touts-rapid-evolution-of-gene-sized-programmable-editing-technologies/",
+      "snippet": "David Liu, PhD, \u003cstrong\u003edevoted a few slides summarizing the clinical progress of base and prime editing platforms in diseases as wide ranging as spinal muscular atrophy, sickle cell disease, and progeria. There are at least nine base editing clinical trials underway, with three having reported initial findings\u003c/strong\u003e...",
+      "provider": "brave",
+      "providers": [
+        "brave"
+      ],
+      "rank": 5,
+      "retrieved_at": "2026-11-14T08:28:57.911364479+08:00"
+    },
+    {
+      "title": "‘Prime Editing’ Corrects Genetic Mutations Causing Rare Childhood Brain Disease | HHMI",
+      "url": "https://www.hhmi.org/news/prime-editing-corrects-genetic-mutations-causing-rare-childhood-brain-disease",
+      "snippet": "### The Background\n\nPrime editing, which can make insertions, deletions, and substitutions up to hundreds of base pairs long in the genome, was developed in 2019 by Liu’s team and has already been successfully tested in a clinical trial for another rare genetic disease.\n\n### The Impact\n\nThis marks the first time that prime editing has been used to address a neurological disease in animals, offering hope for treating people with AHC and other genetic brain disorders. [...] HHMI Investigator David R. Liu and researchers at the Broad Institute and Jackson Laboratory developed prime editing treatments to directly repair five different genetic mutations that cause alternating hemiplegia of childhood or AHC — a rare genetic disease that causes paralysis and seizures in infants and leads to developmental delays and intellectual disability. Mice that received the treatment had far fewer and less severe symptomsexternal link, opens in a new tab of AHC and survived more [...] A team led by HHMI Investigator David Liu used prime editing — a precise and versatile form of gene editing — to correct the root cause of a rare and severe neurological disorder in a laboratory model. The new research suggests a potential path to treating the disease that currently has no cure or effective treatment.\n\n \n \n\nInvestigator, Harvard University",
+      "provider": "tavily",
+      "providers": [
+        "tavily"
+      ],
+      "score": 0.61254144,
+      "rank": 1,
+      "retrieved_at": "2026-11-14T08:28:58.175274215+08:00"
+    },
+    {
+      "title": "Prime editing: therapeutic advances and mechanistic insights | Gene Therapy",
+      "url": "https://www.nature.com/articles/s41434-024-00499-1",
+      "snippet": "Since the Liu lab’s original paper , a litany of studies has contributed towards enhancing the efficiency of prime editing – a key aspect towards shifting this tech to the clinic. These range from targeting cellular processes, sequence optimisation and design, through to spatial reconfiguration of each functional component of the PE system. One of the best examples of this came through a Repair-seq CRISPRi library screen by Liu’s group, indicating that repression of the MMR pathway could [...] The secondary structure of RNA duplexes can impact prime editing efficiency. In creating a 3’ trimmed evopreQ1 (tevopreQ1) or mpknot RNA pseudoknot to stabilise plasmid-expressed pegRNAs, David Liu’s team provided a mechanism for limiting 3’ exonuclease degradation of the pegRNA . Addition of these 3’ motifs to a pegRNA is denoted as an engineered pegRNA (epegRNA). In some cases, a linker sequence between the PBS and 3’ motif was shown to further improve editing efficiency; however, this too [...] David Liu and colleagues have added to the suite of smaller PEs to overcome the challenge of cargo size. However, having initially tried screening a large range of naturally occurring RTs from diverse phylogenetic origins, as well as a rational engineering approach to create improved PEs without improvements on the original, the authors switched to a phage-assisted continuous evolution (PACE) approach . One aim was to make a more compact PE to enhance delivery options using two different",
+      "provider": "tavily",
+      "providers": [
+        "tavily"
+      ],
+      "score": 0.50491315,
+      "rank": 3,
+      "retrieved_at": "2026-11-14T08:28:58.175274714+08:00"
+    },
+    {
+      "title": "Gene Editing Pioneer David Liu Developing Drug to Prevent Alzheimer's - Business Insider",
+      "url": "https://www.businessinsider.com/gene-editing-pioneer-david-liu-developing-drug-to-prevent-alzheimers-2021-11",
+      "snippet": "David Liu is best known as one of the pioneers of the experimental science of editing people's genes.\n\nLiu's laboratory at the Broad Institute of MIT and Harvard was the birthplace of two new types of gene-editing called base and prime editing, that swap out segments of the DNA strand without cutting into it. He and other experts estimate could be more precise and have less unintended effects than other forms of gene-editing like CRISPR. [...] Liu and his research team zeroed in on this gene as they were developing the first base editing technology between 2013 and 2015. It was a somewhat arbitrary idea initially, Liu said, but checked all of the boxes: There was strong science linking APOE2 to Alzheimer's disease and promising signs that base editing could tweak that gene.",
+      "provider": "tavily",
+      "providers": [
+        "tavily"
+      ],
+      "score": 0.43734282,
+      "rank": 4,
+      "retrieved_at": "2026-11-14T08:28:58.175274956+08:00"
+    },
+    {
+      "title": "Genome Editing – Liu Group",
+      "url": "https://www.liugroup.us/research-overview/genome-editing",
+      "snippet": "In 2019 the Liu group developed prime editing, a new approach to genome editing in which a reverse transcriptase directly copies edited DNA sequences into a specified target site from an extended guide RNA without requiring double-stranded DNA breaks or donor DNA templates. Prime editing is highly versatile, and can mediate all possible base-to-base conversions, insertions, deletions, and combinations thereof, at target locations near or far from PAM sequences, in a variety of human cell lines [...] of human cell lines and primary mouse cortical neurons. Prime editing shows higher or similar efficiency and fewer byproducts than homology-directed repair, complementary strengths and weaknesses compared to base editing, and much lower off-target editing than Cas9 nuclease at known Cas9 off-target sites. Prime editing substantially expands the scope and capabilities of genome editing, and in principle can correct the vast majority of known genetic variants associated with human diseases. [...] Video Description (from TED Talks): In a story of scientific discovery, chemical biologist David R. Liu shares a breakthrough: his lab’s development of base editors that can rewrite DNA. This crucial step in genome editing takes the promise of CRISPR to the next level: if CRISPR proteins are molecular scissors, programmed to cut specific DNA sequences, then base editors are pencils, capable of directly rewriting one DNA letter into another. Learn more about how these molecular machines work —",
+      "provider": "tavily",
+      "providers": [
+        "tavily"
+      ],
+      "score": 0.4358415,
+      "rank": 5,
+      "retrieved_at": "2026-11-14T08:28:58.175275142+08:00"
+    },
+    {
+      "title": "Pricing - Gene Synthesis Cost| Bio Basic",
+      "url": "https://www.biobasic.com/genes-pricing/",
+      "snippet": "Why pay more for research? Gene synthesis cost begins at \u003cstrong\u003e$0.07 per base pair\u003c/strong\u003e here at Bio Basic, offers the highest quality genes at the most affordable rates",
+      "provider": "brave",
+      "providers": [
+        "brave"
+      ],
+      "rank": 1,
+      "retrieved_at": "2026-11-14T08:28:58.275055535+08:00"
+    },
+    {
+      "title": "Gene Synthesis Services | Twist Bioscience",
+      "url": "https://www.twistbioscience.com/products/genes",
+      "snippet": "You never need to compromise on gene synthesis again. We deliver affordable, reliable, quality DNA fast. Every time. ... Get the most from your budget with \u003cstrong\u003eGene Fragments from 7¢ per base, Clonal Genes from 9¢ per base, and Complex Clonal Genes from 12¢ per base\u003c/strong\u003e.",
+      "provider": "brave",
+      "providers": [
+        "brave",
+        "tavily"
+      ],
+      "rank": 2,
+      "retrieved_at": "2026-11-14T08:28:58.27505603+08:00"
+    },
+    {
+      "title": "Gene Fragment Synthesis Cost Guide: What You Pay and Why It Varies-Nucleic Acid Synthesis Technology | Custom Oligo Pool - Dynegene",
+      "url": "https://www.dynegene.com/en/detail-499.html",
+      "snippet": "The price of synthetic gene fragments has fallen dramatically over the past decade. What cost more than $1.00 per base pair in the early 2000s now starts at \u003cstrong\u003e$0.07–$0.09 per base pair\u003c/strong\u003e for standard gene fragments from major synthesis providers, with the market increasingly competitive as new ...",
+      "provider": "brave",
+      "providers": [
+        "brave"
+      ],
+      "rank": 3,
+      "retrieved_at": "2026-11-14T08:28:58.275056153+08:00"
+    },
+    {
+      "title": "Carlson curve",
+      "url": "https://grokipedia.com/page/carlson_curve",
+      "snippet": "As of 2024, the cost of sequencing a human genome has fallen to \u003cstrong\u003eapproximately $200\u003c/strong\u003e, a dramatic reduction that has fueled the rise of direct-to-consumer genetic testing services such as 23andMe, which now serve millions of users annually.",
+      "provider": "brave",
+      "providers": [
+        "brave"
+      ],
+      "rank": 4,
+      "retrieved_at": "2026-11-14T08:28:58.275056463+08:00"
+    },
+    {
+      "title": "Cost-Effective Method of Gene Synthesis by Sequencing from Microchip-Derived Oligos for Droplet Cloning",
+      "url": "https://www.scirp.org/journal/paperinformation?paperid=135556",
+      "snippet": "Current genes are \u003cstrong\u003e7 - 30 cents\u003c/strong\u003e depending on the assembly and sequencing methods performed. Demand for gene synthesis has been increasing for the past few decades, yet available methods remain expensive.",
+      "provider": "brave",
+      "providers": [
+        "brave",
+        "tavily"
+      ],
+      "rank": 5,
+      "retrieved_at": "2026-11-14T08:28:58.275056561+08:00"
+    },
+    {
+      "title": "The Long and Winding Road: On-Demand DNA Synthesis in High Demand",
+      "url": "https://www.genengnews.com/topics/genome-editing/the-long-and-winding-road-on-demand-dna-synthesis-in-high-demand",
+      "snippet": "DNA synthesis companies such as Twist offer the ability to make complex and large amounts of DNA quickly at prices that are finally becoming more affordable. Twist’s silicon-based high-throughput gene synthesis platform makes high-quality gene fragments for as little as $0.07 per bp and perfect clonal gene sequences verified by Next-Generation Sequencing for as little as $0.09 per bp. [...] years, there has been a general trend toward gene synthesis costs falling to $0.01 per bp, as opposed to less than the $1–2 per Gigabase offered by the latest next-generation sequencing tools.7 [...] The cost of sequencing has plummeted for the past 10–15 years at a pace that has outstripped Moore’s law. The cost of a human genome sequence decreased from an estimated $1 million in 2007, to $1000 in 2014, and today it is nearing $100, with the Illumina NovaSeq X series and Ultima Genomics UG100 claiming costs of $200 and $100 per genome, respectively. But the affordability of custom DNA synthesis has not kept pace and the cost remains relatively high. For the past several years, there has",
+      "provider": "tavily",
+      "providers": [
+        "tavily"
+      ],
+      "score": 0.46532673,
+      "rank": 2,
+      "retrieved_at": "2026-11-14T08:28:57.937510741+08:00"
+    },
+    {
+      "title": "Securing Benchtop DNA Synthesizers | IFP",
+      "url": "https://ifp.org/securing-benchtop-dna-synthesizers",
+      "snippet": "| Cost of cheapest 5 kbp benchtop DNA synthesizer in 2030 (2024 USD) | $190,000 [25th-75th %: $112,000-$298,000] | Significant uncertainty. Averaging between the base rate provided by cheapest available oligo synthesizers and expensive additions to existing machines |\n| Number of benchtops sold worldwide that can synthesize 1 kbp | 92 [25th – 75th %: 17 – 297] | Significant uncertainty about demand and existence of these capabilities by 2030 | [...] Fig 1. The probability distributions for expected availability of 5kbp and 10kbp benchtop DNA synthesizers. 5kbp synthesizers (purple) are expected around 2029, while 10kbp synthesizers (green) are expected 2030-2031. Overlapping widespread curves reflect significant uncertainty.\n\n \n\nFig 2. The predicted cost distribution for a 5kbp benchtop DNA synthesizer in 2030. The probability density peaks around $190,000 (2024 USD), with the 25th-75th percentile range spanning from $112,000 to $298,000.",
+      "provider": "tavily",
+      "providers": [
+        "tavily"
+      ],
+      "score": 0.4056842,
+      "rank": 4,
+      "retrieved_at": "2026-11-14T08:28:57.937511049+08:00"
+    },
+    {
+      "title": "DNA Synthesis and Sequencing Costs and Productivity for 2025 — synthesis",
+      "url": "http://www.synthesis.cc/synthesis/2025/5/dna-synthesis-and-sequencing-costs-and-productivity-for-2025",
+      "snippet": "asserted to fall in the range from $.00001 to $.001 per base. [...] The price per base of DNA sequencing and synthesis — reading and writing DNA — based on price surveys and industry interviews. Until recently, most synthetic genes (the red line) were assembled from short oligonucleotides (oligos) synthesized in large volumes on columns (pink line). Now genes can be readily assembled from oligos synthesized in very small volumes on arrays, though data on the usage and price of array oligos is difficult to pin down; prices for array oligos are asserted to fall [...] The productivity of DNA synthesis and sequencing, measured as bases per person per day, using commercially available instruments, and compared to Moore's Law, which is a proxy for IT productivity. Productivity in sequencing DNA has increased much faster than Moore's Law in recent years. Productivity in synthesizing DNA must certainly have increased substantially for privately developed and assembled synthesizers, but no new synthesis instruments, and no relevant performance figures, have been",
+      "provider": "tavily",
+      "providers": [
+        "tavily"
+      ],
+      "score": 0.37364724,
+      "rank": 5,
+      "retrieved_at": "2026-11-14T08:28:57.937511146+08:00"
+    },
+    {
+      "title": "Press release: The Nobel Prize in Physiology or Medicine 2023 - NobelPrize.org",
+      "url": "https://www.nobelprize.org/prizes/medicine/2023/press-release/",
+      "snippet": "The Nobel Prize in Physiology or Medicine 2023 was awarded jointly to Katalin Karikó and Drew Weissman \u0026quot;\u003cstrong\u003efor their discoveries concerning nucleoside base modifications that enabled the development of effective mRNA vaccines against COVID-19\u003c/strong\u003e\u0026quot;",
+      "provider": "brave",
+      "providers": [
+        "brave",
+        "tavily"
+      ],
+      "rank": 1,
+      "retrieved_at": "2026-11-14T08:28:57.931922047+08:00"
+    },
+    {
+      "title": "The Nobel Prize in Physiology or Medicine 2023 - Advanced information - NobelPrize.org",
+      "url": "https://www.nobelprize.org/prizes/medicine/2023/advanced-information/",
+      "snippet": "The Nobel Prize in Physiology or Medicine 2023 was awarded jointly to Katalin Karikó and Drew Weissman \u0026quot;\u003cstrong\u003efor their discoveries concerning nucleoside base modifications that enabled the development of effective mRNA vaccines against COVID-19\u003c/strong\u003e\u0026quot;",
+      "provider": "brave",
+      "providers": [
+        "brave"
+      ],
+      "rank": 2,
+      "retrieved_at": "2026-11-14T08:28:57.931922741+08:00"
+    },
+    {
+      "title": "From rejection to the Nobel Prize: Karikó and Weissman’s pioneering work on mRNA vaccines, and the need for diversity and inclusion in translational immunology - PMC",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10663363/",
+      "snippet": "Katalin Karikó and Drew Weissman were given the 2023 Nobel Prize in Physiology or Medicine \u003cstrong\u003efor their findings of nucleoside base modifications that lead to the development of effective mRNA vaccines against COVID-19.\u003c/strong\u003e This was a remarkable ...",
+      "provider": "brave",
+      "providers": [
+        "brave",
+        "tavily"
+      ],
+      "rank": 3,
+      "retrieved_at": "2026-11-14T08:28:57.93192297+08:00"
+    },
+    {
+      "title": "Nobel Prize in medicine awarded to Katalin Kariko and Drew Weissman - The Washington Post",
+      "url": "https://www.washingtonpost.com/science/2023/10/02/nobel-prize-medicine/",
+      "snippet": "The Nobel Prize in medicine was awarded Monday to two scientists whose \u003cstrong\u003eresearch laid the groundwork for messenger RNA vaccines that transformed the threat of the coronavirus pandemic\u003c/strong\u003e.",
+      "provider": "brave",
+      "providers": [
+        "brave"
+      ],
+      "rank": 4,
+      "retrieved_at": "2026-11-14T08:28:57.931923119+08:00"
+    },
+    {
+      "title": "The Nobel Prize in Physiology or Medicine 2023 - NobelPrize.org",
+      "url": "https://www.nobelprize.org/prizes/medicine/2023/summary/",
+      "snippet": "The Nobel Prize in Physiology or Medicine 2023 was awarded jointly to Katalin Karikó and Drew Weissman \u0026quot;\u003cstrong\u003efor their discoveries concerning nucleoside base modifications that enabled the development of effective mRNA vaccines against COVID-19\u003c/strong\u003e\u0026quot;",
+      "provider": "brave",
+      "providers": [
+        "brave"
+      ],
+      "rank": 5,
+      "retrieved_at": "2026-11-14T08:28:57.931923327+08:00"
+    },
+    {
+      "title": "Agostini, Krausz and L'Huillier win 2023 Nobel Prize in Physics",
+      "url": "https://www.cnbc.com/2023/10/03/agostini-krausz-and-lhuillier-win-2023-nobel-prize-in-physics.html",
+      "snippet": "Physics is the second Nobel to be awarded this week after Hungarian scientist Katalin Kariko and U.S. colleague Drew Weissman won the medicine prize for making mRNA molecule discoveries that paved the way for COVID-19 vaccines.\n\nCreated in the will of dynamite inventor and businessman Alfred Nobel, the prizes for achievements in science, literature and peace have been awarded since 1901 with a few interruptions, becoming the arguably highest honour for scientists everywhere.",
+      "provider": "tavily",
+      "providers": [
+        "tavily"
+      ],
+      "score": 0.78199726,
+      "rank": 2,
+      "retrieved_at": "2026-11-14T08:28:58.372358265+08:00"
+    },
+    {
+      "title": "The scientist whose research was key to developing the COVID vaccines was demoted, had her salary cut, and threatened with deportation. Today, she won the Nobel Prize",
+      "url": "https://finance.yahoo.com/news/scientist-whose-research-key-developing-201756793.html",
+      "snippet": "Katalin Karikó, now a vicepresident at BioNTech, and her colleague Drew Weissman of the University of Pennsylvania, received this year's Nobel Prize for Physiology or Medicine for work on messenger RNA, or mRNA. Announced Monday, the Nobel Foundation said their work was \"critical\" to the rapid development of the first vaccines against the coronavirus in 2020. [...] This marked a \"'paradigm change,\" the Nobel Foundation wrote, praising Karikó for staying \"true to her vision of realizing mRNA as a therapeutic despite encountering difficulties in convincing research funders of the significance of her project.\" (Penn still holds the patent to the duo's research, local station WHYY reported.) [...] In a statement, a UPenn spokesperson called Kariko and Weissman \"outstanding scientists\" and called their Nobel \"deeply deserved.\"",
+      "provider": "tavily",
+      "providers": [
+        "tavily"
+      ],
+      "score": 0.72661966,
+      "rank": 4,
+      "retrieved_at": "2026-11-14T08:28:58.372358596+08:00"
+    },
+    {
+      "title": "Nobel Prize winner raised a two-time Olympic gold medalist",
+      "url": "https://www.cnbc.com/2023/10/08/nobel-prize-winner-raised-a-two-time-olympic-gold-medalist-.html",
+      "snippet": "Related Stories\n\nOn Monday, Katalin Karikó won the Nobel Prize in Physiology and Medicine. Her research with Drew Weissman, with whom she shares the prize, laid the foundation for the Covid-19 vaccines developed by BioNTech-Pfizer and Moderna. [...] Karikó's career serves as a lesson in perseverance. Her work on mRNA, the genetic messenger that sends DNA instructions to make specific proteins, was often dismissed. During her time at the University of Pennsylvania she had trouble securing grant funding and bounced from lab to lab.\n\nDespite being \"demoted four times,\" she says she never considered shifting her focus. [...] \"When I was doing the research I could see the promise,\" she tells CNBC Make It. \"In 1989, no one thought that mRNA was useful.\"\n\nTo her, the constant, albeit tiny, progress made the late hours worth it.\n\n\"I felt successful when others considered me unsuccessful because I was in full control of what I was doing,\" she says.\n\nHer persistence and confidence didn't just make her a good scientist, she says. Those qualities also made her a good parent.",
+      "provider": "tavily",
+      "providers": [
+        "tavily"
+      ],
+      "score": 0.62509483,
+      "rank": 5,
+      "retrieved_at": "2026-11-14T08:28:58.372358714+08:00"
+    }
+  ],
+  "duration": 2795613225
+}

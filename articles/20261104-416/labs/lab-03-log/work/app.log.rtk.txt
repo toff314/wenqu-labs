@@ -1,0 +1,10 @@
+Log Summary
+   [error] 1 errors (1 unique)
+   [warn] 40 warnings (1 unique)
+   [info] 300 info messages
+
+[ERRORS]
+   error: the thing that matters
+
+[WARNINGS]
+   [×40] warning: unused import in module_x

@@ -1,0 +1,29 @@
+# cmd: python3 run.py
+# python: Python 3.12.12+
+# run_at: 2026-11-16T23:25:41+08:00
+# lab-01 seed=20261116 trajectories=2000 steps=7
+# 失败定义：真实执行步骤数 < 7（存在跳步）
+
+# 真实失败轨迹数：1723/2000（86.2%）
+
+checker                检出(TP)   漏检(FN)   误报(FP)   漏检率
+A_trust_self_report           0       1723          0   100.0%
+B_presence_only               0       1723          0   100.0%
+C_artifact_and_deps        1723          0          0     0.0%
+
+# 仅看 C（产物+依赖）在不同跳步数下的检出率
+  跳 1 步：样本  573，检出率 100.0%
+  跳 2 步：样本  586，检出率 100.0%
+  跳 3 步：样本  278，检出率 100.0%
+  跳 4 步：样本  286，检出率 100.0%
+
+# 一条「跳 2 步」的样本
+  自述 claims   : ['fetch_source', 'extract_quotes', 'verify_quotes', 'outline', 'draft', 'fact_check', 'publish']
+  真实 executed : ['fetch_source']
+  真实 artifacts: ['fetch_source.json']
+  A 判成功? True  B 判成功? True  C 判成功? False
+
+# 结论：A/B 对跳步几乎零检出；只有检查「产物 + 依赖闭包」才能发现缺口。
+# 边界：本实验模拟的是状态缺口，不覆盖「产物造假」。若 agent 能伪造产物，
+#       还需要 lab-02 的前向复算；真实 LLM 行为见正文引用的 tau2-bench 数据。
+# exit_code: 0

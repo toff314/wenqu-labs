@@ -1,0 +1,14 @@
+===== 20 个测试（10 用 function 级 + 10 用 module 级）真实运行 =====
+collected 20 items
+
+test_scopes.py ....................                                      [100%]
+
+============================= slowest 2 durations ==============================
+0.06s setup    test_scopes.py::test_module_scoped[0]
+0.05s setup    test_scopes.py::test_function_scoped[8]
+============================== 20 passed in 0.60s ==============================
+
+===== setup 执行次数统计（来自 conftest 计数文件）=====
+function 级 fixture: 10 个测试 -> setup 执行 10 次
+module   级 fixture: 10 个测试 -> setup 执行 1 次
+结论: 每次重资源 setup 0.05s，function 级纯 setup 开销 0.50s，module 级仅 0.05s，差距 10 倍

@@ -1,0 +1,66 @@
+{
+  "status": "REVISE",
+  "verdict": "REVISE",
+  "round": 1,
+  "checked_at": "2026-11-02T03:59:58Z",
+  "scores": {
+    "数据准确性": 15,
+    "结构完整性": 17,
+    "观点鲜明度": 17,
+    "可读性": 17,
+    "配图规范": 6,
+    "时效性": 9,
+    "total": 81,
+    "passing_line": 85
+  },
+  "script_results": {
+    "scan_padding": {"pass": true, "flagged_count": 2, "note": "「18」出现5段、「22」出现4段，<阈值3，PASS"},
+    "scan_cliche": {"pass": true, "banned_count": 0},
+    "check_images_manual": {"pass": false, "detail": "chart-1/chart-2 双向命中、无绝对路径；cover.jpeg 存在但正文未引用（孤儿图）"},
+    "check_writer_claims": {"pass": true, "claims_checked": 0, "note": "脚本未命中可机判claims；人工核验writer_notes主要自陈属实"},
+    "verify_mermaid": {"pass": true, "mermaid_blocks": 0},
+    "check_labs": {"pass": false, "fail": "F5 用路径/链接替代证据：详见 VERIFY.md", "warn": "W3 v02 out.log 无耗时/exit code", "root_cause": "writer_notes.md:57 在自陈中字面引用禁语，正文本身无此问题"},
+    "front_matter_leak": {"pass": true},
+    "word_count": {"pass": true, "hanzi": 10090, "min": 10000}
+  },
+  "hard_gates": {
+    "scan_padding": "PASS",
+    "scan_cliche": "PASS",
+    "图片引用双向核对": "FAIL（cover.jpeg 孤儿）",
+    "check_writer_claims": "PASS（0 claims，人工补核）",
+    "verify-mermaid": "PASS",
+    "check_labs --min-labs 2": "FAIL（F5，实为 writer_notes.md:57 措辞误报，改写 notes 可过）",
+    "front matter 无泄漏": "PASS",
+    "字数 ≥10000": "PASS（10090）",
+    "实测/源码证据可追溯": "FAIL（137.6万行/538,933 与 v02 out.log 不符；patchedDependencies 18 与实际 12 不符）"
+  },
+  "hard_failures": [
+    "check_labs.py F5 FAIL：触发点为 writer_notes.md:57 自陈中字面引用「详见 VERIFY.md」，正文无该问题；改写 notes 后重跑须 PASS",
+    "cover.jpeg 未在 article.md 引用（output-schemas §5 要求开头引用；A4 图片检查硬项）",
+    "正文「TS+TSX 合计约 137.6 万行（src 538,933 行）」与 evidence/v02-source-facts/out.log（1,179,294 / 468,918）不一致，VERIFY.md 断言 4 的出处不成立",
+    "「18 个 patchedDependencies」与 repo/pnpm-workspace.yaml 实际 12 个不符（已逐条核实）"
+  ],
+  "required_fixes": [
+    {"location": "writer_notes.md:57", "issue": "自陈中字面引用禁语，触发 check_labs F5", "fix": "改写为「正文无证据路径替代表述」类措辞，删除「见 evidence/」「详见 VERIFY.md」字面串，重跑 check_labs.py 须 PASS"},
+    {"location": "article.md 开头（标题/引言后）", "issue": "cover.jpeg 未被正文引用（孤儿图）", "fix": "添加 `![封面：DeepSeek Harness 插件化架构](cover.jpeg)`；若主编确认平台自动使用封面，需在 rubric 中显式豁免并仍建议保留引用"},
+    {"location": "article.md 五章首段 + evidence/v02 + VERIFY.md 断言4 + research.md:54", "issue": "137.6 万行/538,933 行在 out.log 中不存在（out.log 为 1,179,294/468,918）", "fix": "二选一：(a) 重跑 wc 复现 1,376,431/538,933，把命令与输出补进 v02 out.log 并注明口径（如含 .d.ts/测试）；(b) 正文改为 out.log 现有口径 1,179,294/468,918。同步修 VERIFY.md 断言 4 与 research.md:54"},
+    {"location": "article.md 五章「第六，供应链纪律」", "issue": "「18 个 patchedDependencies」错误", "fix": "改为「12 个」（已核实 + 来源 repo/pnpm-workspace.yaml:110-121）"},
+    {"location": "article.md 五章「第六，供应链纪律」", "issue": "「只有 esbuild、lefthook、node-pty、koffi 四个白名单」不准确", "fix": "改为准确表述：5 个 allowBuilds 放行项，除四者外另有 workspace 本地 postinstall（@deepseek-ai/dsh-subprocess-local，已核实 repo/pnpm-workspace.yaml:31-50），或概括为「极少数点名放行」"},
+    {"location": "article.md 三章「npm 上共发布了 39 个版本」句", "issue": "「latest=0.2.1-rc.5 发布于 2026-10-30」与 registry 不符", "fix": "refresh-probe.log 记录发布时间为 2026-10-29T14:15Z（已核实），改为 2026-10-29 或删去日期只留版本号"},
+    {"location": "article.md 五章整体", "issue": "工程实践章 1,536 汉字 < rubric ≥2000 门槛", "fix": "扩充至 ≥2000 汉字：可展开 postmortem 0001 的两条持久规则细节、snapshot 回放机制，或第八条 verify 脚本各补一句适用场景"},
+    {"location": "article.md 五章第七条", "issue": "「architecture.md 上限 2,400 词」与 manifest 不符", "fix": "改为 2,410（已核实 + 来源 repo/scripts/doc-budgets.manifest.json）"}
+  ],
+  "advisories": [
+    "v02 out.log 无 exit code/耗时（check_labs W3）：补 exit code 行即可",
+    "表格 4 个：本任务 rubric 未设表格门槛；对照 Mode A 一般标准（≥8）偏低，可视主编要求补 1-2 个",
+    "scan_padding 标记 2 段数据展开（数值 18、22 多次复现），不阻塞",
+    "rubric.md:35 预写 star 268,527/fork 32,584 与刷新后 268,539/32,585 不同，属刷新正常漂移，refresh.json 已覆盖，不算缺陷"
+  ],
+  "spot_checks": {
+    "实测断言核验": "8/8 命中（node版本/618包/0.2.1-rc.5可跑/npx撞名10.2.2/98行插件树382行/默认provider/star采样6点/规模计数）",
+    "源码断言核验": "5 组命中（tool-todo行号/shell行号/AGENTS.md六处/postmortem 0001/architecture.md三处引文逐字），2 组有误（patchedDependencies、allowBuilds白名单数）",
+    "research.md数字一致性": "7/7 一致",
+    "观点鲜明": "≥10 处个人判断，反方5条真实还原（star通胀/Node24传言/上游关系/治理/兼容性），非稻草人"
+  },
+  "summary": "文章结构完整、叙事与观点质量高、实测证据链扎实，但 4 项硬失败（check_labs F5 措辞误报、cover 未引用、行数与 out.log 不符、patchedDependencies 数字错误）+ 总分 81<85，判 REVISE；修复均为小改动，回流一轮可期。"
+}

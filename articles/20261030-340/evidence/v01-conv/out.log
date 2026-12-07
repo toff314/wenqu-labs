@@ -1,0 +1,12 @@
+[conv] numpy shape (5, 5, 5) torch shape (5, 5, 5)
+[conv] max_abs_diff = 2.665e-15
+[sobel] raw pixel mean=4.594 std=5.183
+[sobel] edge magnitude mean=31.385 max=60.877
+[sobel] center 4x4 edge magnitude:
+[[15.8 60.9 49.4 28.3]
+ [19.8 48.3 34.2 32.2]
+ [18.1 38.  38.5 31. ]
+ [17.2 41.2 48.8 12.8]]
+[sobel] border mean=32.179 interior mean=33.416
+[params] 32x32x3 -> 16 units, FC = 49168 ; 3x3 conv with 16 filters = 448 ; ratio = 109.8x
+[time] naive python conv 139.9 ms ; torch conv 21.97 ms ; speedup 6x

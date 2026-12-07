@@ -1,0 +1,50 @@
+== v01: reproduce king - man + woman = queen (text8, streaming) ==
+trained skip-gram 100d in 185.3s, vocab=40,935
+
+-- analogy 1: king - man + woman = ? --
+  wife            0.6381
+  queen           0.6305
+  throne          0.6293
+  daughter        0.6287
+  consort         0.6100
+
+-- analogy 2: paris - france + italy = ? --
+  venice          0.7587
+  vienna          0.7305
+  bologna         0.6887
+  della           0.6745
+  interred        0.6669
+
+-- analogy 3: walking - walked + swimming = ? --
+  trails          0.7468
+  biking          0.7303
+  hiking          0.7263
+  outdoor         0.7138
+  skiing          0.7056
+
+-- dense vector distances (cosine similarity) --
+  cos(cat,dog) = 0.7737
+  cos(cat,paris) = 0.1331
+  cos(king,queen) = 0.7137
+  cos(king,man) = 0.3898
+  cos(paris,london) = 0.5547
+  cos(paris,banana) = 0.1576
+
+-- one-hot comparison: every pair is orthogonal --
+  one-hot cos(cat,dog) = 0.0000
+  one-hot cos(cat,paris) = 0.0000
+  one-hot cos(dog,paris) = 0.0000
+
+-- gender direction: offset(king->queen) vs offset(he->she) --
+  cos(queen-king, she-he) = 0.3338
+
+-- nearest neighbors of 'king' --
+  consort         0.7693
+  vii             0.7619
+  throne          0.7523
+  viii            0.7450
+  castile         0.7305
+  harald          0.7292
+  herod           0.7281
+  aquitaine       0.7270
+DONE

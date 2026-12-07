@@ -1,0 +1,71 @@
+# DeepInfer static audit (2026-10-26T16:56:04Z)
+
+## GitHub snapshot
+{"created_at":"2026-10-16T07:47:23Z","forks":2667,"license":"Apache-2.0","open_issues_and_prs":212,"pushed_at":"2026-10-26T05:30:52Z","size_kb":2759,"stars":22934,"watchers":55}
+
+## Commits
+5537415 2026-10-25 fix: validate boolean environment variables with strict parsing (#218)
+9bd9cf2 2026-10-21 Bump DeepEP to f6aa38fe and drop the SSH->HTTPS rewrite (#157)
+774ce24 2026-10-20 update Q&A EN doc
+8b16149 2026-10-20 update Q&A documentation
+d585e65 2026-10-20 initial commit
+
+## Contributors
+     2	Jiashi Li <js.li@high-flyer.cn>
+     1	Inference_ <68734681+Inference1@users.noreply.github.com>
+     1	Shaoyuan CHEN <wx-csy@qq.com>
+     1	hkeee21 <hjkl1379991@126.com>
+
+## File/LOC counts
+files: 342
+py files: 270
+python LOC:   54936 total
+csrc LOC:   5908 total
+
+## TileLang op counts
+top-level ops: 33
+cuda ops: 30
+asc ops: 30
+name diff:
+	kv_quant.py
+outlier_detection.py
+prepare_decode_metadata.py
+	prepare_v4_decode_metadata.py
+quant.py
+	rstd_1ulp.py
+
+## Env vars
+count: 58
+
+## Tests
+test functions: 75
+ci markers: 6
+
+## Scheduler / ZOS / EPLB evidence
+80:    static constexpr float GPU_CACHE_PREFILL_WATERMARK = 0.9f;
+105:        prefill_attempt_interval = scheduler_config.attr("prefill_attempt_interval").cast<int>();
+106:        TORCH_CHECK_GE(prefill_attempt_interval, 1);
+107:        prefill_any_attempt_interval = scheduler_config.attr("prefill_any_attempt_interval").cast<int>();
+108:        TORCH_CHECK_GE(prefill_any_attempt_interval, 1);
+299:            //   ALL 点（每 prefill_attempt_interval 个 decode step）：全员都有 prefill 活才做，
+301:            //   ANY 点（每 prefill_any_attempt_interval 个 decode step）：一个 rank 有活就一起做，
+308:            bool is_any_point = (decode_step != 0) && (decode_step % prefill_any_attempt_interval == 0);
+309:            bool is_all_point = (decode_step % prefill_attempt_interval == 0);
+313:            bool want = (get_gpu_cache_usage() <= GPU_CACHE_PREFILL_WATERMARK) && _has_prefill_waiting();
+557:    /// 再按 LCFS 挑选本轮 decode 的 seq，block 不足时抢占 output 最短的 seq。
+622:        // LCFS
+1187:    // （scheduler_config.prefill_attempt_interval，默认取自 DEEPINFER_PREFILL_ATTEMPT_INTERVAL，见 deepinfer/environ.py）
+1188:    int prefill_attempt_interval;
+1192:    // （scheduler_config.prefill_any_attempt_interval，默认取自 DEEPINFER_PREFILL_ANY_ATTEMPT_INTERVAL=100）
+1193:    int prefill_any_attempt_interval;
+102:             ZOS decode steps defer it to the next step to overlap with forward
+143:        # 2. post process prev step
+183:        if is_prompt or not envs.DEEPINFER_ZERO_OVERHEAD_SCHEDULING:
+79:            allow_multiple_reduction=not (envs.DEEPINFER_BATCH_INVARIANT and envs.DEEPINFER_EXPERT_REARRANGEMENT_STEP_INTERVAL > 0),
+
+## Arithmetic checks
+20*134*528 = 1415040
+384+32 = 416 /8 = 52.0
+384+64 = 448 /64 = 7.0
+763/8 = 95.375 763/16 = 47.6875
+890*4 = 3560 890*437 = 388930

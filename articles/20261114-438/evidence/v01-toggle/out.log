@@ -1,0 +1,22 @@
+================================================================
+GENETIC TOGGLE SWITCH -- bistability vs Hill coefficient n
+alpha1 = alpha2 = 5.0
+================================================================
+n=1 fixed point (u=1.7913, v=1.7913) STABLE eig=[-0.358 -1.642]
+  -> stable fixed points: 1  MONOSTABLE
+
+n=2 fixed point (u=0.2087, v=4.7913) STABLE eig=[-0.6 -1.4]
+n=2 fixed point (u=1.5160, v=1.5160) unstable eig=[ 0.394 -2.394]
+n=2 fixed point (u=4.7913, v=0.2087) STABLE eig=[-0.6 -1.4]
+  -> stable fixed points: 2  BISTABLE
+
+n=3 fixed point (u=0.0397, v=4.9997) STABLE eig=[-0.976 -1.024]
+n=3 fixed point (u=1.3794, v=1.3794) unstable eig=[ 1.172 -3.172]
+n=3 fixed point (u=4.9997, v=0.0397) STABLE eig=[-0.976 -1.024]
+  -> stable fixed points: 2  BISTABLE
+
+n=4 fixed point (u=0.0080, v=5.0000) STABLE eig=[-1. -1.]
+n=4 fixed point (u=1.2992, v=1.2992) unstable eig=[ 1.961 -3.961]
+n=4 fixed point (u=5.0000, v=0.0080) STABLE eig=[-1. -1.]
+  -> stable fixed points: 2  BISTABLE
+

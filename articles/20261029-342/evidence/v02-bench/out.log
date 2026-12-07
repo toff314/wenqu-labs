@@ -1,0 +1,19 @@
+iterations      : 200000
+bytecode insns  : 22
+VM stack        : 39999800000 (expected 39999800000)
+tree-walk median:    450.2 ms
+bytecode  median:    484.8 ms
+speedup         : 0.93x
+iterations      : 200000
+bytecode insns  : 22
+VM stack        : 39999800000 (expected 39999800000)
+tree-walk median:    432.3 ms
+bytecode  median:    433.7 ms
+speedup         : 1.00x
+iterations      : 200000
+bytecode insns  : 22
+VM stack        : 39999800000 (expected 39999800000)
+tree-walk median:    436.8 ms
+bytecode  median:    425.8 ms
+speedup         : 1.03x
+EXIT=0  ELAPSED=13549ms

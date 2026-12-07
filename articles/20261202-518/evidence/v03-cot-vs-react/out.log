@@ -1,0 +1,9 @@
+== CoT-only vs ReAct 接地对照 ==
+
+task                CoT-only(过期记忆)      ReAct(外部观察)         正确
+AIME 2024 倍数        约 3.1 倍             6.17                YES
+ALFWorld 绝对提升       约 10 个百分点           34 个百分点             YES
+tau-bench pass^8    约 60%               低于 25%              YES
+
+grounded 3/3
+elapsed: 0.000s

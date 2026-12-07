@@ -1,0 +1,40 @@
+## rtk version
+rtk 1.1.0
+
+raw 24920 B (~6230 tok) -> 6257 B (~1565 tok), savings 74.9%
+output lines: 252
+contains final error: True
+contains elision marker: True
+contains recall hint: True
+
+-- first 2 lines --
+info: processed item 0
+info: processed item 1
+
+-- around the elision marker --
+info: processed item 49
+[751 lines elided]
+info: processed item 801
+
+-- last 4 lines --
+info: processed item 999
+error: the thing that matters
+
+[full output: rtk recall 6fb5b261314f8abd]
+
+## recall the elided head (first 3 lines)
+info: processed item 0
+info: processed item 1
+info: processed item 2
+
+## recall the hidden middle (lines 500..505)
+info: processed item 499
+info: processed item 500
+info: processed item 501
+info: processed item 502
+info: processed item 503
+info: processed item 504
+
+## recall store index
+HASH               COMMAND                      LINES  HIDDEN      ORIG  EXIT TRUNC
+6fb5b261314f8abd   posthook:bash_some-build-…    1001    1001     24.9K     - 

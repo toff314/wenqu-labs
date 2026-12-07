@@ -1,0 +1,44 @@
+# source facts probe @ 2026-11-02T03:33:06Z
+## workspace leaf packages under packages/*/*/package.json
+372
+## apps packages
+5
+## test files (.test.ts/.test.tsx/.spec.ts)
+2020
+## vitest configs at root
+8
+vitest.bench.config.ts
+vitest.config.ts
+vitest.e2e.config.ts
+vitest.expected.config.ts
+vitest.snapshot.config.ts
+vitest.web.config.ts
+vitest.web.perf.config.ts
+vitest.web-stress.config.ts
+## github workflows
+32
+## capability groups under packages/
+52
+## TS/TSX total lines (excluding node_modules)
+  434917 total
+## src-only TS lines (production code)
+ 153570 total
+## native dir
+darwin-arm64
+darwin-x64
+entry
+linux-arm64
+linux-x64
+## root package.json version
+  "version": "0.2.2-alpha.2",
+## TS/TSX total lines (fixed aggregation)
+1179294
+197137
+## src-only TS+TSX lines
+468918
+70015
+
+## totals aggregated from per-language wc outputs above (appended 2026-11-02 for arithmetic visibility)
+# TS 合计 = 1,179,294 行；TSX 合计 = 197,137 行；TS+TSX 总计 = 1,376,431 行（≈137.6 万）
+# src TS = 468,918 行；src TSX = 70,015 行；src 总计 = 538,933 行
+# 注：以上合计由本文件上方「TS/TSX total lines (fixed aggregation)」与「src-only TS+TSX lines」两组分项输出相加得出

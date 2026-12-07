@@ -1,0 +1,18 @@
++ python3 --version
+Python 3.12.12+
++ python3 audit.py ../v01-llm-attempt/pelican-kimi-2026.svg
+=== 几何审计: ../v01-llm-attempt/pelican-kimi-2026.svg ===
+元素统计: circle=8 line=20 ellipse=2 path=7
+[PASS] 两个轮子等大: r=70 vs r=70
+[INFO] 轮距 300px, 轮径 140px, 轮距/轮径=2.14 (真实自行车约 1.0-1.2)
+[PASS] 两轮同高(共面): cy 差 0.0px
+[INFO] 轮子最低点 y=520
+[PASS] 轮子1 辐条数(从轮心出发的线): 5
+[PASS] 轮子2 辐条数(从轮心出发的线): 4
+[INFO] 车架候选线 8 条
+[PASS] 大椭圆身体: 1 个
+[INFO] 含折线的 path(喙/囊候选): 4 条
+[INFO] 喙朝向: 右 (文献: 21/21 社区样本全部朝右)
+=== 审计结束 ===
++ echo 'audit exit=0'
+audit exit=0

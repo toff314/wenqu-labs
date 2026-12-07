@@ -1,0 +1,13 @@
+2 + 3 * 4        naive=20     parsed=14     match=False
+10 - 3 - 2       naive=5      parsed=5      match=True
+2 * 3 + 4 * 5    naive=50     parsed=26     match=False
+-3 * 4 + 2       naive=-10    parsed=-10    match=True
+
+AST for 2 + 3 * 4:
+Let(x)
+  Bin(+)
+    Num(2)
+    Bin(*)
+      Num(3)
+      Num(4)
+EXIT=0  ELAPSED=46ms

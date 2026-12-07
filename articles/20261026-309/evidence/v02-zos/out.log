@@ -1,0 +1,19 @@
+assumed: forward=8.0ms sample=1.0ms post=2.0ms schedule=1.0ms
+synchronous: cpu_work=3.0ms cycle=12.0ms gpu_util=75.0% idle=3.0ms
+pipelined  : cpu_work=3.0ms cycle=9.0ms gpu_util=100.0% idle=0.0ms
+
+cpu_work sweep (post+schedule):
+cpu_work  sync_util  pipeline_util  pipeline_idle
+       1      90.0%         100.0%            0.0
+       2      81.8%         100.0%            0.0
+       3      75.0%         100.0%            0.0
+       4      69.2%         100.0%            0.0
+       5      64.3%         100.0%            0.0
+       6      60.0%         100.0%            0.0
+       7      56.2%         100.0%            0.0
+       8      52.9%         100.0%            0.0
+       9      50.0%         100.0%            0.0
+      10      47.4%          90.0%            1.0
+      11      45.0%          81.8%            2.0
+      12      42.9%          75.0%            3.0
+elapsed=0.0001s exit=0

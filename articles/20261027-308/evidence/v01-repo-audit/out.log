@@ -1,0 +1,45 @@
+=== 1. file inventory (excluding .git) ===
+   758  .claude-plugin/marketplace.json
+   390  .claude-plugin/plugin.json
+  2638  .cursor/rules/karpathy-guidelines.mdc
+  2357  CLAUDE.md
+  1955  CURSOR.md
+ 14838  EXAMPLES.md
+  6198  README.md
+  6042  README.zh.md
+  2518  skills/karpathy-guidelines/SKILL.md
+file_count=9 total_text_bytes=37694
+
+=== 2. payload vs package ===
+CLAUDE.md bytes=2357 lines=65 cl100k_tokens=532
+payload_share_of_text=6.253%
+
+=== 3. duplication across distribution targets ===
+CLAUDE.md: bytes=1935 sha256=8b113fe6ecbc18df
+skills/karpathy-guidelines/SKILL.md: bytes=1935 sha256=8b113fe6ecbc18df
+.cursor/rules/karpathy-guidelines.mdc: bytes=1935 sha256=8b113fe6ecbc18df
+unique_core_variants=1 (1 means byte-identical core)
+core_block_bytes=1935 duplicated_core_bytes=5805
+three_targets_total_bytes=7513
+
+=== 4. license ===
+license_files=NONE
+README_mentions_MIT=True
+github_api_license=None
+
+=== 5. public counters ===
+stargazers_count=224322
+forks_count=22449
+subscribers_count=1288
+open_issues_count=138
+size=20
+created_at=2026-01-27T03:53:13Z
+pushed_at=2026-04-20T10:05:04Z
+commits_on_main_sampled=28
+pr_total=169 open=109 closed=48 merged=12
+issues_feature=True
+has_issues=False
+
+=== 6. README install references vs actual owner ===
+readme_owner_refs=['forrestchang']
+actual_owner=multica-ai

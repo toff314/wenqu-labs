@@ -1,0 +1,42 @@
+=== 1. plugin manifest ===
+plugin.name= andrej-karpathy-skills
+plugin.version= 1.0.0
+plugin.license= MIT
+plugin.skills= ['./skills/karpathy-guidelines']
+  path './skills/karpathy-guidelines' exists=True has_SKILL_md=True
+marketplace.name= karpathy-skills
+marketplace.plugins= ['andrej-karpathy-skills']
+marketplace.source_exists= [('./', True)]
+
+=== 2. skill frontmatter ===
+  name: karpathy-guidelines
+  description: Behavioral guidelines to reduce common LLM coding mistakes. Use when writing, reviewing, or refactoring code to avoid overcomplication, make surgical changes, surface assumptions, and define verifiable success criteria.
+  license: MIT
+
+=== 3. cursor rule frontmatter ===
+description: Behavioral guidelines to reduce common LLM coding mistakes. Use when writing, reviewing, or refactoring code to avoid overcomplication, make surgical changes, surface assumptions, and define verifiable success criteria.
+alwaysApply: true
+
+=== 4. install commands in README ===
+  /plugin marketplace add forrestchang/andrej-karpathy-skills
+  /plugin install andrej-karpathy-skills@karpathy-skills
+  curl -o CLAUDE.md https://raw.githubusercontent.com/forrestchang/andrej-karpathy-skills/main/CLAUDE.md
+  echo "" >> CLAUDE.md
+  curl https://raw.githubusercontent.com/forrestchang/andrej-karpathy-skills/main/CLAUDE.md >> CLAUDE.md
+marketplace_add_owner= ['forrestchang/andrej-karpathy-skills']
+plugin_install_ref= ['andrej-karpathy-skills@karpathy-skills']
+
+=== 5. same-file checks (activation semantics) ===
+CLAUDE.md heading: # CLAUDE.md
+SKILL.md heading: # Karpathy Guidelines
+CURSOR.mdc heading: # Karpathy behavioral guidelines
+CURSOR.md says manual sync required: True
+
+=== 6. install URL reachability (redirects allowed) ===
+old_org_raw_CLAUDE=200
+new_org_raw_CLAUDE=200
+old_org_repo=200
+new_org_repo=200
+
+
+elapsed=21.43s exit=0

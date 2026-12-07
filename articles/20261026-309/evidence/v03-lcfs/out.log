@@ -1,0 +1,6 @@
+running sorted by output_len desc: ['s9', 's8', 's7', 's6', 's5', 's4', 's3', 's2', 's1', 's0']
+output_len desc: [120, 90, 70, 55, 42, 30, 20, 12, 8, 5]
+scheduled (shortest first): ['s0', 's1', 's2', 's3', 's4', 's5']
+preempted (longest first): ['s9', 's8', 's7', 's6']
+scheduled output lens: [5, 8, 12, 20, 30, 42]
+elapsed=0.0000s exit=0

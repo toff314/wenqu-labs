@@ -1,0 +1,18 @@
+== 1) 三份文件中原则正文的差异（应为空=完全同步）==
+CLAUDE.md vs .mdc: IDENTICAL
+56,59d55
+< 
+< ---
+< 
+< **These guidelines are working if:** fewer unnecessary changes in diffs, fewer rewrites due to overcomplication, and clarifying questions come before implementation rather than after mistakes.
+CLAUDE.md vs SKILL.md: DIFFER
+
+== 2) LICENSE 存在性 ==
+根目录无 LICENSE 文件
+8:  "license": "MIT",
+
+== 3) README 安装命令中的 org 名（迁移残留检查）==
+105:/plugin marketplace add forrestchang/andrej-karpathy-skills
+119:curl -o CLAUDE.md https://raw.githubusercontent.com/forrestchang/andrej-karpathy-skills/main/CLAUDE.md
+125:curl https://raw.githubusercontent.com/forrestchang/andrej-karpathy-skills/main/CLAUDE.md >> CLAUDE.md
+exit_code=0

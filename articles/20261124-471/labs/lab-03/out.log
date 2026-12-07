@@ -1,0 +1,47 @@
+===== A. OutcomeException 继承链检查 =====
+pytest.skip 的异常类型: _Skip
+OutcomeException   MRO: OutcomeException -> BaseException -> object
+Skipped            MRO: Skipped -> OutcomeException -> BaseException -> object
+Failed             MRO: Failed -> OutcomeException -> BaseException -> object
+XFailed            MRO: XFailed -> Failed -> OutcomeException -> BaseException -> object
+
+===== B. 实战验证：try/except Exception 拦不住 pytest.skip =====
+============================= test session starts ==============================
+platform linux -- Python 3.12.12+, pytest-9.0.3, pluggy-1.6.0 -- /bin/python3
+cachedir: .pytest_cache
+rootdir: /tmp/lab03_work
+plugins: anyio-4.13.0, platformdirs-4.14.3
+collecting ... collected 1 item
+
+test_skip_not_swallowed.py::test_skip_cannot_be_caught SKIPPED (平台...) [100%]
+
+=========================== short test summary info ============================
+SKIPPED [1] test_skip_not_swallowed.py:5: 平台不支持此特性
+============================== 1 skipped in 0.01s ==============================
+
+===== C. 反面教材：用 except BaseException 才能拦住（错误示范）=====
+>           raise AssertionError("skip 被吞了：这正是把 OutcomeException 当 Exception 的代价")
+E           AssertionError: skip 被吞了：这正是把 OutcomeException 当 Exception 的代价
+
+test_baseexception_trap.py:8: AssertionError
+=========================== short test summary info ============================
+FAILED test_baseexception_trap.py::test_wrong_way_to_catch - AssertionError: ...
+
+===== D. 隐藏功能：pytest.approx 直接比较 list 和 dict =====
+test_approx_containers.py::test_approx_list PASSED                       [ 33%]
+test_approx_containers.py::test_approx_dict PASSED                       [ 66%]
+test_approx_containers.py::test_approx_scalar PASSED                     [100%]
+============================== 3 passed in 0.01s ===============================
+
+===== E. 隐藏功能：--lf 只重跑上次失败的用例 =====
+--- 第一次运行（3 个奇数失败）---
+FAILED test_cache_demo.py::test_even[5] - AssertionError: 5 不是偶数
+========================= 3 failed, 2 passed in 0.03s ==========================
+--- 第二次运行：加 --lf，只重跑失败的 3 个 ---
+test_cache_demo.py::test_even[1] FAILED                                  [ 33%]
+test_cache_demo.py::test_even[3] FAILED                                  [ 66%]
+test_cache_demo.py::test_even[5] FAILED                                  [100%]
+FAILED test_cache_demo.py::test_even[1] - AssertionError: 1 不是偶数
+FAILED test_cache_demo.py::test_even[3] - AssertionError: 3 不是偶数
+FAILED test_cache_demo.py::test_even[5] - AssertionError: 5 不是偶数
+======================= 3 failed, 2 deselected in 0.03s ========================

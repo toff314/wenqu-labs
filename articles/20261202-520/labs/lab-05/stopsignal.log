@@ -1,0 +1,15 @@
+=== STOPSIGNAL experiment: image default = SIGQUIT ===
+
+--- A: docker stop -t 4 (sends image STOPSIGNAL = SIGQUIT) ---
+docker stop took 4137ms
+exit=137
+logs:
+  [app 1] started pid=1 ppid=0 SIGTERM_blocked=0
+
+--- B: docker kill -s TERM (explicit SIGTERM) ---
+docker kill -s TERM took 411ms
+exit=0
+logs:
+  [app 1] started pid=1 ppid=0 SIGTERM_blocked=0
+  [app 1] GOT SIGTERM -> graceful
+  [app 1] graceful done

@@ -1,0 +1,11 @@
+
+=== lab-04 A: SIGTERM 只发 PID1（shell fork 后） ===
+CMD: bash -c python3 /home/yuanwu/zhihu-wiki/web-system/data/local/articles/20261202/520/labs/app.py >> /home/yuanwu/zhihu-wiki/web-system/data/local/articles/20261202/520/labs/lab-04/a.log 2>&1
+[driver] SIGTERM -> PID 2473968 (container runtime way)
+[driver] top exit rc=-15 t=1.00s
+
+=== lab-04 B: SIGTERM 发整个进程组（终端方式） ===
+CMD: bash -c python3 /home/yuanwu/zhihu-wiki/web-system/data/local/articles/20261202/520/labs/app.py >> /home/yuanwu/zhihu-wiki/web-system/data/local/articles/20261202/520/labs/lab-04/b.log 2>&1
+[driver] SIGTERM -> process GROUP -2473975 (terminal Ctrl-C way)
+[driver] top exit rc=-15 t=1.00s
+cannot install SIGKILL handler: OSError: [Errno 22] Invalid argument

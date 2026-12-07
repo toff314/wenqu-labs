@@ -1,0 +1,24 @@
+v02 · 逐字稿审计（只读原始文件，字面计数）
+source=notes/meetings/2026-11-14-token-economy-interview/raw/transcript.md
+lines=355 chars=10058 speaker_stamps=107 visible_range=05:39-39:13
+defect|count|first_stamp
+幻觉|6|18:29
+跳步|9|18:29
+迎合|2|23:31
+编造|3|23:31
+flow_word|count|first_stamp
+流程|5|21:43
+skills|2|22:16
+硬性|1|23:31
+六步|2|22:16
+Review|1|19:56
+严谨|2|18:30
+沙盒|6|14:47
+权限|6|n/a
+token|13|26:15
+词元|4|n/a
+
+六步/素材类原文行号: [194]
+
+CHART_DATA={"defects": ["幻觉", "跳步", "迎合", "编造"], "counts": [6, 9, 2, 3]}
+exit=0 elapsed=0.002s

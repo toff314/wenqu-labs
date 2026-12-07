@@ -1,0 +1,29 @@
+== May 快照(023fbf9) ==
+  总文件数: 5387
+  node_modules 文件数: 239 (4.4%)
+  SKILL.md 数: 282
+== HEAD (6ccf8d1) ==
+  总文件数: 2504
+  node_modules 文件数: 0 (0.0%)
+  SKILL.md 数: 366
+
+== frontmatter 顶层字段频次 @HEAD ==
+  name           370
+  description    363
+  license        161
+  type           39
+  metadata       33
+  tags           19
+  version        16
+  Output         15
+  compatibility  13
+  Me             10
+  Subject        10
+  Example        8
+
+== description 长度(chars) @HEAD: n=365 ==
+  min=1 p50=215 mean=232 max=813
+
+含 license 字段的 SKILL.md: 161 个
+
+[exit_code=0 elapsed=n/a runner=manual]

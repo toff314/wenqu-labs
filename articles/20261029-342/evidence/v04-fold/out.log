@@ -1,0 +1,9 @@
+let x = 2 + 3 * 4;                         raw= 7  one-pass= 5  fixpoint= 3  same=True
+let x = 10 * 10 + 2 * 3;                   raw= 9  one-pass= 5  fixpoint= 3  same=True
+let i = 0; let s = 0; while (i < 100) {    raw=20  one-pass=20  fixpoint=20  same=True
+
+2 + 3 * 4 after fixpoint folding:
+00 CONST   14
+01 STORE   x
+02 HALT    
+EXIT=0  ELAPSED=46ms

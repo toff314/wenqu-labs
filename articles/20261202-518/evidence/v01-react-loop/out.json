@@ -1,0 +1,141 @@
+{
+  "questions": [
+    {
+      "id": "q1",
+      "trace": [
+        {
+          "thought": "需要拿到两个模型的分数，不能凭记忆。",
+          "action": "search",
+          "action_input": "2024 aime gpt-4o score",
+          "observation": "12 percent (1.8/15)"
+        },
+        {
+          "thought": "GPT-4o 是 12%，再查 o1。",
+          "action": "search",
+          "action_input": "2024 aime o1 score",
+          "observation": "74 percent (11.1/15)"
+        },
+        {
+          "thought": "o1 是 74%，用计算器算 74/12。",
+          "action": "calculator",
+          "action_input": "74/12",
+          "observation": "6.166666666666667"
+        }
+      ],
+      "final": "6.17",
+      "tool_calls": 3,
+      "llm_turns": 4,
+      "prompt_tokens_per_turn": [
+        46,
+        74,
+        102,
+        127,
+        141
+      ],
+      "context_growth_x": 3.07
+    },
+    {
+      "id": "q2",
+      "trace": [
+        {
+          "thought": "先查 ALFWorld 的绝对提升。",
+          "action": "search",
+          "action_input": "react paper alfworld gain",
+          "observation": "34 percentage points absolute"
+        },
+        {
+          "thought": "是 34 个百分点；按基线 50% 算相对提升 34/50。",
+          "action": "calculator",
+          "action_input": "34/50*100",
+          "observation": "68.0"
+        }
+      ],
+      "final": "34 个百分点；相对提升 68%",
+      "tool_calls": 2,
+      "llm_turns": 3,
+      "prompt_tokens_per_turn": [
+        48,
+        80,
+        105,
+        122
+      ],
+      "context_growth_x": 2.54
+    },
+    {
+      "id": "q3",
+      "trace": [
+        {
+          "thought": "查 tau-bench 的可靠性指标。",
+          "action": "search",
+          "action_input": "tau-bench gpt4o success",
+          "observation": "below 50 percent; pass^8 below 25 percent"
+        }
+      ],
+      "final": "低于 25%；说明多次重复时一致性很差",
+      "tool_calls": 1,
+      "llm_turns": 2,
+      "prompt_tokens_per_turn": [
+        43,
+        78,
+        96
+      ],
+      "context_growth_x": 2.23
+    }
+  ],
+  "summary": {
+    "react_grounded": 3,
+    "total": 3,
+    "avg_tool_calls": 2.0,
+    "avg_context_growth_x": 2.61
+  },
+  "reliability_curves": {
+    "0.99": [
+      0.99,
+      0.9801,
+      0.9703,
+      0.9606,
+      0.951,
+      0.9415,
+      0.9321,
+      0.9227,
+      0.9135,
+      0.9044
+    ],
+    "0.95": [
+      0.95,
+      0.9025,
+      0.8574,
+      0.8145,
+      0.7738,
+      0.7351,
+      0.6983,
+      0.6634,
+      0.6302,
+      0.5987
+    ],
+    "0.9": [
+      0.9,
+      0.81,
+      0.729,
+      0.6561,
+      0.5905,
+      0.5314,
+      0.4783,
+      0.4305,
+      0.3874,
+      0.3487
+    ],
+    "0.8": [
+      0.8,
+      0.64,
+      0.512,
+      0.4096,
+      0.3277,
+      0.2621,
+      0.2097,
+      0.1678,
+      0.1342,
+      0.1074
+    ]
+  }
+}

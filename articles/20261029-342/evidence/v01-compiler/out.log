@@ -1,0 +1,24 @@
+=== TOKENS ===
+LET:let IDENT:base =:= NUMBER:2 +:+ NUMBER:3 *:* NUMBER:4 ;:; PRINT:print IDENT:base ;:; LET:let IDENT:i =:= NUMBER:0 ;:; WHILE:while (:( IDENT:i <:< NUMBER:3 ):) {:{ ...
+
+=== AST ===
+Let(base)
+  Bin(+)
+    Num(2)
+    Bin(*)
+      Num(3)
+      Num(4)
+
+=== BYTECODE (first statement) ===
+00 CONST         2
+01 CONST         3
+02 CONST         4
+03 MUL           
+04 ADD           
+05 STORE         base
+
+=== VM OUTPUT ===
+vm  : [14, 0, 1, 2, 1]
+tree: [14, 0, 1, 2, 1]
+Differential check: bytecode VM == tree-walk interpreter  OK
+EXIT=0  ELAPSED=51ms

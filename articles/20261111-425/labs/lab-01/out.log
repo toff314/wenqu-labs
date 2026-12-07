@@ -1,0 +1,9 @@
+=== lab-01: reversible effects / independence ===
+[A] distinct keys, 6 effects     : 720/720 permutations recover
+[B] same key + unique tags (6)   : 720/720 permutations recover
+[C] same key, last-writer-wins(4): 6/24 permutations recover; strict LIFO recovers = True
+[D] interleaved A/B, 6 effects   : 720/720 permutations recover
+    first failing permutation (C): (0, 1, 2, 3) -> {'cfg': 'v2'}
+elapsed = 0.0076s
+exit = 0
+exit=0

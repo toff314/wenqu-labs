@@ -1,0 +1,32 @@
+[corpus] total_chars=684339 train=60000 test=20000
+[model] vocab=34 max_order=8 alpha=0.2 confidence_d=5
+
+== 1. 猜中率与信息量随上下文长度的变化（字符级） ==
+ context  hit_rate  bits/char  perplexity
+       0     18.0%       4.24        18.9
+       1     26.9%       3.41        10.6
+       2     40.3%       2.73         6.6
+       3     51.9%       2.36         5.1
+       4     56.6%       2.32         5.0
+       5     57.8%       2.37         5.2
+       6     57.8%       2.43         5.4
+       8     57.4%       2.51         5.7
+
+== 2. 六个字符上下文下按字符类别拆分 ==
+空格: 3111/3603 = 86.3%
+字母: 8354/15774 = 53.0%
+标点: 93/623 = 14.9%
+
+== 3. 香农原文式记录（k=3，取测试段 110 个字符） ==
+原文: you build your house, i wish it may be half as delightful as pemberley. i wish it may. but i would really advi
+猜  : y---build y--r-hous-,-i-w-s--it-m-y-b--h-lf-as-d-l-g--f---as-pem-e-le-.---w-s--it-m-y.-bu--- wo----r-al-y-advi
+
+== 4. 踩坑对照：固定 λ 的高阶插值会反噬 ==
+ context  fixed_lambda  confidence
+       3          2.41        2.36
+       4          2.49        2.32
+       5          2.82        2.37
+       6          3.25        2.43
+       8          4.05        2.51
+
+[done] elapsed=3.68s exit=0

@@ -1,0 +1,6 @@
+[setup] CIFAR-10 train=50000 test=10000, Adam lr=1e-3 batch=128, CPU 4 threads
+[params] MLP=3676682  CNN=159914
+[mlp     ] epoch  1/10 train_loss=1.6472 test_acc=46.08% (28s)
+[mlp     ] epoch  2/10 train_loss=1.4491 test_acc=48.83% (29s)
+[mlp     ] epoch  3/10 train_loss=1.3389 test_acc=50.06% (25s)
+[mlp     ] epoch  4/10 train_loss=1.2484 test_acc=52.02% (25s)

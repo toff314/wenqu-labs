@@ -1,0 +1,11 @@
+[env] python 3.12.12+
+[scan] tools/*.py 候选文件数: 288
+[result] AST 扫描判定'会注册工具'的文件: 45 个
+[result] registry.register() 静态调用点: 52 个
+[result] 扫描耗时: 1172.7 ms（288 个文件）
+[compare] 源码注释声称 ~145 ms over ~100 files -> 本机实测 1173 ms / 288 files
+[result] kanban_tools.py 表驱动 _TOOLS 注册数: 15
+[result] toolsets.py TOOLSETS 条目数: 59
+[result] approval_detection.py HARDLINE_PATTERNS=12 DANGEROUS_PATTERNS=110
+[verify] 注册文件数 45:PASS; 注册调用点 52:PASS; kanban 注册 15:PASS; toolset 59:PASS; HARDLINE 12:PASS; DANGEROUS 110:PASS
+exit_code=0 elapsed=1793590981

@@ -1,0 +1,9 @@
+=== lab-02: reactive coeffect lifecycle ===
+initial activation: reloads=12 state_lost=0
+swap db x10      : reactive reloads=40 (4 consumers x10) state_lost=40 | restart-all reloads=120 state_lost=120
+neutral change   : reactive reloads=0 state_lost=0 | restart-all reloads=12 state_lost=12
+event order (one swap):
+  deactivate store-user -> deactivate auth -> deactivate stats -> deactivate search-index -> unload provider db#v10 -> load provider db#v11 -> activate store-user -> activate auth -> activate stats -> activate search-index
+elapsed = 0.0002s
+exit = 0
+exit=0

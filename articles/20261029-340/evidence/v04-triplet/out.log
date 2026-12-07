@@ -1,0 +1,7 @@
+[before] intra=0.022 inter=0.029 1nn_acc=67.8%
+[epoch  0] loss=0.5693 intra=0.009 inter=0.013 gap=0.004 1nn_acc=81.7%
+[epoch  9] loss=0.5564 intra=0.003 inter=0.005 gap=0.002 1nn_acc=92.8%
+[epoch 19] loss=0.5556 intra=0.002 inter=0.005 gap=0.002 1nn_acc=98.1%
+[epoch 39] loss=0.5517 intra=0.010 inter=0.026 gap=0.017 1nn_acc=98.9%
+[after ] intra=0.010 inter=0.026 1nn_acc=98.9%
+[ratio ] inter/intra before=1.31 after=2.71

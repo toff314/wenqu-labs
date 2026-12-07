@@ -1,0 +1,25 @@
+## rtk version
+rtk 1.1.0
+
+## raw file sizes
+13938 flat.json
+15017 nested.json
+28955 total
+
+## real PostToolUse hook output (json chain: base64-elide + toon)
+[flat] raw 13938 B (~3485 tok) -> 4653 B (~1164 tok), savings 66.6%
+[flat] first 90 chars: '[120]{id,name,email,active,score}:\n  0,user0,u0@example.com,true,0\n  1,user1,u1@example.co'
+[nested] raw 15017 B (~3755 tok) -> 4934 B (~1234 tok), savings 67.1%
+[nested] first 90 chars: '{"meta":{"version":1,"tags":["a","b"]},"items":[{"id":0,"nested":{"x":0,"y":[0,1]}},{"id":'
+
+## baseline: minify-json only (rtk pipeline bench)
+-- flat --
+rule [json-minify-only] chain [minify-json] (hook.after_tool.read, format=json)
+before: 3485 tokens   after: 2405 tokens   savings: 31.0%   (479.082µs)
+-- nested --
+rule [json-minify-only] chain [minify-json] (hook.after_tool.read, format=json)
+before: 3755 tokens   after: 1223 tokens   savings: 67.4%   (476.06µs)
+
+## interpretation
+flat  starts with TOON tabular header: True
+nested starts with '{' (minified JSON): True

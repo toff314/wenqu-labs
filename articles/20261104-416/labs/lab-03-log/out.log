@@ -1,0 +1,31 @@
+## rtk version
+rtk 1.1.0
+
+## log aggregation: rtk pipe -f log
+[app.log] raw 8910 B (~2228 tok) -> 203 B (~51 tok), savings 97.72%
+Log Summary
+   [error] 1 errors (1 unique)
+   [warn] 40 warnings (1 unique)
+   [info] 300 info messages
+
+[ERRORS]
+   error: the thing that matters
+
+
+[app2.log] raw 178200 B (~44550 tok) -> 214 B (~54 tok), savings 99.88%
+Log Summary
+   [error] 20 errors (1 unique)
+   [warn] 800 warnings (1 unique)
+   [info] 6000 info messages
+
+[ERRORS]
+   [×20] error: the thing that matters
+
+
+## adjacent-only dedup: rtk pipeline bench (term chain)
+-- adjacent.txt --
+rule [term-default] chain [ansi, progress, dedup, base64-elide, cap] (hook.after_tool.shell, format=term)
+before: 152 tokens   after: 7 tokens   savings: 95.4%   (7.103µs)
+-- interleaved.txt --
+rule [term-default] chain [ansi, progress, dedup, base64-elide, cap] (hook.after_tool.shell, format=term)
+before: 200 tokens   after: 200 tokens   savings: 0.0%   (31.788µs)

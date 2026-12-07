@@ -1,0 +1,23 @@
+== 常量：确定性层可信度权重 DET_WEIGHT / 看图权重 VLM_WEIGHT ==
+  static_hold  1.6
+  still_motion 1.4
+  code_render  1.0
+  live_action  0.6
+  ai_video     0.6
+  cg_3d        0.5
+  avatar       0.4
+  VLM_WEIGHT   0.7
+
+== 约束 1：画面冻结（frozen）时，看图方说 AI 视频 ==
+det=静态帧0.9  vlm=AI视频1.0  family=frozen         -> static_hold (69%)  |  static_hold:0.694  ai_video:0.176  code_render:0.096  screen_capture:0.028
+
+== 约束 2：整图推拉（planar）时，看图方说实拍 ==
+det=静图推拉0.95  vlm=实拍1.0  family=planar         -> live_action (50%)  |  live_action:0.496  still_motion:0.450  anim_2d:0.022  screen_capture:0.017
+
+== 双阶段判定：生成类(AI视频+数字人) vs 实拍 ==
+仅工具的细类概率（AI35+数字人27 vs 实拍39）                   -> ai_video (61%)  |  live_action:0.390  ai_video:0.340  avatar:0.270
+  ^ 按 max 细类取，实拍 39% 胜；按『组的和』取，生成类 61% 胜（decide 即按组求和）
+
+== 权重差异：同一份看图意见，落在不同底子上结果不同 ==
+det=代码0.6  vlm=AI1.0                           -> ai_video (79%)  |  ai_video:0.789  code_render:0.094  static_hold:0.072  anim_2d:0.024
+det=实拍0.6  vlm=AI1.0                           -> ai_video (99%)  |  ai_video:0.990

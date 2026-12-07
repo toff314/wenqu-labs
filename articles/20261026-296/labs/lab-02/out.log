@@ -1,0 +1,38 @@
+[corpus] sentences=5314 train=4782 test=532
+[tokens] train=111177 test=12639
+[vocab] V=5779  (含 <s>/</s>)
+
+== 1. 留出集上的困惑度 / 比特数 / 猜中率 ==
+  model       PPL  bits/tok   top-1   top-5  ctx_seen
+ 1-gram     408.6      8.67    6.1%   20.6%    100.0%
+ 2-gram     135.9      7.09   19.4%   38.7%     97.6%
+ 3-gram     131.9      7.04   21.0%   41.1%     72.7%
+ 4-gram     138.8      7.12   21.3%   41.2%     36.6%
+
+== 2. 恒等式核对：PPL 应等于 2^(bits/token) ==
+1-gram: 2^8.6744 = 408.57 (报告值 408.57)
+2-gram: 2^7.0863 = 135.89 (报告值 135.89)
+3-gram: 2^7.0433 = 131.90 (报告值 131.90)
+4-gram: 2^7.1171 = 138.82 (报告值 138.82)
+
+== 3. 平均比特数掩盖了长尾：4-gram 每个词元的 surprisal ==
+median=6.08 bits  p90=15.34  p99=19.94  max=29.77
+
+== 4. 香农游戏：给定前缀的下一个词 top-5 ==
+[it is a truth universally acknowledged]
+   1-gram: , 0.059, . 0.043, </s> 0.041, the 0.028, to 0.026
+   2-gram: , 0.329, to 0.101, that 0.094, the 0.030, and 0.028
+   3-gram: , 0.497, to 0.075, that 0.070, the 0.022, and 0.021
+   4-gram: , 0.623, to 0.057, that 0.053, the 0.017, and 0.015
+[i have no]
+   1-gram: , 0.059, . 0.043, </s> 0.041, the 0.028, to 0.026
+   2-gram: , 0.112, more 0.064, means 0.051, one 0.048, longer 0.045
+   3-gram: objection 0.137, , 0.067, reason 0.055, right 0.054, more 0.049
+   4-gram: right 0.191, objection 0.121, reason 0.067, more 0.063, , 0.044
+[the marriage of]
+   1-gram: , 0.059, . 0.043, </s> 0.041, the 0.028, to 0.026
+   2-gram: the 0.134, her 0.069, his 0.067, a 0.032, it 0.031
+   3-gram: her 0.351, a 0.080, the 0.075, true 0.063, his 0.038
+   4-gram: her 0.592, a 0.124, the 0.038, true 0.031, his 0.019
+
+[done] elapsed=68.38s exit=0

@@ -1,0 +1,269 @@
+2676382 execve("/bin/python3", ["python3", "myshell.py", "-c", "echo hi | cat > /tmp/ev_strace.t"...], 0x7ffe0e23ee58 /* 28 vars */) = 0
+2676382 openat(AT_FDCWD, "/etc/ld.so.cache", O_RDONLY|O_CLOEXEC) = 3
+2676382 close(3)                        = 0
+2676382 openat(AT_FDCWD, "/lib64/libpython3.12.so.1.0", O_RDONLY|O_CLOEXEC) = 3
+2676382 close(3)                        = 0
+2676382 openat(AT_FDCWD, "/lib64/libc.so.6", O_RDONLY|O_CLOEXEC) = 3
+2676382 close(3)                        = 0
+2676382 openat(AT_FDCWD, "/lib64/libm.so.6", O_RDONLY|O_CLOEXEC) = 3
+2676382 close(3)                        = 0
+2676382 openat(AT_FDCWD, "/usr/lib/locale/locale-archive", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
+2676382 openat(AT_FDCWD, "/usr/share/locale/locale.alias", O_RDONLY|O_CLOEXEC) = 3
+2676382 close(3)                        = 0
+2676382 openat(AT_FDCWD, "/usr/lib/locale/en_US.UTF-8/LC_CTYPE", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
+2676382 openat(AT_FDCWD, "/usr/lib/locale/en_US.utf8/LC_CTYPE", O_RDONLY|O_CLOEXEC) = 3
+2676382 close(3)                        = 0
+2676382 openat(AT_FDCWD, "/usr/lib64/gconv/gconv-modules.cache", O_RDONLY|O_CLOEXEC) = 3
+2676382 close(3)                        = 0
+2676382 openat(AT_FDCWD, "pyvenv.cfg", O_RDONLY) = -1 ENOENT (No such file or directory)
+2676382 openat(AT_FDCWD, "/bin/pyvenv.cfg", O_RDONLY) = -1 ENOENT (No such file or directory)
+2676382 openat(AT_FDCWD, "/bin/python3._pth", O_RDONLY) = -1 ENOENT (No such file or directory)
+2676382 openat(AT_FDCWD, "/usr/bin/python3.12._pth", O_RDONLY) = -1 ENOENT (No such file or directory)
+2676382 openat(AT_FDCWD, "/usr/bin/pybuilddir.txt", O_RDONLY) = -1 ENOENT (No such file or directory)
+2676382 openat(AT_FDCWD, "/etc/localtime", O_RDONLY|O_CLOEXEC) = 3
+2676382 close(3)                        = 0
+2676382 openat(AT_FDCWD, "/usr/lib64/python3.12", O_RDONLY|O_NONBLOCK|O_CLOEXEC|O_DIRECTORY) = 3
+2676382 close(3)                        = 0
+2676382 openat(AT_FDCWD, "/usr/lib64/python3.12/encodings/__pycache__/__init__.cpython-312.pyc", O_RDONLY|O_CLOEXEC) = 3
+2676382 close(3)                        = 0
+2676382 openat(AT_FDCWD, "/usr/lib64/python3.12/encodings", O_RDONLY|O_NONBLOCK|O_CLOEXEC|O_DIRECTORY) = 3
+2676382 close(3)                        = 0
+2676382 openat(AT_FDCWD, "/usr/lib64/python3.12/encodings/__pycache__/aliases.cpython-312.pyc", O_RDONLY|O_CLOEXEC) = 3
+2676382 close(3)                        = 0
+2676382 openat(AT_FDCWD, "/usr/lib64/python3.12/encodings/__pycache__/utf_8.cpython-312.pyc", O_RDONLY|O_CLOEXEC) = 3
+2676382 close(3)                        = 0
+2676382 openat(AT_FDCWD, "/usr/lib64/python3.12/site-packages", O_RDONLY|O_NONBLOCK|O_CLOEXEC|O_DIRECTORY) = 3
+2676382 close(3)                        = 0
+2676382 openat(AT_FDCWD, "/usr/lib/python3.12/site-packages", O_RDONLY|O_NONBLOCK|O_CLOEXEC|O_DIRECTORY) = 3
+2676382 close(3)                        = 0
+2676382 openat(AT_FDCWD, "/usr/lib/python3.12/site-packages/_editable_impl_zhihu_creator_cli.pth", O_RDONLY|O_CLOEXEC) = 3
+2676382 close(3)                        = 0
+2676382 openat(AT_FDCWD, "/usr/lib64/python3.12/encodings/__pycache__/utf_8_sig.cpython-312.pyc", O_RDONLY|O_CLOEXEC) = 3
+2676382 close(3)                        = 0
+2676382 openat(AT_FDCWD, "/usr/lib/python3.12/site-packages/distutils-precedence.pth", O_RDONLY|O_CLOEXEC) = 3
+2676382 close(3)                        = 0
+2676382 openat(AT_FDCWD, "/usr/lib64/python3.12/lib-dynload", O_RDONLY|O_NONBLOCK|O_CLOEXEC|O_DIRECTORY) = 3
+2676382 close(3)                        = 0
+2676382 openat(AT_FDCWD, "/usr/lib64/python3.12/site-packages", O_RDONLY|O_NONBLOCK|O_CLOEXEC|O_DIRECTORY) = 3
+2676382 close(3)                        = 0
+2676382 openat(AT_FDCWD, "/usr/lib/python3.12/site-packages", O_RDONLY|O_NONBLOCK|O_CLOEXEC|O_DIRECTORY) = 3
+2676382 close(3)                        = 0
+2676382 openat(AT_FDCWD, "/usr/lib/python3.12/site-packages/_distutils_hack/__pycache__/__init__.cpython-312.pyc", O_RDONLY|O_CLOEXEC) = 3
+2676382 close(3)                        = 0
+2676382 openat(AT_FDCWD, "/usr/lib/python3.12/site-packages/local-lib.pth", O_RDONLY|O_CLOEXEC) = 3
+2676382 close(3)                        = 0
+2676382 openat(AT_FDCWD, "/home/yuanwu/zhihu-wiki/tools/zhihu-creator-cli", O_RDONLY|O_NONBLOCK|O_CLOEXEC|O_DIRECTORY) = 3
+2676382 close(3)                        = 0
+2676382 openat(AT_FDCWD, "/usr/local/lib/python3.12/site-packages", O_RDONLY|O_NONBLOCK|O_CLOEXEC|O_DIRECTORY) = 3
+2676382 close(3)                        = 0
+2676382 openat(AT_FDCWD, "/home/yuanwu/zhihu-wiki/web-system/data/local/articles/20261029/343/evidence/myshell.py", O_RDONLY|O_CLOEXEC) = 3
+2676382 close(3)                        = 0
+2676382 openat(AT_FDCWD, "/home/yuanwu/zhihu-wiki/web-system/data/local/articles/20261029/343/evidence/myshell.py", O_RDONLY) = 3
+2676382 close(3)                        = 0
+2676382 openat(AT_FDCWD, "/home/yuanwu/zhihu-wiki/web-system/data/local/articles/20261029/343/evidence", O_RDONLY|O_NONBLOCK|O_CLOEXEC|O_DIRECTORY) = 3
+2676382 close(3)                        = 0
+2676382 openat(AT_FDCWD, "/usr/lib64/python3.12/__pycache__/signal.cpython-312.pyc", O_RDONLY|O_CLOEXEC) = 3
+2676382 close(3)                        = 0
+2676382 openat(AT_FDCWD, "/usr/lib64/python3.12/__pycache__/enum.cpython-312.pyc", O_RDONLY|O_CLOEXEC) = 3
+2676382 close(3)                        = 0
+2676382 openat(AT_FDCWD, "/usr/lib64/python3.12/__pycache__/types.cpython-312.pyc", O_RDONLY|O_CLOEXEC) = 3
+2676382 close(3)                        = 0
+2676382 openat(AT_FDCWD, "/usr/lib64/python3.12/__pycache__/operator.cpython-312.pyc", O_RDONLY|O_CLOEXEC) = 3
+2676382 close(3)                        = 0
+2676382 openat(AT_FDCWD, "/usr/lib64/python3.12/__pycache__/functools.cpython-312.pyc", O_RDONLY|O_CLOEXEC) = 3
+2676382 close(3)                        = 0
+2676382 openat(AT_FDCWD, "/usr/lib64/python3.12/collections/__pycache__/__init__.cpython-312.pyc", O_RDONLY|O_CLOEXEC) = 3
+2676382 close(3)                        = 0
+2676382 openat(AT_FDCWD, "/usr/lib64/python3.12/__pycache__/keyword.cpython-312.pyc", O_RDONLY|O_CLOEXEC) = 3
+2676382 close(3)                        = 0
+2676382 openat(AT_FDCWD, "/usr/lib64/python3.12/__pycache__/reprlib.cpython-312.pyc", O_RDONLY|O_CLOEXEC) = 3
+2676382 close(3)                        = 0
+2676382 pipe2([3, 4], O_CLOEXEC)        = 0
+2676382 clone(child_stack=NULL, flags=CLONE_CHILD_CLEARTID|CLONE_CHILD_SETTID|SIGCHLD, child_tidptr=0x7f1f9526fa10) = 2676383
+2676382 openat(AT_FDCWD, "/proc/self/stat", O_RDONLY) = 5
+2676382 close(5)                        = 0
+2676382 close(4)                        = 0
+2676382 clone(child_stack=NULL, flags=CLONE_CHILD_CLEARTID|CLONE_CHILD_SETTID|SIGCHLD <unfinished ...>
+2676383 close(3)                        = 0
+2676383 dup2(4, 1)                      = 1
+2676383 close(4)                        = 0
+2676382 <... clone resumed>, child_tidptr=0x7f1f9526fa10) = 2676384
+2676382 openat(AT_FDCWD, "/proc/self/stat", O_RDONLY <unfinished ...>
+2676383 openat(AT_FDCWD, "/tmp/ev_strace.txt", O_WRONLY|O_CREAT|O_TRUNC|O_CLOEXEC, 0644 <unfinished ...>
+2676382 <... openat resumed>)           = 4
+2676383 <... openat resumed>)           = 3
+2676382 close(4)                        = 0
+2676383 dup2(3, 1 <unfinished ...>
+2676382 close(3 <unfinished ...>
+2676383 <... dup2 resumed>)             = 1
+2676382 <... close resumed>)            = 0
+2676383 close(3)                        = 0
+2676382 wait4(2676383,  <unfinished ...>
+2676384 dup2(3, 0)                      = 0
+2676384 close(3)                        = 0
+2676384 openat(AT_FDCWD, "/tmp/ev_strace.txt", O_WRONLY|O_CREAT|O_TRUNC|O_CLOEXEC, 0644) = 3
+2676384 dup2(3, 1)                      = 1
+2676384 close(3)                        = 0
+2676383 openat(AT_FDCWD, "/usr/lib64/python3.12/__pycache__/warnings.cpython-312.pyc", O_RDONLY|O_CLOEXEC) = 3
+2676383 close(3)                        = 0
+2676384 openat(AT_FDCWD, "/usr/lib64/python3.12/__pycache__/warnings.cpython-312.pyc", O_RDONLY|O_CLOEXEC) = 3
+2676384 close(3)                        = 0
+2676383 execve("/root/.bun/bin/echo", ["echo", "hi"], 0x7ffea63227f0 /* 28 vars */) = -1 ENOENT (No such file or directory)
+2676383 execve("/root/.opencode/bin/echo", ["echo", "hi"], 0x7ffea63227f0 /* 28 vars */) = -1 ENOENT (No such file or directory)
+2676383 execve("/usr/local/bin/echo", ["echo", "hi"], 0x7ffea63227f0 /* 28 vars */) = -1 ENOENT (No such file or directory)
+2676383 execve("/usr/local/sbin/echo", ["echo", "hi"], 0x7ffea63227f0 /* 28 vars */) = -1 ENOENT (No such file or directory)
+2676383 execve("/sbin/echo", ["echo", "hi"], 0x7ffea63227f0 /* 28 vars */) = -1 ENOENT (No such file or directory)
+2676383 execve("/bin/echo", ["echo", "hi"], 0x7ffea63227f0 /* 28 vars */) = 0
+2676384 execve("/root/.bun/bin/cat", ["cat"], 0x7ffea63227f0 /* 28 vars */ <unfinished ...>
+2676383 openat(AT_FDCWD, "/etc/ld.so.cache", O_RDONLY|O_CLOEXEC) = 3
+2676384 <... execve resumed>)           = -1 ENOENT (No such file or directory)
+2676383 close(3)                        = 0
+2676383 openat(AT_FDCWD, "/lib64/libc.so.6", O_RDONLY|O_CLOEXEC <unfinished ...>
+2676384 execve("/root/.opencode/bin/cat", ["cat"], 0x7ffea63227f0 /* 28 vars */ <unfinished ...>
+2676383 <... openat resumed>)           = 3
+2676384 <... execve resumed>)           = -1 ENOENT (No such file or directory)
+2676384 execve("/usr/local/bin/cat", ["cat"], 0x7ffea63227f0 /* 28 vars */) = -1 ENOENT (No such file or directory)
+2676384 execve("/usr/local/sbin/cat", ["cat"], 0x7ffea63227f0 /* 28 vars */) = -1 ENOENT (No such file or directory)
+2676384 execve("/sbin/cat", ["cat"], 0x7ffea63227f0 /* 28 vars */) = -1 ENOENT (No such file or directory)
+2676384 execve("/bin/cat", ["cat"], 0x7ffea63227f0 /* 28 vars */ <unfinished ...>
+2676383 close(3)                        = 0
+2676384 <... execve resumed>)           = 0
+2676384 openat(AT_FDCWD, "/etc/ld.so.cache", O_RDONLY|O_CLOEXEC) = 3
+2676384 close(3)                        = 0
+2676383 openat(AT_FDCWD, "/usr/lib/locale/locale-archive", O_RDONLY|O_CLOEXEC <unfinished ...>
+2676384 openat(AT_FDCWD, "/lib64/libc.so.6", O_RDONLY|O_CLOEXEC <unfinished ...>
+2676383 <... openat resumed>)           = -1 ENOENT (No such file or directory)
+2676384 <... openat resumed>)           = 3
+2676383 openat(AT_FDCWD, "/usr/share/locale/locale.alias", O_RDONLY|O_CLOEXEC) = 3
+2676383 close(3)                        = 0
+2676383 openat(AT_FDCWD, "/usr/lib/locale/en_US.UTF-8/LC_IDENTIFICATION", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
+2676383 openat(AT_FDCWD, "/usr/lib/locale/en_US.utf8/LC_IDENTIFICATION", O_RDONLY|O_CLOEXEC) = 3
+2676383 close(3)                        = 0
+2676384 close(3 <unfinished ...>
+2676383 openat(AT_FDCWD, "/usr/lib64/gconv/gconv-modules.cache", O_RDONLY|O_CLOEXEC <unfinished ...>
+2676384 <... close resumed>)            = 0
+2676383 <... openat resumed>)           = 3
+2676383 close(3)                        = 0
+2676383 openat(AT_FDCWD, "/usr/lib/locale/en_US.UTF-8/LC_MEASUREMENT", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
+2676383 openat(AT_FDCWD, "/usr/lib/locale/en_US.utf8/LC_MEASUREMENT", O_RDONLY|O_CLOEXEC) = 3
+2676383 close(3)                        = 0
+2676383 openat(AT_FDCWD, "/usr/lib/locale/en_US.UTF-8/LC_TELEPHONE", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
+2676383 openat(AT_FDCWD, "/usr/lib/locale/en_US.utf8/LC_TELEPHONE", O_RDONLY|O_CLOEXEC) = 3
+2676383 close(3)                        = 0
+2676383 openat(AT_FDCWD, "/usr/lib/locale/en_US.UTF-8/LC_ADDRESS", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
+2676384 openat(AT_FDCWD, "/usr/lib/locale/locale-archive", O_RDONLY|O_CLOEXEC <unfinished ...>
+2676383 openat(AT_FDCWD, "/usr/lib/locale/en_US.utf8/LC_ADDRESS", O_RDONLY|O_CLOEXEC <unfinished ...>
+2676384 <... openat resumed>)           = -1 ENOENT (No such file or directory)
+2676383 <... openat resumed>)           = 3
+2676384 openat(AT_FDCWD, "/usr/share/locale/locale.alias", O_RDONLY|O_CLOEXEC) = 3
+2676383 close(3)                        = 0
+2676383 openat(AT_FDCWD, "/usr/lib/locale/en_US.UTF-8/LC_NAME", O_RDONLY|O_CLOEXEC <unfinished ...>
+2676384 close(3 <unfinished ...>
+2676383 <... openat resumed>)           = -1 ENOENT (No such file or directory)
+2676384 <... close resumed>)            = 0
+2676383 openat(AT_FDCWD, "/usr/lib/locale/en_US.utf8/LC_NAME", O_RDONLY|O_CLOEXEC <unfinished ...>
+2676384 openat(AT_FDCWD, "/usr/lib/locale/en_US.UTF-8/LC_IDENTIFICATION", O_RDONLY|O_CLOEXEC <unfinished ...>
+2676383 <... openat resumed>)           = 3
+2676384 <... openat resumed>)           = -1 ENOENT (No such file or directory)
+2676384 openat(AT_FDCWD, "/usr/lib/locale/en_US.utf8/LC_IDENTIFICATION", O_RDONLY|O_CLOEXEC) = 3
+2676383 close(3)                        = 0
+2676383 openat(AT_FDCWD, "/usr/lib/locale/en_US.UTF-8/LC_PAPER", O_RDONLY|O_CLOEXEC <unfinished ...>
+2676384 close(3 <unfinished ...>
+2676383 <... openat resumed>)           = -1 ENOENT (No such file or directory)
+2676384 <... close resumed>)            = 0
+2676383 openat(AT_FDCWD, "/usr/lib/locale/en_US.utf8/LC_PAPER", O_RDONLY|O_CLOEXEC <unfinished ...>
+2676384 openat(AT_FDCWD, "/usr/lib64/gconv/gconv-modules.cache", O_RDONLY|O_CLOEXEC <unfinished ...>
+2676383 <... openat resumed>)           = 3
+2676384 <... openat resumed>)           = 3
+2676383 close(3 <unfinished ...>
+2676384 close(3 <unfinished ...>
+2676383 <... close resumed>)            = 0
+2676384 <... close resumed>)            = 0
+2676383 openat(AT_FDCWD, "/usr/lib/locale/en_US.UTF-8/LC_MESSAGES", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
+2676384 openat(AT_FDCWD, "/usr/lib/locale/en_US.UTF-8/LC_MEASUREMENT", O_RDONLY|O_CLOEXEC <unfinished ...>
+2676383 openat(AT_FDCWD, "/usr/lib/locale/en_US.utf8/LC_MESSAGES", O_RDONLY|O_CLOEXEC <unfinished ...>
+2676384 <... openat resumed>)           = -1 ENOENT (No such file or directory)
+2676383 <... openat resumed>)           = 3
+2676384 openat(AT_FDCWD, "/usr/lib/locale/en_US.utf8/LC_MEASUREMENT", O_RDONLY|O_CLOEXEC) = 3
+2676383 close(3)                        = 0
+2676383 openat(AT_FDCWD, "/usr/lib/locale/en_US.utf8/LC_MESSAGES/SYS_LC_MESSAGES", O_RDONLY|O_CLOEXEC <unfinished ...>
+2676384 close(3 <unfinished ...>
+2676383 <... openat resumed>)           = 3
+2676384 <... close resumed>)            = 0
+2676384 openat(AT_FDCWD, "/usr/lib/locale/en_US.UTF-8/LC_TELEPHONE", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
+2676384 openat(AT_FDCWD, "/usr/lib/locale/en_US.utf8/LC_TELEPHONE", O_RDONLY|O_CLOEXEC) = 3
+2676383 close(3)                        = 0
+2676383 openat(AT_FDCWD, "/usr/lib/locale/en_US.UTF-8/LC_MONETARY", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
+2676383 openat(AT_FDCWD, "/usr/lib/locale/en_US.utf8/LC_MONETARY", O_RDONLY|O_CLOEXEC <unfinished ...>
+2676384 close(3)                        = 0
+2676383 <... openat resumed>)           = 3
+2676384 openat(AT_FDCWD, "/usr/lib/locale/en_US.UTF-8/LC_ADDRESS", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
+2676384 openat(AT_FDCWD, "/usr/lib/locale/en_US.utf8/LC_ADDRESS", O_RDONLY|O_CLOEXEC) = 3
+2676383 close(3)                        = 0
+2676383 openat(AT_FDCWD, "/usr/lib/locale/en_US.UTF-8/LC_COLLATE", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
+2676384 close(3 <unfinished ...>
+2676383 openat(AT_FDCWD, "/usr/lib/locale/en_US.utf8/LC_COLLATE", O_RDONLY|O_CLOEXEC <unfinished ...>
+2676384 <... close resumed>)            = 0
+2676383 <... openat resumed>)           = 3
+2676384 openat(AT_FDCWD, "/usr/lib/locale/en_US.UTF-8/LC_NAME", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
+2676384 openat(AT_FDCWD, "/usr/lib/locale/en_US.utf8/LC_NAME", O_RDONLY|O_CLOEXEC) = 3
+2676383 close(3)                        = 0
+2676383 openat(AT_FDCWD, "/usr/lib/locale/en_US.UTF-8/LC_TIME", O_RDONLY|O_CLOEXEC <unfinished ...>
+2676384 close(3 <unfinished ...>
+2676383 <... openat resumed>)           = -1 ENOENT (No such file or directory)
+2676384 <... close resumed>)            = 0
+2676383 openat(AT_FDCWD, "/usr/lib/locale/en_US.utf8/LC_TIME", O_RDONLY|O_CLOEXEC <unfinished ...>
+2676384 openat(AT_FDCWD, "/usr/lib/locale/en_US.UTF-8/LC_PAPER", O_RDONLY|O_CLOEXEC <unfinished ...>
+2676383 <... openat resumed>)           = 3
+2676384 <... openat resumed>)           = -1 ENOENT (No such file or directory)
+2676384 openat(AT_FDCWD, "/usr/lib/locale/en_US.utf8/LC_PAPER", O_RDONLY|O_CLOEXEC) = 3
+2676383 close(3)                        = 0
+2676383 openat(AT_FDCWD, "/usr/lib/locale/en_US.UTF-8/LC_NUMERIC", O_RDONLY|O_CLOEXEC <unfinished ...>
+2676384 close(3 <unfinished ...>
+2676383 <... openat resumed>)           = -1 ENOENT (No such file or directory)
+2676384 <... close resumed>)            = 0
+2676383 openat(AT_FDCWD, "/usr/lib/locale/en_US.utf8/LC_NUMERIC", O_RDONLY|O_CLOEXEC <unfinished ...>
+2676384 openat(AT_FDCWD, "/usr/lib/locale/en_US.UTF-8/LC_MESSAGES", O_RDONLY|O_CLOEXEC <unfinished ...>
+2676383 <... openat resumed>)           = 3
+2676384 <... openat resumed>)           = -1 ENOENT (No such file or directory)
+2676384 openat(AT_FDCWD, "/usr/lib/locale/en_US.utf8/LC_MESSAGES", O_RDONLY|O_CLOEXEC) = 3
+2676383 close(3 <unfinished ...>
+2676384 close(3 <unfinished ...>
+2676383 <... close resumed>)            = 0
+2676384 <... close resumed>)            = 0
+2676383 openat(AT_FDCWD, "/usr/lib/locale/en_US.UTF-8/LC_CTYPE", O_RDONLY|O_CLOEXEC <unfinished ...>
+2676384 openat(AT_FDCWD, "/usr/lib/locale/en_US.utf8/LC_MESSAGES/SYS_LC_MESSAGES", O_RDONLY|O_CLOEXEC <unfinished ...>
+2676383 <... openat resumed>)           = -1 ENOENT (No such file or directory)
+2676384 <... openat resumed>)           = 3
+2676383 openat(AT_FDCWD, "/usr/lib/locale/en_US.utf8/LC_CTYPE", O_RDONLY|O_CLOEXEC) = 3
+2676384 close(3)                        = 0
+2676383 close(3 <unfinished ...>
+2676384 openat(AT_FDCWD, "/usr/lib/locale/en_US.UTF-8/LC_MONETARY", O_RDONLY|O_CLOEXEC <unfinished ...>
+2676383 <... close resumed>)            = 0
+2676384 <... openat resumed>)           = -1 ENOENT (No such file or directory)
+2676384 openat(AT_FDCWD, "/usr/lib/locale/en_US.utf8/LC_MONETARY", O_RDONLY|O_CLOEXEC) = 3
+2676383 close(1)                        = 0
+2676383 close(2 <unfinished ...>
+2676384 close(3 <unfinished ...>
+2676383 <... close resumed>)            = 0
+2676384 <... close resumed>)            = 0
+2676384 openat(AT_FDCWD, "/usr/lib/locale/en_US.UTF-8/LC_COLLATE", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
+2676384 openat(AT_FDCWD, "/usr/lib/locale/en_US.utf8/LC_COLLATE", O_RDONLY|O_CLOEXEC) = 3
+2676382 <... wait4 resumed>[{WIFEXITED(s) && WEXITSTATUS(s) == 0}], 0, NULL) = 2676383
+2676382 --- SIGCHLD {si_signo=SIGCHLD, si_code=CLD_EXITED, si_pid=2676383, si_uid=0, si_status=0, si_utime=0, si_stime=0} ---
+2676384 close(3)                        = 0
+2676382 wait4(2676384,  <unfinished ...>
+2676384 openat(AT_FDCWD, "/usr/lib/locale/en_US.UTF-8/LC_TIME", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
+2676384 openat(AT_FDCWD, "/usr/lib/locale/en_US.utf8/LC_TIME", O_RDONLY|O_CLOEXEC) = 3
+2676384 close(3)                        = 0
+2676384 openat(AT_FDCWD, "/usr/lib/locale/en_US.UTF-8/LC_NUMERIC", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
+2676384 openat(AT_FDCWD, "/usr/lib/locale/en_US.utf8/LC_NUMERIC", O_RDONLY|O_CLOEXEC) = 3
+2676384 close(3)                        = 0
+2676384 openat(AT_FDCWD, "/usr/lib/locale/en_US.UTF-8/LC_CTYPE", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
+2676384 openat(AT_FDCWD, "/usr/lib/locale/en_US.utf8/LC_CTYPE", O_RDONLY|O_CLOEXEC) = 3
+2676384 close(3)                        = 0
+2676384 close(0)                        = 0
+2676384 close(1)                        = 0
+2676384 close(2)                        = 0
+2676382 <... wait4 resumed>[{WIFEXITED(s) && WEXITSTATUS(s) == 0}], 0, NULL) = 2676384
+2676382 --- SIGCHLD {si_signo=SIGCHLD, si_code=CLD_EXITED, si_pid=2676384, si_uid=0, si_status=0, si_utime=0, si_stime=0} ---

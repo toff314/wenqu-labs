@@ -1,0 +1,37 @@
+[corpus] train_sentences=4782 test_sentences=532
+[setup] samples_per_model=60 max_len=25 seed=13
+
+== 1. 困惑度（测试集，来自同一套计数）与采样结果 ==
+  model  test_PPL  memorized_4g  copy>=6  copy>=8  max_copy
+ 1-gram     408.6          0.0%     0.0%     0.0%         3
+ 2-gram     135.9          3.1%     0.0%     0.0%         5
+ 3-gram     131.9         13.6%     1.7%     0.0%         6
+ 4-gram     138.8         29.9%    28.3%     3.3%         8
+
+== 2. 每个模型抽 5 句看看 ==
+[1-gram]
+  does judgment and and
+  of have though a disappointed small rosings wishes fortunate walked is is
+  year feelings visit over to will on had could and you see be incivility
+  none the visitor words chose moment begging married most we happiness was love and into such at . pampered was should all scheme it inexpressible
+  elizabeth was very knew love i not in not as heart , to when in
+[2-gram]
+  of their brother , and do not make her the smallest objection widow sure or in london , there induce much more
+  i had done away .
+  mr . it .
+  but this time to put who received his manner of her of giving married
+  i am you been most her some is wholly mrs .
+[3-gram]
+  oh , how can have done .
+  did you so severe widow sure or in london , that she was persuaded , my dear aunt , but i know little to be
+  there is something to the purpose towards the next morning less delicate compliments for me .
+  bennet wrote again to his sister .
+  i cannot have no one can dance .
+[4-gram]
+  oh , jane , and form her own family dinner with us make them one jot less agreeable man killed must it a most eligible
+  her heart .
+  miss bingley was by no means unlike little though she wished the only one quite certain that he should know she could yes , said
+  i thought i was never heard of rosings .
+  he had boasted of my , and prepared for anyone .
+
+[done] elapsed=15.45s exit=0

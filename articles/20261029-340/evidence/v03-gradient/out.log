@@ -1,0 +1,10 @@
+[setup] 24 blocks x 2 layers, width 64, tanh, digits 8x8
+[plain   ] init_loss=2.305 first_layer_grad=2.08e-13 last_layer_grad=1.40e-02 ratio=1.49e-11
+[plain   ] after 40 epochs: loss=2.306 train_acc=10.1% test_acc=10.0%
+[residual] init_loss=2.449 first_layer_grad=1.01e+00 last_layer_grad=1.45e+00 ratio=6.94e-01
+[residual] after 40 epochs: loss=0.323 train_acc=90.5% test_acc=87.8%
+[depth] n_blocks= 4  plain_ratio=2.17e-01  residual_ratio=9.14e-01
+[depth] n_blocks= 8  plain_ratio=1.55e-03  residual_ratio=9.06e-01
+[depth] n_blocks=16  plain_ratio=1.18e-07  residual_ratio=8.49e-01
+[depth] n_blocks=24  plain_ratio=1.95e-11  residual_ratio=9.11e-01
+[depth] n_blocks=32  plain_ratio=5.94e-15  residual_ratio=7.57e-01

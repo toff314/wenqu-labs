@@ -1,0 +1,7 @@
+[pipeline]
+extends = "rtk:posthook"
+
+[[hook.after_tool.read]]
+name = "json-reads-on"
+when = { format = "json" }
+use = ["json"]

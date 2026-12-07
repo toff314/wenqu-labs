@@ -1,0 +1,27 @@
+====================================================================
+EDIT A POPULATION: on-target vs off-target at scale
+====================================================================
+1e6  cells, p_on=0.90, p_off=1e-5
+  expected on-target cells : 9.000e+05
+  expected off-target cells: 1.000e+01
+  ratio off/on             : 1.111e-05
+
+1e8  cells, p_on=0.90, p_off=1e-5
+  expected on-target cells : 9.000e+07
+  expected off-target cells: 1.000e+03
+  ratio off/on             : 1.111e-05
+
+1e11 cells, p_on=0.90, p_off=1e-5
+  expected on-target cells : 9.000e+10
+  expected off-target cells: 1.000e+06
+  ratio off/on             : 1.111e-05
+
+1e11 cells, p_on=0.90, p_off=1e-7
+  expected on-target cells : 9.000e+10
+  expected off-target cells: 1.000e+04
+  ratio off/on             : 1.111e-07
+
+Monte Carlo (200k cells, 0.90, 1e-5), mean over 3 trials:
+  on-target  = 180006 (analytic 180000)
+  off-target = 2.3 (analytic 2.0)
+  trials with >=1 off-target cell: 1.00/3

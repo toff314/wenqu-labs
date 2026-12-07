@@ -1,0 +1,23 @@
+== gh api 实测（2026-11-02）==
+stars=228111 forks=22750 open_issues=138 created=2026-01-27T03:53:13Z pushed=2026-04-20T10:05:04Z license=null size_kb=20
+
+== 提交数 / 贡献者数 ==
+commits=28
+contributors=7
+
+== 文件行数配比 ==
+   65 /home/yuanwu/zhihu-wiki/web-system/data/local/articles/20261102/385/repo/CLAUDE.md
+  522 /home/yuanwu/zhihu-wiki/web-system/data/local/articles/20261102/385/repo/EXAMPLES.md
+  171 /home/yuanwu/zhihu-wiki/web-system/data/local/articles/20261102/385/repo/README.md
+  171 /home/yuanwu/zhihu-wiki/web-system/data/local/articles/20261102/385/repo/README.zh.md
+   28 /home/yuanwu/zhihu-wiki/web-system/data/local/articles/20261102/385/repo/CURSOR.md
+   67 /home/yuanwu/zhihu-wiki/web-system/data/local/articles/20261102/385/repo/skills/karpathy-guidelines/SKILL.md
+ 1024 total
+
+== 核心/示例配比 ==
+EXAMPLES.md / CLAUDE.md = 522/65 = 8.03x
+全仓 6 个 markdown 合计 = 1024 行
+
+== star 平均增速 ==
+279 天累计 228108 star -> 平均 818 star/天
+exit_code=0

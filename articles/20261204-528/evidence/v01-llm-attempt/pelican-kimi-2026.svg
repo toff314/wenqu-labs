@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+  <!-- A California brown pelican riding a bicycle, by an LLM (Kimi) on 2026-12-04 -->
+  <!-- Background: sky and ground -->
+  <rect x="0" y="0" width="800" height="600" fill="#cfe8f7"/>
+  <rect x="0" y="520" width="800" height="80" fill="#9ec49a"/>
+
+  <!-- Bicycle: rear wheel and front wheel (equal size, on the ground) -->
+  <circle cx="260" cy="450" r="70" fill="none" stroke="#333" stroke-width="8"/>
+  <circle cx="560" cy="450" r="70" fill="none" stroke="#333" stroke-width="8"/>
+  <!-- Wheel hubs -->
+  <circle cx="260" cy="450" r="8" fill="#333"/>
+  <circle cx="560" cy="450" r="8" fill="#333"/>
+  <!-- Spokes: rear wheel -->
+  <line x1="260" y1="450" x2="260" y2="382" stroke="#666" stroke-width="3"/>
+  <line x1="260" y1="450" x2="260" y2="518" stroke="#666" stroke-width="3"/>
+  <line x1="260" y1="450" x2="192" y2="450" stroke="#666" stroke-width="3"/>
+  <line x1="260" y1="450" x2="328" y2="450" stroke="#666" stroke-width="3"/>
+  <!-- Spokes: front wheel -->
+  <line x1="560" y1="450" x2="560" y2="382" stroke="#666" stroke-width="3"/>
+  <line x1="560" y1="450" x2="560" y2="518" stroke="#666" stroke-width="3"/>
+  <line x1="560" y1="450" x2="492" y2="450" stroke="#666" stroke-width="3"/>
+  <line x1="560" y1="450" x2="628" y2="450" stroke="#666" stroke-width="3"/>
+
+  <!-- Bicycle frame: triangle from rear hub to bottom bracket to seat -->
+  <line x1="260" y1="450" x2="400" y2="450" stroke="#c0392b" stroke-width="7"/>
+  <line x1="400" y1="450" x2="360" y2="330" stroke="#c0392b" stroke-width="7"/>
+  <line x1="360" y1="330" x2="260" y2="450" stroke="#c0392b" stroke-width="7"/>
+  <!-- Front fork and down tube -->
+  <line x1="400" y1="450" x2="540" y2="330" stroke="#c0392b" stroke-width="7"/>
+  <line x1="540" y1="330" x2="560" y2="450" stroke="#c0392b" stroke-width="7"/>
+  <!-- Handlebar stem and grips -->
+  <line x1="540" y1="330" x2="530" y2="300" stroke="#333" stroke-width="6"/>
+  <line x1="530" y1="300" x2="575" y2="292" stroke="#333" stroke-width="6"/>
+  <!-- Seat -->
+  <line x1="360" y1="330" x2="356" y2="312" stroke="#333" stroke-width="6"/>
+  <ellipse cx="352" cy="308" rx="26" ry="9" fill="#5a3a22"/>
+
+  <!-- Crank and pedals -->
+  <circle cx="400" cy="450" r="12" fill="#333"/>
+  <line x1="400" y1="450" x2="430" y2="490" stroke="#333" stroke-width="6"/>
+  <rect x="418" y="486" width="30" height="10" rx="3" fill="#333"/>
+
+  <!-- Pelican body: big oval sitting over the seat, leaning forward -->
+  <ellipse cx="370" cy="250" rx="85" ry="62" fill="#b8b2a7" transform="rotate(-18 370 250)"/>
+  <!-- Wing: folded curve on the body -->
+  <path d="M 330 235 Q 380 200 425 245 Q 390 275 340 270 Z" fill="#8f887c"/>
+
+  <!-- Neck rising from the front of the body -->
+  <path d="M 430 225 Q 470 180 485 140 L 515 150 Q 500 195 462 240 Z" fill="#b8b2a7"/>
+  <!-- Head -->
+  <circle cx="505" cy="135" r="30" fill="#b8b2a7"/>
+  <!-- Eye -->
+  <circle cx="512" cy="128" r="4.5" fill="#222"/>
+  <!-- Long beak: upper mandible -->
+  <path d="M 530 125 L 640 150 L 532 148 Z" fill="#e8a13d"/>
+  <!-- Throat pouch hanging under the beak -->
+  <path d="M 532 148 Q 585 195 636 158 Q 600 175 545 160 Z" fill="#d98e32"/>
+
+  <!-- Legs: two, reaching down to the pedal area -->
+  <line x1="380" y1="300" x2="420" y2="420" stroke="#e8a13d" stroke-width="9"/>
+  <line x1="420" y1="420" x2="432" y2="488" stroke="#e8a13d" stroke-width="9"/>
+  <!-- Webbed foot on the pedal -->
+  <path d="M 432 488 L 458 492 L 434 500 Z" fill="#e8a13d"/>
+  <!-- Second leg, slightly behind -->
+  <line x1="350" y1="305" x2="380" y2="430" stroke="#d98e32" stroke-width="9"/>
+  <path d="M 380 430 L 405 445 L 378 452 Z" fill="#d98e32"/>
+
+  <!-- Tail feathers behind -->
+  <path d="M 290 260 Q 255 275 245 300 Q 275 295 300 285 Z" fill="#8f887c"/>
+
+  <!-- Sun, because every benchmark pelican deserves one -->
+  <circle cx="90" cy="90" r="38" fill="#f5d76e"/>
+</svg>

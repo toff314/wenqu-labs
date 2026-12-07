@@ -1,0 +1,17 @@
+
+=== lab-02 A: bash -c 'app >> app.log 2>&1'  (redirect forces fork) ===
+CMD: bash -c python3 /home/yuanwu/zhihu-wiki/web-system/data/local/articles/20261202/520/labs/app.py >> /home/yuanwu/zhihu-wiki/web-system/data/local/articles/20261202/520/labs/lab-02/app.log 2>&1
+[driver] kill -TERM 2473332 (only this pid, like runtime -> PID1) at t=1.00s
+[driver] TOP exit rc=-15 at t=1.01s  (graceful/quick)
+
+=== lab-02 B: bash -c 'app; echo done'  (multi command) ===
+CMD: bash -c python3 /home/yuanwu/zhihu-wiki/web-system/data/local/articles/20261202/520/labs/app.py; echo done
+[app 2473339] started pid=2473339 ppid=2473338
+[driver] kill -TERM 2473338 (only this pid, like runtime -> PID1) at t=1.00s
+[driver] TOP exit rc=-15 at t=1.00s  (graceful/quick)
+
+=== lab-02 C: bash -c 'app & wait'  (background + wait) ===
+CMD: bash -c python3 /home/yuanwu/zhihu-wiki/web-system/data/local/articles/20261202/520/labs/app.py & wait
+[app 2473345] started pid=2473345 ppid=2473344
+[driver] kill -TERM 2473344 (only this pid, like runtime -> PID1) at t=1.00s
+[driver] TOP exit rc=-15 at t=1.00s  (graceful/quick)

@@ -1,0 +1,16 @@
+
+=== lab-01 A: bash -c 'python3 app.py'  (NO exec) ===
+CMD: bash -c python3 /home/yuanwu/zhihu-wiki/web-system/data/local/articles/20261202/520/labs/app.py
+[app 2473168] started pid=2473168 ppid=2473166
+[driver] kill -TERM 2473168 (only this pid, like runtime -> PID1) at t=1.00s
+[app 2473168] GOT SIGTERM -> graceful shutdown
+[app 2473168] graceful done, exit 0
+[driver] TOP exit rc=0 at t=1.22s  (graceful/quick)
+
+=== lab-01 B: bash -c 'exec python3 app.py'  (exec replaces shell) ===
+CMD: bash -c exec python3 /home/yuanwu/zhihu-wiki/web-system/data/local/articles/20261202/520/labs/app.py
+[app 2473196] started pid=2473196 ppid=2473166
+[driver] kill -TERM 2473196 (only this pid, like runtime -> PID1) at t=1.00s
+[app 2473196] GOT SIGTERM -> graceful shutdown
+[app 2473196] graceful done, exit 0
+[driver] TOP exit rc=0 at t=1.22s  (graceful/quick)

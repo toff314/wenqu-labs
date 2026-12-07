@@ -1,0 +1,19 @@
++ python3 -c 'import sys; print('\''python'\'', sys.version)'
+python 3.12.12+ (main, Mar  3 2026, 18:45:06) [GCC 12.3.1 20230912 (OpenCloudOS 12.3.1.7-1)]
++ rsvg-convert --version
+rsvg-convert version 2.56.90
++ grep -c '<circle' pelican-kimi-2026.svg
+8
++ grep -c '<line' pelican-kimi-2026.svg
+20
++ grep -c '<path' pelican-kimi-2026.svg
+7
++ grep -c '<!--' pelican-kimi-2026.svg
+23
++ wc -c pelican-kimi-2026.svg
+3949 pelican-kimi-2026.svg
++ rsvg-convert -w 800 -h 600 pelican-kimi-2026.svg -o pelican-kimi-2026.png
++ echo 'render exit=0'
+render exit=0
++ ls -la pelican-kimi-2026.png
+-rw-r--r-- 1 root root 29694 Dec  4 11:34 pelican-kimi-2026.png

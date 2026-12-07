@@ -1,0 +1,20 @@
+[corpus] train_sentences=4782 test_sentences=532
+[unit] test_words=12639 test_chars=59977 chars/word=4.79
+
+== 1. 字符级 vs 词级：谁的 PPL 更小？ ==
+    单位      PPL    bits/单位    bits/词
+    字符     3.67       1.88      8.98
+     词   131.90       7.04      7.04
+
+== 2. 同一模型在训练集与测试集上的 PPL ==
+  model  train_PPL  test_PPL  test/train
+    1-g      376.5     408.6        1.09x
+    2-g       45.2     135.9        3.01x
+    3-g        9.7     131.9       13.62x
+    4-g        3.9     138.8       35.48x
+
+== 3. 词表缩小到 2000 + <unk>：PPL 会变好看，模型会变好吗？ ==
+       开放词表 5779: V= 5779 PPL=   135.9 bits/tok= 7.09 OOV率=0.0%
+   封闭词表 2000+unk: V= 2003 PPL=    74.4 bits/tok= 6.22 OOV率=7.1%
+
+[done] elapsed=9.92s exit=0

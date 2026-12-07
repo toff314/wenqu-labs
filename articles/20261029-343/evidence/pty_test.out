@@ -1,0 +1,5 @@
+>>> 初始提示符: '/home/yuanwu/zhihu-wiki/web-system/data/local/articles/20261029/343/evidence $ '
+>>> after cd /tmp: 'cd /tmp\r\n/tmp $ '
+>>> pwd: 'pwd\r\n/tmp\r\n/tmp $ '
+>>> Ctrl+C 后执行 echo alive: 'echo alive\r\nalive\r\n/tmp $ '
+>>> shell 已退出

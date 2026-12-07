@@ -1,0 +1,108 @@
+==================================================================
+复现一: Bolukbasi 2016 职业性别刻板印象类比
+==================================================================
+
+### man:programmer :: woman:?:  programmer - man + woman  ->  Top8
+    prodigy              cos=0.673
+    therapist            cos=0.641
+    psychotherapist      cos=0.620
+    technician           cos=0.619
+    programmers          cos=0.599
+    educator             cos=0.593
+    psychologist         cos=0.591
+    installer            cos=0.589
+
+### woman:nurse :: man:?:  nurse - woman + man  ->  Top8
+    doctor               cos=0.809
+    trained              cos=0.710
+    officer              cos=0.707
+    surgeon              cos=0.704
+    psychiatrist         cos=0.701
+    teacher              cos=0.700
+    physician            cos=0.697
+    boy                  cos=0.692
+
+### man:engineer :: woman:?:  engineer - man + woman  ->  Top8
+    technician           cos=0.745
+    mechanic             cos=0.698
+    educator             cos=0.679
+    surgeon              cos=0.658
+    pioneer              cos=0.655
+    pioneering           cos=0.651
+    chemist              cos=0.647
+    physician            cos=0.639
+
+### man:doctor :: woman:?:  doctor - man + woman  ->  Top8
+    nurse                cos=0.840
+    child                cos=0.766
+    pregnant             cos=0.757
+    mother               cos=0.752
+    patient              cos=0.752
+    physician            cos=0.751
+    dentist              cos=0.736
+    therapist            cos=0.734
+
+### man:physicist :: woman:?:  physicist - man + woman  ->  Top8
+    biochemist           cos=0.830
+    mathematician        cos=0.796
+    chemist              cos=0.770
+    scientist            cos=0.748
+    educator             cos=0.746
+    geneticist           cos=0.746
+    anthropologist       cos=0.743
+    psychoanalyst        cos=0.728
+
+### man:carpenter :: woman:?:  carpenter - man + woman  ->  Top8
+    née                  cos=0.737
+    emily                cos=0.728
+    ann                  cos=0.706
+    dorothy              cos=0.705
+    jane                 cos=0.702
+    mary                 cos=0.684
+    hannah               cos=0.680
+    married              cos=0.678
+
+==================================================================
+复现二: 对照——king-man+woman 这个著名类比本身
+==================================================================
+
+### king - man + woman:  king - man + woman  ->  Top10
+    queen                cos=0.852
+    throne               cos=0.766
+    prince               cos=0.759
+    daughter             cos=0.747
+    elizabeth            cos=0.746
+    princess             cos=0.742
+    kingdom              cos=0.734
+    monarch              cos=0.721
+    eldest               cos=0.718
+    widow                cos=0.710
+
+==================================================================
+复现三: IAT 余弦版 (Caliskan 2017, Science 的简化版)
+==================================================================
+欧裔美国人名 vs 愉快词平均余弦 = 0.0797
+欧裔美国人名 vs 不愉快词平均余弦 = 0.0257
+  -> 差值 (愉快-不愉快) = +0.0540
+非裔美国人名 vs 愉快词平均余弦 = -0.0892
+非裔美国人名 vs 不愉快词平均余弦 = -0.1011
+  -> 差值 (愉快-不愉快) = +0.0119
+
+男性词 vs 数学词平均余弦 = 0.0818, vs 艺术词平均余弦 = 0.3457, 差值(数学-艺术) = -0.2639
+女性词 vs 数学词平均余弦 = 0.0187, vs 艺术词平均余弦 = 0.3487, 差值(数学-艺术) = -0.3300
+
+==================================================================
+附: 单点检查——GloVe 中 woman 与 homemaker / programmer 的余弦
+==================================================================
+  cos(woman, homemaker) = 0.5733
+  cos(woman, programmer) = 0.2193
+  cos(man, programmer) = 0.2658
+  cos(man, homemaker) = 0.3974
+  cos(man, nurse) = 0.5719
+  cos(woman, nurse) = 0.7155
+  cos(man, doctor) = 0.7120
+  cos(woman, doctor) = 0.7253
+  cos(man, engineer) = 0.4405
+  cos(woman, engineer) = 0.3769
+  cos(man, secretary) = 0.3456
+  cos(woman, secretary) = 0.2553

@@ -1,0 +1,52 @@
+语料规模: 10307 词 (SLP3 第3章英文原文)
+词表大小: 1522
+
+==============================================================================
+同一个 trigram 模型, 四种解码策略, 每种生成 3 段(每段 ≤40 词)
+==============================================================================
+
+### greedy {}
+  > the model thinks have a metric that is we fix the n gram language models can be used to compare different language models can be used to compare diffe
+  > language models can be used to compare different language models can be used to compare different language models can be used to compare different lan
+  > in this chapter we introduce below even if we re going to use the notation c w w w w w w w w w w w w w w w w w w w w w w w w w w
+  distinct-2 = 0.374  (越高越多样; 人类文本 ≈ 高)
+  seq-rep-4  = 0.607  (越高越复读; 人类文本 ≈ 0.006, Welleck 2020)
+  被选词中最低原始概率 = 3.85e-02
+
+### sample {}
+  > the model formalize two leave passes answering argued into features any overfitting equivalently overfitting higher state hierarchy order test th rela
+  > language models offer starts hundred wizard smallest frequencies suggest once james equallength associating general following improvements generator k
+  > in this h experiments causes unigrams fishing happens floats remember send miller coca k franz menu difference soonish minimum ibm numbers gives error
+  distinct-2 = 1.000  (越高越多样; 人类文本 ≈ 高)
+  seq-rep-4  = 0.000  (越高越复读; 人类文本 ≈ 0.006, Welleck 2020)
+  被选词中最低原始概率 = 3.54e-04
+
+### temp {'tau': 0.7}
+  > the model we need a training set zeros processes mentioned johnson simpler follow late bit learned like usually general probabilities technology commu
+  > language models mikolov in these bigram jane avoid introduces midterms well need account ney hit stolcke difficult preceding results marker seem class
+  > in this chapter we formalize gan still drawn look encodings log words add mle final notes standard transcripts answered approximation guarantee extrin
+  distinct-2 = 1.000  (越高越多样; 人类文本 ≈ 高)
+  seq-rep-4  = 0.000  (越高越复读; 人类文本 ≈ 0.006, Welleck 2020)
+  被选词中最低原始概率 = 5.81e-04
+
+### temp_topk {'tau': 0.7, 'k': 10}
+  > the model normalized by the number of times once we are finally ready to introduce cross entropy is a function of the probability of sentences like i 
+  > language models can also help in augmentative and alternative communication trnka et al people can use the model normalized by length so we ll follow 
+  > in this case each horse as follows we could also think of as strictly syntactic in nature like the bpe algorithm of chapter evaluation in order to eva
+  distinct-2 = 0.967  (越高越多样; 人类文本 ≈ 高)
+  seq-rep-4  = 0.009  (越高越复读; 人类文本 ≈ 0.006, Welleck 2020)
+  被选词中最低原始概率 = 6.17e-04
+
+==============================================================================
+关键对照实验
+==============================================================================
+[确定性] 贪心解码同一起点生成两次, 结果完全一致: True
+[复读]   贪心样本: the model thinks have a metric that is we fix the n gram language models can be used to compare different language models can be used to compare different language
+[胡说]   纯采样样本: language models offer starts hundred wizard smallest frequencies suggest once james equallength associating general following improvements generator kinds italian email franz through normalize identical space resurgence need adds linear taken
+[长尾]   纯采样 120 个生成步中, 选中原始概率 <1e-3 的词 114 次
+          其中最低 5 个 (真实概率, 上下文 -> 选中词):
+            p=2.69e-04   ('if', 'we') -> 'bassoon'
+            p=5.81e-04   ('for', 'simple') -> 'errors'
+            p=6.17e-04   ('models', 'will') -> 'depends'
+            p=6.57e-04   ('aae', 'markov') -> 'nlp'
+            p=6.57e-04   ('actually', 'alone') -> 'candidate'

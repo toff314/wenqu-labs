@@ -1,0 +1,8 @@
+提取到 sort_scores 函数 2 个
+  版本1: return sorted(scores, key=lambda x: (-x['score'], x['name']))
+  版本2: return sorted(scores, key=lambda x: (-x['score'], x['name']))
+
+逐字相同（忽略标签文案）: True
+=> 结论：'❌ 错误示范' 与 '✅ 修复版' 排序逻辑完全一致，
+   且文中所谓 'Run test 10 times -> fails' 的测试在该实现下永远不会失败。
+   一个以 Goal-Driven Execution 为卖点的仓库，自己的示例违反了 Goal-Driven。

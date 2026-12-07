@@ -1,0 +1,57 @@
+词汇量: 400001, 维度: 50
+
+===== 设置 A: 不排除输入词 (Mikolov 2013c 原始设置) =====
+
+===== 设置 B: 排除 3 个输入词 (SLP3 §5.7 要求的修正) =====
+
+类别                             n      A准确率       A自指返回      B准确率
+--------------------------------------------------------------------
+capital(百科/国家-首都)             16     50.0%          6     75.0%
+family(语义/家庭角色)               10     50.0%          4     80.0%
+plural(形态学/复数)                18     44.4%          8     77.8%
+past-tense(形态学/过去式)           18     50.0%          7     61.1%
+comparative(形态学/比较级)          10     10.0%          7     40.0%
+opposite(语义/反义词)              12      0.0%          9      8.3%
+--------------------------------------------------------------------
+形态学三类合计                              39.1%                76.3%
+语义三类合计                               34.2%                55.3%
+全部                                   36.9%                59.5%
+
+===== 逐题失败样例 (设置 B, 每类前 5 个错误) =====
+
+[capital(百科/国家-首都)]
+  austria:vienna::hungary:? -> 模型答 'prague' (期望 'budapest'), 余弦(答案,目标)=0.796, 余弦(期望,目标)=0.770
+  ireland:dublin::iceland:? -> 模型答 'reykjavík' (期望 'reykjavik'), 余弦(答案,目标)=0.833, 余弦(期望,目标)=0.820
+  switzerland:bern::belgium:? -> 模型答 'ghent' (期望 'brussels'), 余弦(答案,目标)=0.810, 余弦(期望,目标)=0.615
+  netherlands:amsterdam::luxembourg:? -> 模型答 'zurich' (期望 'luxembourg'), 余弦(答案,目标)=0.759, 余弦(期望,目标)=-2.000
+
+[family(语义/家庭角色)]
+  man:woman::uncle:? -> 模型答 'daughter' (期望 'aunt'), 余弦(答案,目标)=0.900, 余弦(期望,目标)=0.881
+  boy:girl::brother:? -> 模型答 'cousin' (期望 'sister'), 余弦(答案,目标)=0.924, 余弦(期望,目标)=0.814
+
+[plural(形态学/复数)]
+  knife:knives::wife:? -> 模型答 'sons' (期望 'wives'), 余弦(答案,目标)=0.781, 余弦(期望,目标)=0.761
+  mouse:mice::goose:? -> 模型答 'calves' (期望 'geese'), 余弦(答案,目标)=0.687, 余弦(期望,目标)=0.629
+  day:days::night:? -> 模型答 'hours' (期望 'nights'), 余弦(答案,目标)=0.846, 余弦(期望,目标)=0.758
+  school:schools::student:? -> 模型答 'teachers' (期望 'students'), 余弦(答案,目标)=0.895, 余弦(期望,目标)=0.876
+
+[past-tense(形态学/过去式)]
+  buy:bought::think:? -> 模型答 'never' (期望 'thought'), 余弦(答案,目标)=0.884, 余弦(期望,目标)=0.880
+  find:found::stand:? -> 模型答 'removed' (期望 'stood'), 余弦(答案,目标)=0.731, 余弦(期望,目标)=0.699
+  sing:sang::ring:? -> 模型答 'rings' (期望 'rang'), 余弦(答案,目标)=0.729, 余弦(期望,目标)=0.279
+  fly:flew::grow:? -> 模型答 'grown' (期望 'grew'), 余弦(答案,目标)=0.756, 余弦(期望,目标)=0.749
+  see:saw::know:? -> 模型答 'got' (期望 'knew'), 余弦(答案,目标)=0.861, 余弦(期望,目标)=0.832
+
+[comparative(形态学/比较级)]
+  big:bigger::small:? -> 模型答 'larger' (期望 'smaller'), 余弦(答案,目标)=0.924, 余弦(期望,目标)=0.885
+  tall:taller::short:? -> 模型答 'considerably' (期望 'shorter'), 余弦(答案,目标)=0.790, 余弦(期望,目标)=0.781
+  large:larger::little:? -> 模型答 'much' (期望 'littler'), 余弦(答案,目标)=0.887, 余弦(期望,目标)=-0.152
+  high:higher::low:? -> 模型答 'rate' (期望 'lower'), 余弦(答案,目标)=0.883, 余弦(期望,目标)=0.792
+  young:younger::old:? -> 模型答 'father' (期望 'older'), 余弦(答案,目标)=0.786, 余弦(期望,目标)=0.702
+
+[opposite(语义/反义词)]
+  big:small::fast:? -> 模型答 'normally' (期望 'slow'), 余弦(答案,目标)=0.746, 余弦(期望,目标)=0.663
+  happy:sad::rich:? -> 模型答 'caucasus' (期望 'poor'), 余弦(答案,目标)=0.612, 余弦(期望,目标)=0.359
+  love:hate::war:? -> 模型答 'terrorism' (期望 'peace'), 余弦(答案,目标)=0.706, 余弦(期望,目标)=0.375
+  strong:weak::light:? -> 模型答 'lighter' (期望 'dark'), 余弦(答案,目标)=0.752, 余弦(期望,目标)=0.649
+  high:low::true:? -> 模型答 'seems' (期望 'false'), 余弦(答案,目标)=0.814, 余弦(期望,目标)=0.502

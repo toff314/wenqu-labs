@@ -1,0 +1,1790 @@
+{
+  "query": "RepRap repressilator 2000 Elowitz oscillator",
+  "queries": [
+    "RepRap repressilator 2000 Elowitz oscillator",
+    "CRISPR off-target rate measurement 2024",
+    "gene therapy deaths FDA 2024",
+    "FDA approved cell and gene therapies number 2024",
+    "longevity reprogramming Yamanaka factor 2024"
+  ],
+  "mode": "multi_query_parallel",
+  "providers": [
+    "brave",
+    "tavily"
+  ],
+  "provider_count": 2,
+  "query_count": 5,
+  "requested_count": 5,
+  "fetched_count": 50,
+  "unique_count": 46,
+  "count": 46,
+  "partial": false,
+  "provider_stats": null,
+  "query_stats": [
+    {
+      "query": "RepRap repressilator 2000 Elowitz oscillator",
+      "fetched_count": 10,
+      "unique_count": 7,
+      "count": 7,
+      "provider_stats": [
+        {
+          "provider": "brave",
+          "result_count": 5,
+          "results": [
+            {
+              "title": "A synthetic oscillatory network of transcriptional regulators - PubMed",
+              "url": "https://pubmed.ncbi.nlm.nih.gov/10659856",
+              "snippet": "Add to Search . 2000 Jan 20;403(6767):335-8. doi: 10.1038/35002125. ... 1 Department of Molecular Biology and Physics, Princeton University, New Jersey 08544, USA. melowitz@princeton.edu ... M B Elowitz et al.",
+              "provider": "brave",
+              "providers": [
+                "brave"
+              ],
+              "rank": 1,
+              "retrieved_at": "2026-11-14T08:28:58.659150108+08:00"
+            },
+            {
+              "title": "Elowitz2000 - Repressilator | BioModels",
+              "url": "https://www.ebi.ac.uk/biomodels/BIOMD0000000012",
+              "snippet": "A synthetic oscillatory network of transcriptional regulators. Elowitz MB, Leibler S. Nature. 2000 Jan; 403(6767):335-338",
+              "provider": "brave",
+              "providers": [
+                "brave"
+              ],
+              "rank": 2,
+              "retrieved_at": "2026-11-14T08:28:58.659150512+08:00"
+            },
+            {
+              "title": "Synthetic Origins - Asimov Press",
+              "url": "https://www.asimov.press/p/synthetic-origins",
+              "snippet": "A gene encoding green fluorescent protein was placed alongside one of the three promoters, and as the engineered cells cycled from one gene to the next, they blinked between green—dark—green—dark. Elowitz had created cells that acted as living oscillators. The repressilator was published in Nature in 2000, back-to-back with another paper that reported a second kind of synthetic gene circuit, called the toggle switch.",
+              "provider": "brave",
+              "providers": [
+                "brave"
+              ],
+              "rank": 3,
+              "retrieved_at": "2026-11-14T08:28:58.659150666+08:00"
+            },
+            {
+              "title": "Repressilator - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Repressilator",
+              "snippet": "Six differential equations were used to model the kinetics of the \u003cstrong\u003erepressilator\u003c/strong\u003e system based on protein and mRNA concentrations, as well as appropriate parameter and Hill coefficient values. In the study, \u003cstrong\u003eElowitz\u003c/strong\u003e and Leibler generated figures showing \u003cstrong\u003eoscillations\u003c/strong\u003e of repressor proteins, using ...",
+              "provider": "brave",
+              "providers": [
+                "brave"
+              ],
+              "rank": 4,
+              "retrieved_at": "2026-11-14T08:28:58.659150814+08:00"
+            },
+            {
+              "title": "© 2000 Macmillan Magazines Ltd letters to nature",
+              "url": "https://www.dna.caltech.edu/courses/cs191/paperscs191/ElowitzRepressilator2000.pdf",
+              "snippet": "operon (black boxes). b, Stability diagram for a continuous symmetric repressilator model · (Box 1). The parameter space is divided into two regions in which the steady state is stable · (top left) or unstable (bottom right). Curves A, B and C mark the boundaries between the · two regions for different parameter values: A, n  2:1, a0  0; B, n  2, a0  0; C, n  2, a0=a  10 2 3. The unstable region (A), which includes unstable regions (B) and · (C), is shaded. c, Oscillations in the levels of the three repressor proteins, as obtained by",
+              "provider": "brave",
+              "providers": [
+                "brave"
+              ],
+              "rank": 5,
+              "retrieved_at": "2026-11-14T08:28:58.659151022+08:00"
+            }
+          ],
+          "duration": 2269943212
+        },
+        {
+          "provider": "tavily",
+          "result_count": 5,
+          "results": [
+            {
+              "title": "Repressilator - Wikipedia",
+              "url": "https://en.wikipedia.org/wiki/Repressilator",
+              "snippet": "Artificial repressilators were first engineered by Michael Elowitz and Stanislas Leibler in 2000, complementing other research projects studying simple systems of cell components and function. In order to understand and model the design and cellular mechanisms that confers a cell's function, Elowitz and Leibler created an artificial network consisting of a loop with three transcriptional repressors. This network was designed from scratch to exhibit a stable oscillation that acts like an [...] 7. 1 2 3 A Synthetic Oscillatory Network of Transcriptional Regulators; Michael Elowitz and Stanislas Leibler; Nature. 2000 Jan 20;403(6767):335-8.\n8. ↑ Homolak, Jan; Mudrovčić, Monika; Vukić, Barbara; Toljan, Karlo (2018-06-21). \"Circadian Rhythm and Alzheimer's Disease\". Medical Sciences. 6 (3): 52. doi \"Doi (identifier)\"):10.3390/medsci6030052. ISSN \"ISSN (identifier)\") 2076-3271. PMC \"PMC (identifier)\") 6164904. PMID \"PMID (identifier)\") 29933646. [...] 2. ↑ Stanislas Leibler; Elowitz, Michael B. (2000-01-20). \"A synthetic oscillatory network of transcriptional regulators\". Nature. 403 (6767): 335–338. Bibcode \"Bibcode (identifier)\"):2000Natur.403..335E. doi \"Doi (identifier)\"):10.1038/35002125. ISSN \"ISSN (identifier)\") 1476-4687. PMID \"PMID (identifier)\") 10659856. S2CID \"S2CID (identifier)\") 41632754.",
+              "provider": "tavily",
+              "providers": [
+                "tavily"
+              ],
+              "score": 0.7168137,
+              "rank": 1,
+              "retrieved_at": "2026-11-14T08:28:59.111039045+08:00"
+            },
+            {
+              "title": "Simple Repressilator",
+              "url": "https://cac.cornell.edu/myers/teaching/ComputationalMethods/ComputerExercises/Repressilator/SimpleRepressilator.html",
+              "snippet": "### Procedure\n\n1. Read Elowitz and Leibler, \"A synthetic oscillatory network of transcriptional regulators\", Nature 403, 335-338, 2000.\n2. Start from the following equations of motion for the concentrations of the mRNAs m and the proteins p, and derive the reduced equations found under the heading \"Deterministic, continuous approximation\" found on p. 337 of the Repressilator paper: [...] ### Files\n\n Repressilator Exercise.\n Elowitz and Leibler, \"A synthetic oscillatory network of transcriptional regulators\", Nature 403, 335-338, 2000.\n SimpleRepressilator Hints file\n SimpleRepressilator Answer file\n\n### References\n\n Michael Elowitz and Stan Leibler, \"A synthetic oscillatory network of transcriptional regulators\", Nature 403, 335-338, 2000.\n section 19.3.3 of Physical Biology of the Cell [...] Note: The default parameter values given in the \\_\\_init\\_\\_ method for alpha, alpha0, and beta are chosen such that the Repressilator should spontaneously oscillate, rather than converge to a steady state. See Fig. 2(b) of the Repressilator paper: the X in parameter space is roughly at alpha=216, beta=5, with alpha0/alpha=0.001, and n=2. (Note that beta as defined on the y-axis of Fig. 2(b) is the inverse of that described on p. 337 of the paper, as lifetimes are proportional to the",
+              "provider": "tavily",
+              "providers": [
+                "tavily"
+              ],
+              "score": 0.6570985,
+              "rank": 2,
+              "retrieved_at": "2026-11-14T08:28:59.111039678+08:00"
+            },
+            {
+              "title": "The Making of a Gene Circuit",
+              "url": "https://press.asimov.com/articles/gene-circuit",
+              "snippet": "Elowitz’s oscillator design was made of just three genes — lacI, tetR, and cI — linked together in a negative feedback loop, reminiscent of a three-ring oscillator in electronics. Each gene encodes a repressor protein that binds to a specific DNA sequence upstream of a different repressor gene, called a promoter, and blocks RNA polymerase from transcribing that gene.3 [...] Early versions of the repressilator didn’t create a perfect rhythm in every cell. Elowitz observed oscillations of about 150 minutes, but the period varied from one cell to the next, and only around forty percent of the cells oscillated during any given movie. This variation underscored the immense challenge of coaxing thousands of individual bacterial cells to “tick” in near-unison. It also provoked the question of why a well-defined circuit, designed down to the nucleotide by a human being, [...] Before building the repressilator, Elowitz needed to understand the quantitative values of various parameters that would ensure its oscillations in the cell. He modeled the repressilator using six differential equations, a standard mathematical approach for describing how molecular concentrations change over time. Each of the three genes — lacI, tetR, and cI — makes both mRNA and a corresponding protein, so Elowitz wrote separate equations for both molecules and for each gene.",
+              "provider": "tavily",
+              "providers": [
+                "tavily"
+              ],
+              "score": 0.5952573,
+              "rank": 3,
+              "retrieved_at": "2026-11-14T08:28:59.111039923+08:00"
+            },
+            {
+              "title": "Synthetic Origins - Asimov Press",
+              "url": "https://www.asimov.press/p/synthetic-origins",
+              "snippet": "AP: Wow, what a coincidence. When you finally published the repressilator in 2000, were you aware that it would be printed side-by-side with the toggle switch made by Timothy Gardner, Charles Cantor, and Jim Collins at Boston University? Presumably, you thought you were the only one building a synthetic gene circuit.\n\nElowitz: Yeah, I did not know anyone was working on the toggle switch until I literally opened a copy of the journal. [...] For the next three years, working with advisor Stanislas Leibler, Elowitz labored over this synthetic gene circuit and achieved precisely that. His final design, now known as the repressilator, was made from just three genes, each of which encoded a repressor protein that blocks transcription of the next gene in the loop. [...] Elowitz: Well, it’s kind of counterintuitive. The original repressilator included three repressors, where each one represses the next. And one of the repressors was tetR, which binds very tightly to its operator. Johan showed that because the binding is so tight, the end of the tetR phase of the oscillation requires tetR to go away enough to de-repress its target.",
+              "provider": "tavily",
+              "providers": [
+                "tavily"
+              ],
+              "score": 0.5631978,
+              "rank": 4,
+              "retrieved_at": "2026-11-14T08:28:59.111040089+08:00"
+            },
+            {
+              "title": "A synthetic oscillatory network of transcriptional regulators.",
+              "url": "https://pubmed.ncbi.nlm.nih.gov/10659856",
+              "snippet": "# A synthetic oscillatory network of transcriptional regulators.\n\nM B Elowitz, S Leibler\n\nNature · 2000-01-20 · 403(6767):335-8 · DOI: 10.1038/35002125 · PMID: 10659856\n\nPublication type: Journal Article, Research Support, Non-U.S. Gov't, Research Support, U.S. Gov't, P.H.S.\n\n## Abstract [...] that are not part of any natural biological clock to build an oscillating network, termed the repressilator, in Escherichia coli. The network periodically induces the synthesis of green fluorescent protein as a readout of its state in individual cells. The resulting oscillations, with typical periods of hours, are slower than the cell-division cycle, so the state of the oscillator has to be transmitted from generation to generation. This artificial clock displays noisy behaviour, possibly",
+              "provider": "tavily",
+              "providers": [
+                "tavily"
+              ],
+              "score": 0.33589524,
+              "rank": 5,
+              "retrieved_at": "2026-11-14T08:28:59.111040242+08:00"
+            }
+          ],
+          "duration": 597
+        }
+      ],
+      "results": [
+        {
+          "title": "A synthetic oscillatory network of transcriptional regulators - PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/10659856",
+          "snippet": "Add to Search . 2000 Jan 20;403(6767):335-8. doi: 10.1038/35002125. ... 1 Department of Molecular Biology and Physics, Princeton University, New Jersey 08544, USA. melowitz@princeton.edu ... M B Elowitz et al.",
+          "provider": "brave",
+          "providers": [
+            "brave",
+            "tavily"
+          ],
+          "rank": 1,
+          "retrieved_at": "2026-11-14T08:28:58.659150108+08:00"
+        },
+        {
+          "title": "Elowitz2000 - Repressilator | BioModels",
+          "url": "https://www.ebi.ac.uk/biomodels/BIOMD0000000012",
+          "snippet": "A synthetic oscillatory network of transcriptional regulators. Elowitz MB, Leibler S. Nature. 2000 Jan; 403(6767):335-338",
+          "provider": "brave",
+          "providers": [
+            "brave"
+          ],
+          "rank": 2,
+          "retrieved_at": "2026-11-14T08:28:58.659150512+08:00"
+        },
+        {
+          "title": "Synthetic Origins - Asimov Press",
+          "url": "https://www.asimov.press/p/synthetic-origins",
+          "snippet": "A gene encoding green fluorescent protein was placed alongside one of the three promoters, and as the engineered cells cycled from one gene to the next, they blinked between green—dark—green—dark. Elowitz had created cells that acted as living oscillators. The repressilator was published in Nature in 2000, back-to-back with another paper that reported a second kind of synthetic gene circuit, called the toggle switch.",
+          "provider": "brave",
+          "providers": [
+            "brave",
+            "tavily"
+          ],
+          "rank": 3,
+          "retrieved_at": "2026-11-14T08:28:58.659150666+08:00"
+        },
+        {
+          "title": "Repressilator - Wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Repressilator",
+          "snippet": "Six differential equations were used to model the kinetics of the \u003cstrong\u003erepressilator\u003c/strong\u003e system based on protein and mRNA concentrations, as well as appropriate parameter and Hill coefficient values. In the study, \u003cstrong\u003eElowitz\u003c/strong\u003e and Leibler generated figures showing \u003cstrong\u003eoscillations\u003c/strong\u003e of repressor proteins, using ...",
+          "provider": "brave",
+          "providers": [
+            "brave",
+            "tavily"
+          ],
+          "rank": 4,
+          "retrieved_at": "2026-11-14T08:28:58.659150814+08:00"
+        },
+        {
+          "title": "© 2000 Macmillan Magazines Ltd letters to nature",
+          "url": "https://www.dna.caltech.edu/courses/cs191/paperscs191/ElowitzRepressilator2000.pdf",
+          "snippet": "operon (black boxes). b, Stability diagram for a continuous symmetric repressilator model · (Box 1). The parameter space is divided into two regions in which the steady state is stable · (top left) or unstable (bottom right). Curves A, B and C mark the boundaries between the · two regions for different parameter values: A, n  2:1, a0  0; B, n  2, a0  0; C, n  2, a0=a  10 2 3. The unstable region (A), which includes unstable regions (B) and · (C), is shaded. c, Oscillations in the levels of the three repressor proteins, as obtained by",
+          "provider": "brave",
+          "providers": [
+            "brave"
+          ],
+          "rank": 5,
+          "retrieved_at": "2026-11-14T08:28:58.659151022+08:00"
+        },
+        {
+          "title": "Simple Repressilator",
+          "url": "https://cac.cornell.edu/myers/teaching/ComputationalMethods/ComputerExercises/Repressilator/SimpleRepressilator.html",
+          "snippet": "### Procedure\n\n1. Read Elowitz and Leibler, \"A synthetic oscillatory network of transcriptional regulators\", Nature 403, 335-338, 2000.\n2. Start from the following equations of motion for the concentrations of the mRNAs m and the proteins p, and derive the reduced equations found under the heading \"Deterministic, continuous approximation\" found on p. 337 of the Repressilator paper: [...] ### Files\n\n Repressilator Exercise.\n Elowitz and Leibler, \"A synthetic oscillatory network of transcriptional regulators\", Nature 403, 335-338, 2000.\n SimpleRepressilator Hints file\n SimpleRepressilator Answer file\n\n### References\n\n Michael Elowitz and Stan Leibler, \"A synthetic oscillatory network of transcriptional regulators\", Nature 403, 335-338, 2000.\n section 19.3.3 of Physical Biology of the Cell [...] Note: The default parameter values given in the \\_\\_init\\_\\_ method for alpha, alpha0, and beta are chosen such that the Repressilator should spontaneously oscillate, rather than converge to a steady state. See Fig. 2(b) of the Repressilator paper: the X in parameter space is roughly at alpha=216, beta=5, with alpha0/alpha=0.001, and n=2. (Note that beta as defined on the y-axis of Fig. 2(b) is the inverse of that described on p. 337 of the paper, as lifetimes are proportional to the",
+          "provider": "tavily",
+          "providers": [
+            "tavily"
+          ],
+          "score": 0.6570985,
+          "rank": 2,
+          "retrieved_at": "2026-11-14T08:28:59.111039678+08:00"
+        },
+        {
+          "title": "The Making of a Gene Circuit",
+          "url": "https://press.asimov.com/articles/gene-circuit",
+          "snippet": "Elowitz’s oscillator design was made of just three genes — lacI, tetR, and cI — linked together in a negative feedback loop, reminiscent of a three-ring oscillator in electronics. Each gene encodes a repressor protein that binds to a specific DNA sequence upstream of a different repressor gene, called a promoter, and blocks RNA polymerase from transcribing that gene.3 [...] Early versions of the repressilator didn’t create a perfect rhythm in every cell. Elowitz observed oscillations of about 150 minutes, but the period varied from one cell to the next, and only around forty percent of the cells oscillated during any given movie. This variation underscored the immense challenge of coaxing thousands of individual bacterial cells to “tick” in near-unison. It also provoked the question of why a well-defined circuit, designed down to the nucleotide by a human being, [...] Before building the repressilator, Elowitz needed to understand the quantitative values of various parameters that would ensure its oscillations in the cell. He modeled the repressilator using six differential equations, a standard mathematical approach for describing how molecular concentrations change over time. Each of the three genes — lacI, tetR, and cI — makes both mRNA and a corresponding protein, so Elowitz wrote separate equations for both molecules and for each gene.",
+          "provider": "tavily",
+          "providers": [
+            "tavily"
+          ],
+          "score": 0.5952573,
+          "rank": 3,
+          "retrieved_at": "2026-11-14T08:28:59.111039923+08:00"
+        }
+      ],
+      "duration": 0
+    },
+    {
+      "query": "CRISPR off-target rate measurement 2024",
+      "fetched_count": 10,
+      "unique_count": 10,
+      "count": 10,
+      "provider_stats": [
+        {
+          "provider": "brave",
+          "result_count": 5,
+          "results": [
+            {
+              "title": "CRISPRoffT: comprehensive database of CRISPR/Cas off-targets | Nucleic Acids Research | Oxford Academic",
+              "url": "https://academic.oup.com/nar/article/53/D1/D914/7889256",
+              "snippet": "\u003cstrong\u003eCRISPRoffT integrates results of off-target analysis from 74 studies, encompassing 29 experimental prediction techniques, 368 guide sequences, 226 164 potential guide and off-target pairs and 8840 validated off-targets\u003c/strong\u003e.",
+              "provider": "brave",
+              "providers": [
+                "brave"
+              ],
+              "rank": 1,
+              "retrieved_at": "2026-11-14T08:28:58.510464376+08:00"
+            },
+            {
+              "title": "CRISPR 101: Off-Target Effects",
+              "url": "https://blog.addgene.org/crispr-101-off-target-effects",
+              "snippet": "Let’s consider several scenarios below for a CRISPR experiment which involves making specific knock-out edits in a gene(s) of interest and has an \u003cstrong\u003eaverage off-target frequency of 5%\u003c/strong\u003e.",
+              "provider": "brave",
+              "providers": [
+                "brave"
+              ],
+              "rank": 2,
+              "retrieved_at": "2026-11-14T08:28:58.51046469+08:00"
+            },
+            {
+              "title": "Measurement and clinical interpretation of CRISPR off-targets | Nature Genetics",
+              "url": "https://www.nature.com/articles/s41588-025-02428-3",
+              "snippet": "Nature Genetics - This Perspective provides a practical and clinically relevant framework rooted in benefit–risk analyses to evaluate genomic CRISPR off-targets. Such an approach is...",
+              "provider": "brave",
+              "providers": [
+                "brave"
+              ],
+              "rank": 3,
+              "retrieved_at": "2026-11-14T08:28:58.510464906+08:00"
+            },
+            {
+              "title": "Comprehensive analysis of off-target and on-target effects resulting from liver-directed CRISPR-Cas9-mediated gene targeting with AAV vectors - ScienceDirect",
+              "url": "https://www.sciencedirect.com/science/article/pii/S2329050124001815",
+              "snippet": "10.1016/j.omtm.2024.101365More actions · Comprehensive genome-wide studies are needed to assess the consequences of adeno-associated virus (AAV) vector-mediated gene editing. We evaluated CRISPR-Cas-mediated on-target and off-target effects and examined the integration of the AAV vectors employed to deliver the CRISPR-Cas components to neonatal mice livers.",
+              "provider": "brave",
+              "providers": [
+                "brave"
+              ],
+              "rank": 4,
+              "retrieved_at": "2026-11-14T08:28:58.510465006+08:00"
+            },
+            {
+              "title": "Tracking-seq reveals the heterogeneity of off-target effects in CRISPR–Cas9-mediated genome editing | Nature Biotechnology",
+              "url": "https://www.nature.com/articles/s41587-024-02307-y",
+              "snippet": "Nature Biotechnology - The off-target effects of any CRISPR-based genome editor are identified with Tracking-seq.",
+              "provider": "brave",
+              "providers": [
+                "brave"
+              ],
+              "rank": 5,
+              "retrieved_at": "2026-11-14T08:28:58.510465102+08:00"
+            }
+          ],
+          "duration": 2120486954
+        },
+        {
+          "provider": "tavily",
+          "result_count": 5,
+          "results": [
+            {
+              "title": "Ultra-sensitive profiling of CRISPR-Cas off-target effects with Tracking-seq2 | Nature Communications",
+              "url": "https://www.nature.com/articles/s41467-026-76778-9",
+              "snippet": "Zhu, M. et al. Tracking-seq reveals the heterogeneity of off-target effects in CRISPR-Cas9-mediated genome editing. Nat. Biotechnol. 43, 799–810 (2024).\n\nArticle \nPubMed \nGoogle Scholar\n\nKim, D., Luk, K., Wolfe, S. A. \u0026 Kim, J.-S. Evaluating and Enhancing Target Specificity of Gene-Editing Nucleases and Deaminases. Annu. Rev. Biochem. 88, 191–220 (2019).\n\nArticle \nCAS \nPubMed \nGoogle Scholar [...] We compared Tracking-seq2 with the cell-free method CIRCLE-seq8.\") and the in-silico prediction tool Cas-OFFinder24.\") (Fig. 2a). To validate the off-target effects, we performed targeted hybrid capture sequencing, including probes targeting all off-target sites identified by CIRCLE-seq, Cas-OFFinder, and Tracking-seq2 for sgRNA VEGFA2 and HEK4, among which 5099 sites were successfully sequenced. The results revealed that most off-target sites detected solely by Tracking-seq2, or shared with [...] of Δindel rates measured by hybrid capture targeted sequencing at off-target sites belonging to different sets for Cas9 + VEGFA2 and Cas9 + HEK4. GUIDE-seq-2 and COSMID missed a considerable number of off-target sites detected by Tracking-seq2. Each inner box plot shows the median (central white line), interquartile range (black box bounds), and 1.5× the interquartile range (whiskers). (n = 1 for each off-target site) e Sequences, Track scores and Δindel rates of successfully sequenced",
+              "provider": "tavily",
+              "providers": [
+                "tavily"
+              ],
+              "score": 0.5283053,
+              "rank": 1,
+              "retrieved_at": "2026-11-14T08:28:59.131180247+08:00"
+            },
+            {
+              "title": "Frontiers | Beyond the promise: evaluating and mitigating off-target effects in CRISPR gene editing for safer therapeutics",
+              "url": "https://www.frontiersin.org/journals/bioengineering-and-biotechnology/articles/10.3389/fbioe.2023.1339189/full",
+              "snippet": "TABLE 2\n\nExperimental methods for the detection of off-target editing by CRISPR-Cas9.\n\n## MINI REVIEW article\n\nFront. Bioeng. Biotechnol., 18 January 2024\n\nSec. Preclinical Cell and Gene Therapy\n\nVolume 11 - 2023 | \n\n# Beyond the promise: evaluating and mitigating off-target effects in CRISPR gene editing for safer therapeutics\n\nRui Lopes † \\\n\nMegana K. Prasad † \\ [...] Several experimental methods have been developed to identify off-target (and on-target) edits induced by CRISPR systems. These can be broadly divided into in vitro cell-free methods and cell-based methods. More recently, methods have also been developed that can be applied in vivo in pre-clinical animal studies. Table 2 summarizes the most commonly used methods for off-target assessment as well as some relatively new methods that enable in vivo analyses. Cell-free methods such as CIRCLE-seq or [...] In some cases, alternative strategies have also been used for off-target assessment. For example, Stadtmauer et al. (2020) assessed off-target editing in their CRISPR-engineered CAR T-cells using a single unbiased assay, iGuide, at the end of manufacturing. The authors identified a few low frequency off-target edits associated with the different sgRNAs used to knock-out the endogenous T-cell receptor genes (TRAC and TRBC) and immune checkpoint inhibitor (PD-1), yet most of the off-targets were",
+              "provider": "tavily",
+              "providers": [
+                "tavily"
+              ],
+              "score": 0.4494228,
+              "rank": 2,
+              "retrieved_at": "2026-11-14T08:28:59.131180807+08:00"
+            },
+            {
+              "title": "Addressing Off-Target Effects in CRISPR Technologies - SEQanswers",
+              "url": "https://www.seqanswers.com/articles/326026-addressing-off-target-effects-in-crispr-technologies",
+              "snippet": "Dobbs noted that INDUCE-seq offers several advantages over alternative methods for detecting CRISPR off-target effects. One key benefit is its cell-based approach, which measures off-targets in physiologically or clinically relevant cell samples. \"Off-targets form in a very cell-type specific way,\" Dobbs stated, \"and there's a real need to measure these sites in your intended tissue target or actual cell therapy products.\" Another significant advantage is the technology's PCR-free nature, [...] Felix Dobbs, Ph.D., Co-Founder and CEO of Broken String Biosciences, stated that understanding and addressing the challenges of CRISPR off-target effects was the primary reason for founding the company. Originating from academic research, Broken String’s work led to the development of INDUCE-seq®, an NGS-based platform that enables high-precision measurement of CRISPR off-target effects25. “We realized that a key challenge in the space was not being able to measure [off-target edits] [...] Each of these methods has its own set of strengths and limitations. For example, GUIDE-seq provides a cell-based measurement of off-targets, but it has limitations in oligonucleotide integration efficiency and sensitivity, leading to poor performance in certain important cell types14. CIRCLE-seq, while streamlined and cell-free, demonstrates a high false positive rate for off-target nomination which requires downstream validation in cells6. DISCOVER-seq’s high precision and ability to",
+              "provider": "tavily",
+              "providers": [
+                "tavily"
+              ],
+              "score": 0.44489637,
+              "rank": 3,
+              "retrieved_at": "2026-11-14T08:28:59.131180925+08:00"
+            },
+            {
+              "title": "Comprehensive Analysis of CRISPR Off-Target Effects - CD Genomics",
+              "url": "https://www.cd-genomics.com/resource-comprehensive-analysis-crispr-off-target-effects.html",
+              "snippet": "1. Targeting with CRISPR: The CRISPR-Cas9 system is used to target specific genomic sites.\n\n2. PCR Amplification: Amplification of both target and potential off-target regions is performed.\n\n3. Sequencing: The amplified products are sequenced to identify any modifications, including those at predicted off-target sites.\n\nDeep sequencing provides a quantitative measure of off-target activity, allowing researchers to determine the frequency and nature of off-target mutations. [...] ### Methodologies for Validating Off-Target Effects\n\nSeveral methodologies are employed to validate off-target effects detected in CRISPR systems. These include:\n\n#### 1. Deep Sequencing\n\nDeep sequencing remains one of the most powerful techniques for validating off-target effects. This high-throughput method allows for comprehensive analysis of the genome and can detect low-frequency mutations. The validation process typically involves: [...] NGS techniques can be used to analyze off-target effects comprehensively. By sequencing potential off-target sites, researchers can identify unintended mutations and quantify their frequency. For instance, a study in Nature Biotechnology utilized NGS to validate off-target effects and demonstrated the ability to characterize CRISPR-induced mutations across the genome.\n\n#### b. In Vivo Models",
+              "provider": "tavily",
+              "providers": [
+                "tavily"
+              ],
+              "score": 0.4274565,
+              "rank": 4,
+              "retrieved_at": "2026-11-14T08:28:59.131181128+08:00"
+            },
+            {
+              "title": "Measurement and clinical interpretation of CRISPR off-targets",
+              "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12927645",
+              "snippet": "29. Kim D, Luk K, Wolfe SA \u0026 Kim J-S Evaluating and enhancing target specificity of gene-editing nucleases and deaminases. Annu. Rev. Biochem 88, 191 – 220 (2019). PMID:30883196 doi:10.1146/annurev-biochem-013118-111730\n30. Lopes R \u0026 Prasad MK Beyond the promise: evaluating and mitigating off-target effects in CRISPR gene editing for safer therapeutics. Front. Bioeng. Biotechnol 11, 1339189 (2024). PMID:38390600 doi:10.3389/fbioe.2023.1339189 PMCID:PMC10883050 [...] that can change on-target and off-target rates, such as delivery components, CRISPR reagents and the time window of editing, are an integral part of this analysis (Fig. 2).",
+              "provider": "tavily",
+              "providers": [
+                "tavily"
+              ],
+              "score": 0.41105178,
+              "rank": 5,
+              "retrieved_at": "2026-11-14T08:28:59.131181224+08:00"
+            }
+          ],
+          "duration": 393
+        }
+      ],
+      "results": [
+        {
+          "title": "CRISPRoffT: comprehensive database of CRISPR/Cas off-targets | Nucleic Acids Research | Oxford Academic",
+          "url": "https://academic.oup.com/nar/article/53/D1/D914/7889256",
+          "snippet": "\u003cstrong\u003eCRISPRoffT integrates results of off-target analysis from 74 studies, encompassing 29 experimental prediction techniques, 368 guide sequences, 226 164 potential guide and off-target pairs and 8840 validated off-targets\u003c/strong\u003e.",
+          "provider": "brave",
+          "providers": [
+            "brave"
+          ],
+          "rank": 1,
+          "retrieved_at": "2026-11-14T08:28:58.510464376+08:00"
+        },
+        {
+          "title": "CRISPR 101: Off-Target Effects",
+          "url": "https://blog.addgene.org/crispr-101-off-target-effects",
+          "snippet": "Let’s consider several scenarios below for a CRISPR experiment which involves making specific knock-out edits in a gene(s) of interest and has an \u003cstrong\u003eaverage off-target frequency of 5%\u003c/strong\u003e.",
+          "provider": "brave",
+          "providers": [
+            "brave"
+          ],
+          "rank": 2,
+          "retrieved_at": "2026-11-14T08:28:58.51046469+08:00"
+        },
+        {
+          "title": "Measurement and clinical interpretation of CRISPR off-targets | Nature Genetics",
+          "url": "https://www.nature.com/articles/s41588-025-02428-3",
+          "snippet": "Nature Genetics - This Perspective provides a practical and clinically relevant framework rooted in benefit–risk analyses to evaluate genomic CRISPR off-targets. Such an approach is...",
+          "provider": "brave",
+          "providers": [
+            "brave"
+          ],
+          "rank": 3,
+          "retrieved_at": "2026-11-14T08:28:58.510464906+08:00"
+        },
+        {
+          "title": "Comprehensive analysis of off-target and on-target effects resulting from liver-directed CRISPR-Cas9-mediated gene targeting with AAV vectors - ScienceDirect",
+          "url": "https://www.sciencedirect.com/science/article/pii/S2329050124001815",
+          "snippet": "10.1016/j.omtm.2024.101365More actions · Comprehensive genome-wide studies are needed to assess the consequences of adeno-associated virus (AAV) vector-mediated gene editing. We evaluated CRISPR-Cas-mediated on-target and off-target effects and examined the integration of the AAV vectors employed to deliver the CRISPR-Cas components to neonatal mice livers.",
+          "provider": "brave",
+          "providers": [
+            "brave"
+          ],
+          "rank": 4,
+          "retrieved_at": "2026-11-14T08:28:58.510465006+08:00"
+        },
+        {
+          "title": "Tracking-seq reveals the heterogeneity of off-target effects in CRISPR–Cas9-mediated genome editing | Nature Biotechnology",
+          "url": "https://www.nature.com/articles/s41587-024-02307-y",
+          "snippet": "Nature Biotechnology - The off-target effects of any CRISPR-based genome editor are identified with Tracking-seq.",
+          "provider": "brave",
+          "providers": [
+            "brave"
+          ],
+          "rank": 5,
+          "retrieved_at": "2026-11-14T08:28:58.510465102+08:00"
+        },
+        {
+          "title": "Ultra-sensitive profiling of CRISPR-Cas off-target effects with Tracking-seq2 | Nature Communications",
+          "url": "https://www.nature.com/articles/s41467-026-76778-9",
+          "snippet": "Zhu, M. et al. Tracking-seq reveals the heterogeneity of off-target effects in CRISPR-Cas9-mediated genome editing. Nat. Biotechnol. 43, 799–810 (2024).\n\nArticle \nPubMed \nGoogle Scholar\n\nKim, D., Luk, K., Wolfe, S. A. \u0026 Kim, J.-S. Evaluating and Enhancing Target Specificity of Gene-Editing Nucleases and Deaminases. Annu. Rev. Biochem. 88, 191–220 (2019).\n\nArticle \nCAS \nPubMed \nGoogle Scholar [...] We compared Tracking-seq2 with the cell-free method CIRCLE-seq8.\") and the in-silico prediction tool Cas-OFFinder24.\") (Fig. 2a). To validate the off-target effects, we performed targeted hybrid capture sequencing, including probes targeting all off-target sites identified by CIRCLE-seq, Cas-OFFinder, and Tracking-seq2 for sgRNA VEGFA2 and HEK4, among which 5099 sites were successfully sequenced. The results revealed that most off-target sites detected solely by Tracking-seq2, or shared with [...] of Δindel rates measured by hybrid capture targeted sequencing at off-target sites belonging to different sets for Cas9 + VEGFA2 and Cas9 + HEK4. GUIDE-seq-2 and COSMID missed a considerable number of off-target sites detected by Tracking-seq2. Each inner box plot shows the median (central white line), interquartile range (black box bounds), and 1.5× the interquartile range (whiskers). (n = 1 for each off-target site) e Sequences, Track scores and Δindel rates of successfully sequenced",
+          "provider": "tavily",
+          "providers": [
+            "tavily"
+          ],
+          "score": 0.5283053,
+          "rank": 1,
+          "retrieved_at": "2026-11-14T08:28:59.131180247+08:00"
+        },
+        {
+          "title": "Frontiers | Beyond the promise: evaluating and mitigating off-target effects in CRISPR gene editing for safer therapeutics",
+          "url": "https://www.frontiersin.org/journals/bioengineering-and-biotechnology/articles/10.3389/fbioe.2023.1339189/full",
+          "snippet": "TABLE 2\n\nExperimental methods for the detection of off-target editing by CRISPR-Cas9.\n\n## MINI REVIEW article\n\nFront. Bioeng. Biotechnol., 18 January 2024\n\nSec. Preclinical Cell and Gene Therapy\n\nVolume 11 - 2023 | \n\n# Beyond the promise: evaluating and mitigating off-target effects in CRISPR gene editing for safer therapeutics\n\nRui Lopes † \\\n\nMegana K. Prasad † \\ [...] Several experimental methods have been developed to identify off-target (and on-target) edits induced by CRISPR systems. These can be broadly divided into in vitro cell-free methods and cell-based methods. More recently, methods have also been developed that can be applied in vivo in pre-clinical animal studies. Table 2 summarizes the most commonly used methods for off-target assessment as well as some relatively new methods that enable in vivo analyses. Cell-free methods such as CIRCLE-seq or [...] In some cases, alternative strategies have also been used for off-target assessment. For example, Stadtmauer et al. (2020) assessed off-target editing in their CRISPR-engineered CAR T-cells using a single unbiased assay, iGuide, at the end of manufacturing. The authors identified a few low frequency off-target edits associated with the different sgRNAs used to knock-out the endogenous T-cell receptor genes (TRAC and TRBC) and immune checkpoint inhibitor (PD-1), yet most of the off-targets were",
+          "provider": "tavily",
+          "providers": [
+            "tavily"
+          ],
+          "score": 0.4494228,
+          "rank": 2,
+          "retrieved_at": "2026-11-14T08:28:59.131180807+08:00"
+        },
+        {
+          "title": "Addressing Off-Target Effects in CRISPR Technologies - SEQanswers",
+          "url": "https://www.seqanswers.com/articles/326026-addressing-off-target-effects-in-crispr-technologies",
+          "snippet": "Dobbs noted that INDUCE-seq offers several advantages over alternative methods for detecting CRISPR off-target effects. One key benefit is its cell-based approach, which measures off-targets in physiologically or clinically relevant cell samples. \"Off-targets form in a very cell-type specific way,\" Dobbs stated, \"and there's a real need to measure these sites in your intended tissue target or actual cell therapy products.\" Another significant advantage is the technology's PCR-free nature, [...] Felix Dobbs, Ph.D., Co-Founder and CEO of Broken String Biosciences, stated that understanding and addressing the challenges of CRISPR off-target effects was the primary reason for founding the company. Originating from academic research, Broken String’s work led to the development of INDUCE-seq®, an NGS-based platform that enables high-precision measurement of CRISPR off-target effects25. “We realized that a key challenge in the space was not being able to measure [off-target edits] [...] Each of these methods has its own set of strengths and limitations. For example, GUIDE-seq provides a cell-based measurement of off-targets, but it has limitations in oligonucleotide integration efficiency and sensitivity, leading to poor performance in certain important cell types14. CIRCLE-seq, while streamlined and cell-free, demonstrates a high false positive rate for off-target nomination which requires downstream validation in cells6. DISCOVER-seq’s high precision and ability to",
+          "provider": "tavily",
+          "providers": [
+            "tavily"
+          ],
+          "score": 0.44489637,
+          "rank": 3,
+          "retrieved_at": "2026-11-14T08:28:59.131180925+08:00"
+        },
+        {
+          "title": "Comprehensive Analysis of CRISPR Off-Target Effects - CD Genomics",
+          "url": "https://www.cd-genomics.com/resource-comprehensive-analysis-crispr-off-target-effects.html",
+          "snippet": "1. Targeting with CRISPR: The CRISPR-Cas9 system is used to target specific genomic sites.\n\n2. PCR Amplification: Amplification of both target and potential off-target regions is performed.\n\n3. Sequencing: The amplified products are sequenced to identify any modifications, including those at predicted off-target sites.\n\nDeep sequencing provides a quantitative measure of off-target activity, allowing researchers to determine the frequency and nature of off-target mutations. [...] ### Methodologies for Validating Off-Target Effects\n\nSeveral methodologies are employed to validate off-target effects detected in CRISPR systems. These include:\n\n#### 1. Deep Sequencing\n\nDeep sequencing remains one of the most powerful techniques for validating off-target effects. This high-throughput method allows for comprehensive analysis of the genome and can detect low-frequency mutations. The validation process typically involves: [...] NGS techniques can be used to analyze off-target effects comprehensively. By sequencing potential off-target sites, researchers can identify unintended mutations and quantify their frequency. For instance, a study in Nature Biotechnology utilized NGS to validate off-target effects and demonstrated the ability to characterize CRISPR-induced mutations across the genome.\n\n#### b. In Vivo Models",
+          "provider": "tavily",
+          "providers": [
+            "tavily"
+          ],
+          "score": 0.4274565,
+          "rank": 4,
+          "retrieved_at": "2026-11-14T08:28:59.131181128+08:00"
+        },
+        {
+          "title": "Measurement and clinical interpretation of CRISPR off-targets",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12927645",
+          "snippet": "29. Kim D, Luk K, Wolfe SA \u0026 Kim J-S Evaluating and enhancing target specificity of gene-editing nucleases and deaminases. Annu. Rev. Biochem 88, 191 – 220 (2019). PMID:30883196 doi:10.1146/annurev-biochem-013118-111730\n30. Lopes R \u0026 Prasad MK Beyond the promise: evaluating and mitigating off-target effects in CRISPR gene editing for safer therapeutics. Front. Bioeng. Biotechnol 11, 1339189 (2024). PMID:38390600 doi:10.3389/fbioe.2023.1339189 PMCID:PMC10883050 [...] that can change on-target and off-target rates, such as delivery components, CRISPR reagents and the time window of editing, are an integral part of this analysis (Fig. 2).",
+          "provider": "tavily",
+          "providers": [
+            "tavily"
+          ],
+          "score": 0.41105178,
+          "rank": 5,
+          "retrieved_at": "2026-11-14T08:28:59.131181224+08:00"
+        }
+      ],
+      "duration": 0
+    },
+    {
+      "query": "gene therapy deaths FDA 2024",
+      "fetched_count": 10,
+      "unique_count": 10,
+      "count": 10,
+      "provider_stats": [
+        {
+          "provider": "brave",
+          "result_count": 5,
+          "results": [
+            {
+              "title": "FDA Investigating Deaths Due to Acute Liver Failure Following Treatment with Sarepta’s AAVrh74 Gene Therapies | FDA",
+              "url": "https://www.fda.gov/vaccines-blood-biologics/safety-availability-biologics/fda-investigating-deaths-due-acute-liver-failure-following-treatment-sareptas-aavrh74-gene-therapies",
+              "snippet": "\u003cstrong\u003eThe patient progressed to liver failure and died 80 days after he received the investigational gene therapy.\u003c/strong\u003e FDA is investigating the risk of acute liver failure with serious outcomes, including those such as hospitalization and death, following ...",
+              "provider": "brave",
+              "providers": [
+                "brave"
+              ],
+              "rank": 1,
+              "retrieved_at": "2026-11-14T08:28:58.660290295+08:00"
+            },
+            {
+              "title": "FDA Shuts Down Sarepta's Distribution of Gene Therapy Elevidys Following Patient Deaths | NeurologyLive - Clinical Neurology News and Neurology Expert Insights",
+              "url": "https://www.neurologylive.com/view/third-patient-death-leads-significant-concerns-sarepta-gene-therapy-program",
+              "snippet": "FDA halts Sarepta\u0026#x27;s Elevidys gene therapy distribution after \u003cstrong\u003ethree patient deaths\u003c/strong\u003e, prioritizing safety amid ongoing clinical trial evaluations.",
+              "provider": "brave",
+              "providers": [
+                "brave"
+              ],
+              "rank": 2,
+              "retrieved_at": "2026-11-14T08:28:58.660291058+08:00"
+            },
+            {
+              "title": "Sarepta gene therapy deaths highlight tragic rare disease dilemma | Business | Chemistry World",
+              "url": "https://www.chemistryworld.com/news/sarepta-gene-therapy-deaths-highlight-tragic-rare-disease-dilemma/4021935.article",
+              "snippet": "US-based Sarepta Therapeutics is in turmoil after revealing that \u003cstrong\u003ethree patients taking its gene therapies have died this year\u003c/strong\u003e. The deaths drove the US Food and Drug Administration (FDA) to ask Sarepta to halt shipments of Elevidys (delandistrogene ...",
+              "provider": "brave",
+              "providers": [
+                "brave"
+              ],
+              "rank": 3,
+              "retrieved_at": "2026-11-14T08:28:58.660291297+08:00"
+            },
+            {
+              "title": "Gene therapy trials’ secrecy puts participants’ lives at risk| STAT",
+              "url": "https://www.statnews.com/2024/12/20/gene-therapy-trials-safety-secrecy-patient-deaths/",
+              "snippet": "After two recent deaths in gene therapy clinical trials, the industry needs to be more open to sharing information to protect participants.",
+              "provider": "brave",
+              "providers": [
+                "brave"
+              ],
+              "rank": 4,
+              "retrieved_at": "2026-11-14T08:28:58.660291458+08:00"
+            },
+            {
+              "title": "FDA probing gene therapy deaths; Regeneron's plan for charities | STAT",
+              "url": "https://www.statnews.com/pharmalot/2025/06/25/cvs-pbm-louisiana-oz-cms-rebates-regeneron-charities-wegovy-zepbound-weight-obesity-lily-novo-sarepta-gene-dmd-death-fda/",
+              "snippet": "The FDA is investigating \u003cstrong\u003etwo deaths\u003c/strong\u003e in non-ambulatory Duchenne muscular dystrophy patients who received a Sarepta gene therapy",
+              "provider": "brave",
+              "providers": [
+                "brave"
+              ],
+              "rank": 5,
+              "retrieved_at": "2026-11-14T08:28:58.660291658+08:00"
+            }
+          ],
+          "duration": 2270392464
+        },
+        {
+          "provider": "tavily",
+          "result_count": 5,
+          "results": [
+            {
+              "title": "FDA Announces Investigation of Deaths Following Treatment With Sarepta’s DMD Gene Therapy Elevidys | CGTlive®",
+              "url": "https://www.cgtlive.com/view/fda-announces-investigation-deaths-following-treatment-sarepta-dmd-gene-therapy-elevidys",
+              "snippet": "1. June 22, 2023 ·  FDA accelerated approval (ambulatory, ages 4–5)\n2. June 20, 2024 ·  Expanded approval: ambulatory ≥4y (traditional), non-ambulatory (accelerated)\n3. March 18, 2025 ·  First patient death from acute liver failure (non-ambulatory)\n4. June 15, 2025 ·  Second death (non-ambulatory); non-ambulatory dosing suspended\n5. July 22, 2025 ·  Sarepta voluntarily pauses all US shipments\n6. July 28, 2025 ·  FDA clears restart for ambulatory patients [...] Notably, both deaths occurred in patients who were nonambulatory at the time of treatment and both patients had been hospitalized within 2 months of treatment in relation to raised levels of transaminases. Both patients’ deaths were attributed to acute liver failure (ALF). The FDA stated that it is assessing the risk of ALF that results in hospitalization or death after treatment with the gene therapy and whether additional regulatory measures will be necessary. [...] The FDA stated that it is assessing the risk of ALF that results in hospitalization or death after treatment and whether additional regulatory measures will be necessary.\n\nAdvertisement\n\nThe FDA has announced that it is investigating the 2 deaths that Sareptha Therapeutics has reported in patients who received treatment with delandistrogene moxeparvovec-rokl (Elevidys), the company’s marketed adeno-associated virus (AAV) vector-based gene therapy for Duchenne muscular dystrophy (DMD).1",
+              "provider": "tavily",
+              "providers": [
+                "tavily"
+              ],
+              "score": 0.5912513,
+              "rank": 1,
+              "retrieved_at": "2026-11-14T08:28:59.397308202+08:00"
+            },
+            {
+              "title": "FDA adds strongest warning to Sarepta gene therapy linked to 2 patient deaths",
+              "url": "https://finance.yahoo.com/news/fda-adds-strongest-warning-sarepta-201442402.html",
+              "snippet": "The one-time therapy, Elevidys, has been under FDA scrutiny since the company reported the first of two deaths of teenage boys in March. Following a second death reported in June, the FDA briefly called for halting all shipments of the drug. But the agency quickly reversed course after facing pushback from patient families and libertarian activists close to President Donald Trump. [...] SRPT\n\n  +1.20%\n\nWASHINGTON (AP) — The Food and Drug Administration said Friday it will add a new warning and other limitations to a gene therapy for Duchenne's muscular dystrophy that's been linked to two patient deaths.\n\nThe infused therapy from Sarepta Therapeutics will carry a boxed warning — the most serious type — alerting doctors and patients to the risk of potentially fatal liver failure with the treatment, the FDA said in a release. [...] Elevidys is the first U.S.-approved gene therapy for Duchenne's muscular dystrophy, a fatal muscle-wasting disease that affects boys and young men.\n\nIn addition to the boxed warning, the FDA is also limiting the drug's approved use to patients who are 4 years old and up and can still walk. Previously the FDA had allowed the drug's use in immobile patients, who generally have more advanced disease.",
+              "provider": "tavily",
+              "providers": [
+                "tavily"
+              ],
+              "score": 0.5303277,
+              "rank": 2,
+              "retrieved_at": "2026-11-14T08:28:59.397308722+08:00"
+            },
+            {
+              "title": "FDA adds strongest warning to Sarepta gene therapy linked to 2 patient deaths",
+              "url": "https://finance.yahoo.com/news/fda-adds-strongest-warning-sarepta-201442688.html",
+              "snippet": "The one-time therapy, Elevidys, has been under FDA scrutiny since the company reported the first of two deaths of teenage boys in March. Following a second death reported in June, the FDA briefly called for halting all shipments of the drug. But the agency quickly reversed course after facing pushback from patient families and libertarian activists close to President Donald Trump. [...] MATTHEW PERRONE\n\n2 min read\n\n SRPT\n\n  +1.50%\n\nWASHINGTON (AP) — The Food and Drug Administration said Friday it will add a new warning and other limitations to a gene therapy for Duchenne's muscular dystrophy that's been linked to two patient deaths.\n\nThe infused therapy from Sarepta Therapeutics will carry a boxed warning — the most serious type — alerting doctors and patients to the risk of potentially fatal liver failure with the treatment, the FDA said in a release. [...] Elevidys is the first U.S.-approved gene therapy for Duchenne's muscular dystrophy, a fatal muscle-wasting disease that affects boys and young men.\n\nIn addition to the boxed warning, the FDA is also limiting the drug's approved use to patients who are 4 years old and up and can still walk. Previously the FDA had allowed the drug's use in immobile patients, who generally have more advanced disease.",
+              "provider": "tavily",
+              "providers": [
+                "tavily"
+              ],
+              "score": 0.5303277,
+              "rank": 3,
+              "retrieved_at": "2026-11-14T08:28:59.397308927+08:00"
+            },
+            {
+              "title": "Gene therapy maker Sarepta tells FDA it won't halt shipments despite patient deaths",
+              "url": "https://finance.yahoo.com/news/gene-therapy-maker-sarepta-tells-132053675.html",
+              "snippet": "The company also confirmed a third death Friday: a 51-year-old patient who was taking an experimental gene therapy in a trial for a different form of muscular dystrophy. Sarepta said it reported the death to the FDA on June 20. The FDA said Friday it placed that trial on hold.\n\nSarepta noted that the gene therapy involved in the incident uses \"a different dose and is manufactured using a different process,\" than Elevidys. [...] All three patient deaths were linked to liver injury, a side effect noted in Sarepta's prescribing information.\n\nEarlier this week Sarepta announced it would add a bold warning to drug and lay off a third of its employees. The company did not mention the third patient death in its news release or conference call announcing those changes, sparking pointed criticism from Wall Street analysts.\n\nCompany shares fell more than 35% Friday to close at $14.07. [...] \"We look forward to continued discussions and sharing of information with FDA,\" the company said in a statement.\n\nSarepta halted shipments last month of the therapy for older boys with Duchenne's, which gradually destroys muscle and skeletal strength, resulting in early death. The move followed the deaths of two teenage boys taking the therapy.",
+              "provider": "tavily",
+              "providers": [
+                "tavily"
+              ],
+              "score": 0.45277786,
+              "rank": 4,
+              "retrieved_at": "2026-11-14T08:28:59.397309122+08:00"
+            },
+            {
+              "title": "Gene therapy maker Sarepta tells FDA it won't halt shipments despite patient deaths",
+              "url": "https://finance.yahoo.com/news/gene-therapy-maker-sarepta-tells-132053891.html",
+              "snippet": "The company also confirmed a third death Friday: a 51-year-old patient who was taking an experimental gene therapy in a trial for a different form of muscular dystrophy. Sarepta said it reported the death to the FDA on June 20. The FDA said Friday it placed that trial on hold.\n\nSarepta noted that the gene therapy involved in the incident uses \"a different dose and is manufactured using a different process,\" than Elevidys. [...] All three patient deaths were linked to liver injury, a side effect noted in Sarepta's prescribing information.\n\nEarlier this week Sarepta announced it would add a bold warning to drug and lay off a third of its employees. The company did not mention the third patient death in its news release or conference call announcing those changes, sparking pointed criticism from Wall Street analysts.\n\nCompany shares fell more than 35% Friday to close at $14.07. [...] \"We look forward to continued discussions and sharing of information with FDA,\" the company said in a statement.\n\nSarepta halted shipments last month of the therapy for older boys with Duchenne's, which gradually destroys muscle and skeletal strength, resulting in early death. The move followed the deaths of two teenage boys taking the therapy.",
+              "provider": "tavily",
+              "providers": [
+                "tavily"
+              ],
+              "score": 0.45277786,
+              "rank": 5,
+              "retrieved_at": "2026-11-14T08:28:59.397309221+08:00"
+            }
+          ],
+          "duration": 624
+        }
+      ],
+      "results": [
+        {
+          "title": "FDA Investigating Deaths Due to Acute Liver Failure Following Treatment with Sarepta’s AAVrh74 Gene Therapies | FDA",
+          "url": "https://www.fda.gov/vaccines-blood-biologics/safety-availability-biologics/fda-investigating-deaths-due-acute-liver-failure-following-treatment-sareptas-aavrh74-gene-therapies",
+          "snippet": "\u003cstrong\u003eThe patient progressed to liver failure and died 80 days after he received the investigational gene therapy.\u003c/strong\u003e FDA is investigating the risk of acute liver failure with serious outcomes, including those such as hospitalization and death, following ...",
+          "provider": "brave",
+          "providers": [
+            "brave"
+          ],
+          "rank": 1,
+          "retrieved_at": "2026-11-14T08:28:58.660290295+08:00"
+        },
+        {
+          "title": "FDA Shuts Down Sarepta's Distribution of Gene Therapy Elevidys Following Patient Deaths | NeurologyLive - Clinical Neurology News and Neurology Expert Insights",
+          "url": "https://www.neurologylive.com/view/third-patient-death-leads-significant-concerns-sarepta-gene-therapy-program",
+          "snippet": "FDA halts Sarepta\u0026#x27;s Elevidys gene therapy distribution after \u003cstrong\u003ethree patient deaths\u003c/strong\u003e, prioritizing safety amid ongoing clinical trial evaluations.",
+          "provider": "brave",
+          "providers": [
+            "brave"
+          ],
+          "rank": 2,
+          "retrieved_at": "2026-11-14T08:28:58.660291058+08:00"
+        },
+        {
+          "title": "Sarepta gene therapy deaths highlight tragic rare disease dilemma | Business | Chemistry World",
+          "url": "https://www.chemistryworld.com/news/sarepta-gene-therapy-deaths-highlight-tragic-rare-disease-dilemma/4021935.article",
+          "snippet": "US-based Sarepta Therapeutics is in turmoil after revealing that \u003cstrong\u003ethree patients taking its gene therapies have died this year\u003c/strong\u003e. The deaths drove the US Food and Drug Administration (FDA) to ask Sarepta to halt shipments of Elevidys (delandistrogene ...",
+          "provider": "brave",
+          "providers": [
+            "brave"
+          ],
+          "rank": 3,
+          "retrieved_at": "2026-11-14T08:28:58.660291297+08:00"
+        },
+        {
+          "title": "Gene therapy trials’ secrecy puts participants’ lives at risk| STAT",
+          "url": "https://www.statnews.com/2024/12/20/gene-therapy-trials-safety-secrecy-patient-deaths/",
+          "snippet": "After two recent deaths in gene therapy clinical trials, the industry needs to be more open to sharing information to protect participants.",
+          "provider": "brave",
+          "providers": [
+            "brave"
+          ],
+          "rank": 4,
+          "retrieved_at": "2026-11-14T08:28:58.660291458+08:00"
+        },
+        {
+          "title": "FDA probing gene therapy deaths; Regeneron's plan for charities | STAT",
+          "url": "https://www.statnews.com/pharmalot/2025/06/25/cvs-pbm-louisiana-oz-cms-rebates-regeneron-charities-wegovy-zepbound-weight-obesity-lily-novo-sarepta-gene-dmd-death-fda/",
+          "snippet": "The FDA is investigating \u003cstrong\u003etwo deaths\u003c/strong\u003e in non-ambulatory Duchenne muscular dystrophy patients who received a Sarepta gene therapy",
+          "provider": "brave",
+          "providers": [
+            "brave"
+          ],
+          "rank": 5,
+          "retrieved_at": "2026-11-14T08:28:58.660291658+08:00"
+        },
+        {
+          "title": "FDA Announces Investigation of Deaths Following Treatment With Sarepta’s DMD Gene Therapy Elevidys | CGTlive®",
+          "url": "https://www.cgtlive.com/view/fda-announces-investigation-deaths-following-treatment-sarepta-dmd-gene-therapy-elevidys",
+          "snippet": "1. June 22, 2023 ·  FDA accelerated approval (ambulatory, ages 4–5)\n2. June 20, 2024 ·  Expanded approval: ambulatory ≥4y (traditional), non-ambulatory (accelerated)\n3. March 18, 2025 ·  First patient death from acute liver failure (non-ambulatory)\n4. June 15, 2025 ·  Second death (non-ambulatory); non-ambulatory dosing suspended\n5. July 22, 2025 ·  Sarepta voluntarily pauses all US shipments\n6. July 28, 2025 ·  FDA clears restart for ambulatory patients [...] Notably, both deaths occurred in patients who were nonambulatory at the time of treatment and both patients had been hospitalized within 2 months of treatment in relation to raised levels of transaminases. Both patients’ deaths were attributed to acute liver failure (ALF). The FDA stated that it is assessing the risk of ALF that results in hospitalization or death after treatment with the gene therapy and whether additional regulatory measures will be necessary. [...] The FDA stated that it is assessing the risk of ALF that results in hospitalization or death after treatment and whether additional regulatory measures will be necessary.\n\nAdvertisement\n\nThe FDA has announced that it is investigating the 2 deaths that Sareptha Therapeutics has reported in patients who received treatment with delandistrogene moxeparvovec-rokl (Elevidys), the company’s marketed adeno-associated virus (AAV) vector-based gene therapy for Duchenne muscular dystrophy (DMD).1",
+          "provider": "tavily",
+          "providers": [
+            "tavily"
+          ],
+          "score": 0.5912513,
+          "rank": 1,
+          "retrieved_at": "2026-11-14T08:28:59.397308202+08:00"
+        },
+        {
+          "title": "FDA adds strongest warning to Sarepta gene therapy linked to 2 patient deaths",
+          "url": "https://finance.yahoo.com/news/fda-adds-strongest-warning-sarepta-201442402.html",
+          "snippet": "The one-time therapy, Elevidys, has been under FDA scrutiny since the company reported the first of two deaths of teenage boys in March. Following a second death reported in June, the FDA briefly called for halting all shipments of the drug. But the agency quickly reversed course after facing pushback from patient families and libertarian activists close to President Donald Trump. [...] SRPT\n\n  +1.20%\n\nWASHINGTON (AP) — The Food and Drug Administration said Friday it will add a new warning and other limitations to a gene therapy for Duchenne's muscular dystrophy that's been linked to two patient deaths.\n\nThe infused therapy from Sarepta Therapeutics will carry a boxed warning — the most serious type — alerting doctors and patients to the risk of potentially fatal liver failure with the treatment, the FDA said in a release. [...] Elevidys is the first U.S.-approved gene therapy for Duchenne's muscular dystrophy, a fatal muscle-wasting disease that affects boys and young men.\n\nIn addition to the boxed warning, the FDA is also limiting the drug's approved use to patients who are 4 years old and up and can still walk. Previously the FDA had allowed the drug's use in immobile patients, who generally have more advanced disease.",
+          "provider": "tavily",
+          "providers": [
+            "tavily"
+          ],
+          "score": 0.5303277,
+          "rank": 2,
+          "retrieved_at": "2026-11-14T08:28:59.397308722+08:00"
+        },
+        {
+          "title": "FDA adds strongest warning to Sarepta gene therapy linked to 2 patient deaths",
+          "url": "https://finance.yahoo.com/news/fda-adds-strongest-warning-sarepta-201442688.html",
+          "snippet": "The one-time therapy, Elevidys, has been under FDA scrutiny since the company reported the first of two deaths of teenage boys in March. Following a second death reported in June, the FDA briefly called for halting all shipments of the drug. But the agency quickly reversed course after facing pushback from patient families and libertarian activists close to President Donald Trump. [...] MATTHEW PERRONE\n\n2 min read\n\n SRPT\n\n  +1.50%\n\nWASHINGTON (AP) — The Food and Drug Administration said Friday it will add a new warning and other limitations to a gene therapy for Duchenne's muscular dystrophy that's been linked to two patient deaths.\n\nThe infused therapy from Sarepta Therapeutics will carry a boxed warning — the most serious type — alerting doctors and patients to the risk of potentially fatal liver failure with the treatment, the FDA said in a release. [...] Elevidys is the first U.S.-approved gene therapy for Duchenne's muscular dystrophy, a fatal muscle-wasting disease that affects boys and young men.\n\nIn addition to the boxed warning, the FDA is also limiting the drug's approved use to patients who are 4 years old and up and can still walk. Previously the FDA had allowed the drug's use in immobile patients, who generally have more advanced disease.",
+          "provider": "tavily",
+          "providers": [
+            "tavily"
+          ],
+          "score": 0.5303277,
+          "rank": 3,
+          "retrieved_at": "2026-11-14T08:28:59.397308927+08:00"
+        },
+        {
+          "title": "Gene therapy maker Sarepta tells FDA it won't halt shipments despite patient deaths",
+          "url": "https://finance.yahoo.com/news/gene-therapy-maker-sarepta-tells-132053675.html",
+          "snippet": "The company also confirmed a third death Friday: a 51-year-old patient who was taking an experimental gene therapy in a trial for a different form of muscular dystrophy. Sarepta said it reported the death to the FDA on June 20. The FDA said Friday it placed that trial on hold.\n\nSarepta noted that the gene therapy involved in the incident uses \"a different dose and is manufactured using a different process,\" than Elevidys. [...] All three patient deaths were linked to liver injury, a side effect noted in Sarepta's prescribing information.\n\nEarlier this week Sarepta announced it would add a bold warning to drug and lay off a third of its employees. The company did not mention the third patient death in its news release or conference call announcing those changes, sparking pointed criticism from Wall Street analysts.\n\nCompany shares fell more than 35% Friday to close at $14.07. [...] \"We look forward to continued discussions and sharing of information with FDA,\" the company said in a statement.\n\nSarepta halted shipments last month of the therapy for older boys with Duchenne's, which gradually destroys muscle and skeletal strength, resulting in early death. The move followed the deaths of two teenage boys taking the therapy.",
+          "provider": "tavily",
+          "providers": [
+            "tavily"
+          ],
+          "score": 0.45277786,
+          "rank": 4,
+          "retrieved_at": "2026-11-14T08:28:59.397309122+08:00"
+        },
+        {
+          "title": "Gene therapy maker Sarepta tells FDA it won't halt shipments despite patient deaths",
+          "url": "https://finance.yahoo.com/news/gene-therapy-maker-sarepta-tells-132053891.html",
+          "snippet": "The company also confirmed a third death Friday: a 51-year-old patient who was taking an experimental gene therapy in a trial for a different form of muscular dystrophy. Sarepta said it reported the death to the FDA on June 20. The FDA said Friday it placed that trial on hold.\n\nSarepta noted that the gene therapy involved in the incident uses \"a different dose and is manufactured using a different process,\" than Elevidys. [...] All three patient deaths were linked to liver injury, a side effect noted in Sarepta's prescribing information.\n\nEarlier this week Sarepta announced it would add a bold warning to drug and lay off a third of its employees. The company did not mention the third patient death in its news release or conference call announcing those changes, sparking pointed criticism from Wall Street analysts.\n\nCompany shares fell more than 35% Friday to close at $14.07. [...] \"We look forward to continued discussions and sharing of information with FDA,\" the company said in a statement.\n\nSarepta halted shipments last month of the therapy for older boys with Duchenne's, which gradually destroys muscle and skeletal strength, resulting in early death. The move followed the deaths of two teenage boys taking the therapy.",
+          "provider": "tavily",
+          "providers": [
+            "tavily"
+          ],
+          "score": 0.45277786,
+          "rank": 5,
+          "retrieved_at": "2026-11-14T08:28:59.397309221+08:00"
+        }
+      ],
+      "duration": 0
+    },
+    {
+      "query": "FDA approved cell and gene therapies number 2024",
+      "fetched_count": 10,
+      "unique_count": 9,
+      "count": 9,
+      "provider_stats": [
+        {
+          "provider": "brave",
+          "result_count": 5,
+          "results": [
+            {
+              "title": "Approved Cellular and Gene Therapy Products | FDA",
+              "url": "https://www.fda.gov/vaccines-blood-biologics/cellular-gene-therapy-products/approved-cellular-and-gene-therapy-products",
+              "snippet": "Listing of licensed and approved products from the Office of Therapeutic Products (OTP).",
+              "provider": "brave",
+              "providers": [
+                "brave"
+              ],
+              "rank": 1,
+              "retrieved_at": "2026-11-14T08:28:58.645921975+08:00"
+            },
+            {
+              "title": "List of U.S. FDA Approved Cell and Gene Therapy Products (46) | BioInformant",
+              "url": "https://bioinformant.com/u-s-fda-approved-cell-and-gene-therapies/",
+              "snippet": "Below is a list of all known cell and gene therapy products that have been licensed by the Office of Tissues and Advanced Therapies (OTAT), a division of the U.S. FDA. At present, \u003cstrong\u003e46 cell and gene therapies\u003c/strong\u003e have been approved within the U.S.",
+              "provider": "brave",
+              "providers": [
+                "brave"
+              ],
+              "rank": 2,
+              "retrieved_at": "2026-11-14T08:28:58.64592245+08:00"
+            },
+            {
+              "title": "Current FDA Approved Cell \u0026 Gene Therapies – Mirus Bio",
+              "url": "https://www.mirusbio.com/fda-approved-gene-cell-therapies/",
+              "snippet": "As of this writing, that makes \u003cstrong\u003e37\u003c/strong\u003e different cell and gene therapies that are licensed for use by the United States FDA. We will continue to update throughout 2024!",
+              "provider": "brave",
+              "providers": [
+                "brave"
+              ],
+              "rank": 3,
+              "retrieved_at": "2026-11-14T08:28:58.645922687+08:00"
+            },
+            {
+              "title": "2024 Breakthrough: 9 New Cell and Gene Therapies Approvals",
+              "url": "https://www.biopharmiq.com/post/2024-breakthrough-9-new-cell-and-gene-therapies-approvals",
+              "snippet": "In 2024, new Cell and gene therapies (CGT) continued to make there way to the market, with the FDA approving \u003cstrong\u003enine innovative products\u003c/strong\u003e in 2024 (FIG. 1). These therapies include stem cell therapies, gene therapi",
+              "provider": "brave",
+              "providers": [
+                "brave"
+              ],
+              "rank": 4,
+              "retrieved_at": "2026-11-14T08:28:58.645922849+08:00"
+            },
+            {
+              "title": "FDA approvals for cell and gene therapies stay on track | Cellgenetherapyreview.com",
+              "url": "https://www.cellgenetherapyreview.com/3975-Featured-Articles/616327-Regulatory-recap-2024/",
+              "snippet": "The industry stays on track with FDA approvals for cell and gene therapies",
+              "provider": "brave",
+              "providers": [
+                "brave"
+              ],
+              "rank": 5,
+              "retrieved_at": "2026-11-14T08:28:58.645922958+08:00"
+            }
+          ],
+          "duration": 2256694459
+        },
+        {
+          "provider": "tavily",
+          "result_count": 5,
+          "results": [
+            {
+              "title": "From the Editors: Cell \u0026 Gene Therapy Approvals in 2024",
+              "url": "https://www.isctglobal.org/telegrafthub/blogs/ken-ip1/2025/01/16/cell-gene-therapy-approvals-in-2024",
+              "snippet": "In the USA, 7 CAR T-cell products have FDA marketing approval, and each has received marketing approval in other major healthcare markets. Unfortunately, some markets including New Zealand and emerging economies like India have not seen approval of any of these commercial products.\n\nSeven Cell and Gene Therapy products received approval by the FDA in 2024 (Amtagvi, Aucatzyl, Beqvez, Kebilidi, Ryoncil, Symvess, Tecelra). Many of these marked ‘firsts’ in the field for USA. [...] The year closed with 2 more approvals on December 19, 2024. Marking the first Mesenchymal stem cell product approval in USA, remestemcel-L-rknd (Ryoncil) was finally approved for the treatment of steroid-refractory acute graft versus host disease (SR-aGvHD) in pediatric patients 2 months of age and older. Mesoblast’s persistence in working with the FDA finally paid off adding USA to the list of countries where this product is approved. [...] To kick of the 2nd half of 2024, afamitresgene autoleucel, or afami-cel (Tecelra), from Adaptimmune LLC was approved to treat some people with metastatic synovial sarcoma, a soft tissue sarcoma. This is the first approved T-cell receptor (TCR) therapy for cancer. This therapy is only suitable for patients with specific HLA-A2 types and whose tumor expresses the MAGE-A4 antigen as determined by an FDA-approved test.",
+              "provider": "tavily",
+              "providers": [
+                "tavily"
+              ],
+              "score": 0.7439129,
+              "rank": 1,
+              "retrieved_at": "2026-11-14T08:28:59.002756908+08:00"
+            },
+            {
+              "title": "Cell and Gene Therapy in Numbers: $1.2B in Zolgensma Sales, $1.5B Yescarta Revenue, 46 FDA-Approved Therapies and $2B Strategic Deals",
+              "url": "https://ca.finance.yahoo.com/news/cell-gene-therapy-numbers-1-130000843.html",
+              "snippet": "In 2024, 9 new gene and cell therapies were approved by the FDA, including treatments for cancer, genetic disorders, and blood diseases.\n Insight: This highlights the accelerating pace at which gene and cell therapies are entering the market, reflecting their potential to treat diseases that were previously difficult to address.\n\nFDA Approval Breakdown (CAR-T Therapies) [...] |  |  |\n --- |\n| Regulatory Source | Data Point |\n| U.S. FDA — OTAT | Approved Cell \u0026 Gene Therapy Products list by FDA. |\n| Bioinformant FDA List | 46 FDA-approved cell \u0026 gene therapies in the U.S. |\n| ASGCT 2025 Landscape | 36 gene therapies approved globally, 71 non-genetically modified cell therapies. |\n| FDA Approval Trends | 9 new FDA CGT products in 2024, including cancer and genetic disorder targets. |\n\nFDA - U.S. Regulatory Landscape [...] |  |  |\n --- |\n| Category | Count/Number |\n| Total FDA-Approved CGT products (U.S.) | 46 products |\n| Approved Gene Therapies (Global) | 36 products |\n| CAR-T Therapies (FDA) | 7 distinct CAR-T products |\n| Umbilical Cord Cell Therapies (U.S.) | 9 products |\n\n|  |  |\n --- |\n| Therapy/Product | Reported Revenue / Scale |\n| Zolgensma (Novartis) | $1.2B (gene therapy sales) |\n| Yescarta (Gilead/Kite) | $1.498B (CAR-T sales) |\n| Abecma (BMS/2seventy bio) | $242M (2024) |",
+              "provider": "tavily",
+              "providers": [
+                "tavily"
+              ],
+              "score": 0.71671456,
+              "rank": 2,
+              "retrieved_at": "2026-11-14T08:28:59.002757698+08:00"
+            },
+            {
+              "title": "Watershed year of cell and gene therapy (CGT): A review of 2024 CGT approvals - ScienceDirect",
+              "url": "https://www.sciencedirect.com/science/article/abs/pii/S0304383525005506",
+              "snippet": "### Comparative analysis of FDA and NMPA CGTs’ approvals\n\n### Challenges and opportunities in CGTs’ development\n\n### Conclusion\n\n### CRediT authorship contribution statement\n\n### Funding\n\n## Declaration of competing interest\n\n## Acknowledgments\n\n## References (118)\n\n### Induced pluripotent stem cell-derived engineered T cells, natural killer cells, macrophages, and dendritic cells in immunotherapy\n\n### Trends Biotechnol.\n\n### Challenges in scaling up AAV-based gene therapy manufacturing [...] Elsevier logo\nCancer Letters\n\n## Cancer Letters\n\n### Published by\n\nSociety Logo\n\n# Review Articles Watershed year of cell and gene therapy (CGT): A review of 2024 CGT approvals\n\n## Article preview\n\n## Highlights\n\n## Abstract\n\n## Keywords\n\n## Introduction\n\n## Organizational access\n\n### Other access options\n\n## Section snippets\n\n### Translational gaps of CGTs: vigorous early development and strict regulatory policies\n\n### Overview of 2024 CGTs’ approvals [...] ### Cytotherapy\n\n### Afamitresgene autoleucel for advanced synovial sarcoma and myxoid round cell liposarcoma (SPEARHEAD-1): an international, open-label, phase 2 trial\n\n### Lancet (London, England)\n\n### Kebilidi (eladocagene exuparvovec-tneq)\n\n### Clin Ther\n\n### Efficacy outcomes and characteristics of patients with multiple myeloma (MM) who achieved sustained minimal residual disease negativity after treatment with equecabtagene autoleucel (Eque-cel, CT103A) in Fumanba-1\n\n### Blood",
+              "provider": "tavily",
+              "providers": [
+                "tavily"
+              ],
+              "score": 0.3915804,
+              "rank": 3,
+              "retrieved_at": "2026-11-14T08:28:59.002757862+08:00"
+            },
+            {
+              "title": "Approved Cellular and Gene Therapy Products | FDA",
+              "url": "https://www.fda.gov/vaccines-blood-biologics/cellular-gene-therapy-products/approved-cellular-and-gene-therapy-products",
+              "snippet": "| Product \u0026 Trade Name | Manufacturer |\n --- |\n| ABECMA (idecabtagene vicleucel) | Celgene Corporation, a Bristol-Myers Squibb Company |\n| ADSTILADRIN (nadofaragene firadenovec-vncg) | Ferring Pharmaceuticals A/S |\n| ALLOCORD (HPC, Cord Blood)\") | SSM Cardinal Glennon Children's Medical Center |\n| AMTAGVI (lifileucel) | Iovance Biotherapeutics, Inc. |\n| TREGZI (Allogeneic regulatory T cell immunotherapy with HSPC and T cells-vldq) | Orca Biosystems Inc | [...] | AUCATZYL (obecabtagene autoleucel) | Autolus Limited |\n| BEQVEZ (fidanacogene elaparvovec-dzkt) | Pfizer, Inc. |\n| BREYANZI (lisocabtagene maraleucel) | Juno Therapeutics, Inc., a Bristol-Myers Squibb Company |\n| CARVYKTI (ciltacabtagene autoleucel) | Janssen Biotech, Inc. |\n| [CASGEVY (exagamglogene autotemcel [exa-cel])](/vaccines-blood-biologics/casgevy \"CASGEVY\") | Vertex Pharmaceuticals Incorporated |\n| CLEVECORD (HPC Cord Blood)\") | Cleveland Cord Blood Center | [...] | ITVISMA (onasemnogene abeparvovec-brve) | Novartis Gene Therapies, Inc. |\n| KEBILIDI (eladocagene exuparvovec-tneq) | PTC Therapeutics |\n| KRESLADI (marnetegragene autotemcel) | Rocket Pharmaceuticals, Inc. |\n| KYMRIAH (tisagenlecleucel) | Novartis Pharmaceuticals Corporation |\n| LANTIDRA (donislecel) | CellTrans Inc. |\n| LAVIV (Azficel-T) | Fibrocell Technologies |\n| LENMELDY (atidarsagene autotemcel) | Orchard Therapeutics (Europe) Limited |",
+              "provider": "tavily",
+              "providers": [
+                "tavily"
+              ],
+              "score": 0.37685242,
+              "rank": 4,
+              "retrieved_at": "2026-11-14T08:28:59.002757988+08:00"
+            },
+            {
+              "title": "FDA Approves First Gene Therapies to Treat Patients with Sickle Cell Disease | FDA",
+              "url": "https://www.fda.gov/news-events/press-announcements/fda-approves-first-gene-therapies-treat-patients-sickle-cell-disease",
+              "snippet": "Today, the U.S. Food and Drug Administration approved two milestone treatments, Casgevy and Lyfgenia, representing the first cell-based gene therapies for the treatment of sickle cell disease (SCD) in patients 12 years and older. Additionally, one of these therapies, Casgevy, is the first FDA-approved treatment to utilize a type of novel genome editing technology, signaling an innovative advancement in the field of gene therapy. [...] Casgevy, a cell-based gene therapy, is approved for the treatment of sickle cell disease in patients 12 years of age and older with recurrent vaso-occlusive crises. Casgevy is the first FDA-approved therapy utilizing CRISPR/Cas9, a type of genome editing technology. Patients’ hematopoietic (blood) stem cells are modified by genome editing using CRISPR/Cas9 technology. [...] The FDA granted approval of Casgevy to Vertex Pharmaceuticals Inc. and approval of Lyfgenia to Bluebird Bio Inc.\n\n###",
+              "provider": "tavily",
+              "providers": [
+                "tavily"
+              ],
+              "score": 0.30580097,
+              "rank": 5,
+              "retrieved_at": "2026-11-14T08:28:59.002758193+08:00"
+            }
+          ],
+          "duration": 413
+        }
+      ],
+      "results": [
+        {
+          "title": "Approved Cellular and Gene Therapy Products | FDA",
+          "url": "https://www.fda.gov/vaccines-blood-biologics/cellular-gene-therapy-products/approved-cellular-and-gene-therapy-products",
+          "snippet": "Listing of licensed and approved products from the Office of Therapeutic Products (OTP).",
+          "provider": "brave",
+          "providers": [
+            "brave",
+            "tavily"
+          ],
+          "rank": 1,
+          "retrieved_at": "2026-11-14T08:28:58.645921975+08:00"
+        },
+        {
+          "title": "List of U.S. FDA Approved Cell and Gene Therapy Products (46) | BioInformant",
+          "url": "https://bioinformant.com/u-s-fda-approved-cell-and-gene-therapies/",
+          "snippet": "Below is a list of all known cell and gene therapy products that have been licensed by the Office of Tissues and Advanced Therapies (OTAT), a division of the U.S. FDA. At present, \u003cstrong\u003e46 cell and gene therapies\u003c/strong\u003e have been approved within the U.S.",
+          "provider": "brave",
+          "providers": [
+            "brave"
+          ],
+          "rank": 2,
+          "retrieved_at": "2026-11-14T08:28:58.64592245+08:00"
+        },
+        {
+          "title": "Current FDA Approved Cell \u0026 Gene Therapies – Mirus Bio",
+          "url": "https://www.mirusbio.com/fda-approved-gene-cell-therapies/",
+          "snippet": "As of this writing, that makes \u003cstrong\u003e37\u003c/strong\u003e different cell and gene therapies that are licensed for use by the United States FDA. We will continue to update throughout 2024!",
+          "provider": "brave",
+          "providers": [
+            "brave"
+          ],
+          "rank": 3,
+          "retrieved_at": "2026-11-14T08:28:58.645922687+08:00"
+        },
+        {
+          "title": "2024 Breakthrough: 9 New Cell and Gene Therapies Approvals",
+          "url": "https://www.biopharmiq.com/post/2024-breakthrough-9-new-cell-and-gene-therapies-approvals",
+          "snippet": "In 2024, new Cell and gene therapies (CGT) continued to make there way to the market, with the FDA approving \u003cstrong\u003enine innovative products\u003c/strong\u003e in 2024 (FIG. 1). These therapies include stem cell therapies, gene therapi",
+          "provider": "brave",
+          "providers": [
+            "brave"
+          ],
+          "rank": 4,
+          "retrieved_at": "2026-11-14T08:28:58.645922849+08:00"
+        },
+        {
+          "title": "FDA approvals for cell and gene therapies stay on track | Cellgenetherapyreview.com",
+          "url": "https://www.cellgenetherapyreview.com/3975-Featured-Articles/616327-Regulatory-recap-2024/",
+          "snippet": "The industry stays on track with FDA approvals for cell and gene therapies",
+          "provider": "brave",
+          "providers": [
+            "brave"
+          ],
+          "rank": 5,
+          "retrieved_at": "2026-11-14T08:28:58.645922958+08:00"
+        },
+        {
+          "title": "From the Editors: Cell \u0026 Gene Therapy Approvals in 2024",
+          "url": "https://www.isctglobal.org/telegrafthub/blogs/ken-ip1/2025/01/16/cell-gene-therapy-approvals-in-2024",
+          "snippet": "In the USA, 7 CAR T-cell products have FDA marketing approval, and each has received marketing approval in other major healthcare markets. Unfortunately, some markets including New Zealand and emerging economies like India have not seen approval of any of these commercial products.\n\nSeven Cell and Gene Therapy products received approval by the FDA in 2024 (Amtagvi, Aucatzyl, Beqvez, Kebilidi, Ryoncil, Symvess, Tecelra). Many of these marked ‘firsts’ in the field for USA. [...] The year closed with 2 more approvals on December 19, 2024. Marking the first Mesenchymal stem cell product approval in USA, remestemcel-L-rknd (Ryoncil) was finally approved for the treatment of steroid-refractory acute graft versus host disease (SR-aGvHD) in pediatric patients 2 months of age and older. Mesoblast’s persistence in working with the FDA finally paid off adding USA to the list of countries where this product is approved. [...] To kick of the 2nd half of 2024, afamitresgene autoleucel, or afami-cel (Tecelra), from Adaptimmune LLC was approved to treat some people with metastatic synovial sarcoma, a soft tissue sarcoma. This is the first approved T-cell receptor (TCR) therapy for cancer. This therapy is only suitable for patients with specific HLA-A2 types and whose tumor expresses the MAGE-A4 antigen as determined by an FDA-approved test.",
+          "provider": "tavily",
+          "providers": [
+            "tavily"
+          ],
+          "score": 0.7439129,
+          "rank": 1,
+          "retrieved_at": "2026-11-14T08:28:59.002756908+08:00"
+        },
+        {
+          "title": "Cell and Gene Therapy in Numbers: $1.2B in Zolgensma Sales, $1.5B Yescarta Revenue, 46 FDA-Approved Therapies and $2B Strategic Deals",
+          "url": "https://ca.finance.yahoo.com/news/cell-gene-therapy-numbers-1-130000843.html",
+          "snippet": "In 2024, 9 new gene and cell therapies were approved by the FDA, including treatments for cancer, genetic disorders, and blood diseases.\n Insight: This highlights the accelerating pace at which gene and cell therapies are entering the market, reflecting their potential to treat diseases that were previously difficult to address.\n\nFDA Approval Breakdown (CAR-T Therapies) [...] |  |  |\n --- |\n| Regulatory Source | Data Point |\n| U.S. FDA — OTAT | Approved Cell \u0026 Gene Therapy Products list by FDA. |\n| Bioinformant FDA List | 46 FDA-approved cell \u0026 gene therapies in the U.S. |\n| ASGCT 2025 Landscape | 36 gene therapies approved globally, 71 non-genetically modified cell therapies. |\n| FDA Approval Trends | 9 new FDA CGT products in 2024, including cancer and genetic disorder targets. |\n\nFDA - U.S. Regulatory Landscape [...] |  |  |\n --- |\n| Category | Count/Number |\n| Total FDA-Approved CGT products (U.S.) | 46 products |\n| Approved Gene Therapies (Global) | 36 products |\n| CAR-T Therapies (FDA) | 7 distinct CAR-T products |\n| Umbilical Cord Cell Therapies (U.S.) | 9 products |\n\n|  |  |\n --- |\n| Therapy/Product | Reported Revenue / Scale |\n| Zolgensma (Novartis) | $1.2B (gene therapy sales) |\n| Yescarta (Gilead/Kite) | $1.498B (CAR-T sales) |\n| Abecma (BMS/2seventy bio) | $242M (2024) |",
+          "provider": "tavily",
+          "providers": [
+            "tavily"
+          ],
+          "score": 0.71671456,
+          "rank": 2,
+          "retrieved_at": "2026-11-14T08:28:59.002757698+08:00"
+        },
+        {
+          "title": "Watershed year of cell and gene therapy (CGT): A review of 2024 CGT approvals - ScienceDirect",
+          "url": "https://www.sciencedirect.com/science/article/abs/pii/S0304383525005506",
+          "snippet": "### Comparative analysis of FDA and NMPA CGTs’ approvals\n\n### Challenges and opportunities in CGTs’ development\n\n### Conclusion\n\n### CRediT authorship contribution statement\n\n### Funding\n\n## Declaration of competing interest\n\n## Acknowledgments\n\n## References (118)\n\n### Induced pluripotent stem cell-derived engineered T cells, natural killer cells, macrophages, and dendritic cells in immunotherapy\n\n### Trends Biotechnol.\n\n### Challenges in scaling up AAV-based gene therapy manufacturing [...] Elsevier logo\nCancer Letters\n\n## Cancer Letters\n\n### Published by\n\nSociety Logo\n\n# Review Articles Watershed year of cell and gene therapy (CGT): A review of 2024 CGT approvals\n\n## Article preview\n\n## Highlights\n\n## Abstract\n\n## Keywords\n\n## Introduction\n\n## Organizational access\n\n### Other access options\n\n## Section snippets\n\n### Translational gaps of CGTs: vigorous early development and strict regulatory policies\n\n### Overview of 2024 CGTs’ approvals [...] ### Cytotherapy\n\n### Afamitresgene autoleucel for advanced synovial sarcoma and myxoid round cell liposarcoma (SPEARHEAD-1): an international, open-label, phase 2 trial\n\n### Lancet (London, England)\n\n### Kebilidi (eladocagene exuparvovec-tneq)\n\n### Clin Ther\n\n### Efficacy outcomes and characteristics of patients with multiple myeloma (MM) who achieved sustained minimal residual disease negativity after treatment with equecabtagene autoleucel (Eque-cel, CT103A) in Fumanba-1\n\n### Blood",
+          "provider": "tavily",
+          "providers": [
+            "tavily"
+          ],
+          "score": 0.3915804,
+          "rank": 3,
+          "retrieved_at": "2026-11-14T08:28:59.002757862+08:00"
+        },
+        {
+          "title": "FDA Approves First Gene Therapies to Treat Patients with Sickle Cell Disease | FDA",
+          "url": "https://www.fda.gov/news-events/press-announcements/fda-approves-first-gene-therapies-treat-patients-sickle-cell-disease",
+          "snippet": "Today, the U.S. Food and Drug Administration approved two milestone treatments, Casgevy and Lyfgenia, representing the first cell-based gene therapies for the treatment of sickle cell disease (SCD) in patients 12 years and older. Additionally, one of these therapies, Casgevy, is the first FDA-approved treatment to utilize a type of novel genome editing technology, signaling an innovative advancement in the field of gene therapy. [...] Casgevy, a cell-based gene therapy, is approved for the treatment of sickle cell disease in patients 12 years of age and older with recurrent vaso-occlusive crises. Casgevy is the first FDA-approved therapy utilizing CRISPR/Cas9, a type of genome editing technology. Patients’ hematopoietic (blood) stem cells are modified by genome editing using CRISPR/Cas9 technology. [...] The FDA granted approval of Casgevy to Vertex Pharmaceuticals Inc. and approval of Lyfgenia to Bluebird Bio Inc.\n\n###",
+          "provider": "tavily",
+          "providers": [
+            "tavily"
+          ],
+          "score": 0.30580097,
+          "rank": 5,
+          "retrieved_at": "2026-11-14T08:28:59.002758193+08:00"
+        }
+      ],
+      "duration": 0
+    },
+    {
+      "query": "longevity reprogramming Yamanaka factor 2024",
+      "fetched_count": 10,
+      "unique_count": 10,
+      "count": 10,
+      "provider_stats": [
+        {
+          "provider": "brave",
+          "result_count": 5,
+          "results": [
+            {
+              "title": "The long and winding road of reprogramming-induced rejuvenation | Nature Communications",
+              "url": "https://www.nature.com/articles/s41467-024-46020-5",
+              "snippet": "\u003cstrong\u003eReducing the biological age of the organism may be assisted by reducing the age of its cells\u003c/strong\u003e - an approach exemplified by partial cell reprogramming through the expression of Yamanaka factors or exposure to chemical cocktails.",
+              "provider": "brave",
+              "providers": [
+                "brave"
+              ],
+              "rank": 1,
+              "retrieved_at": "2026-11-14T08:28:58.781440532+08:00"
+            },
+            {
+              "title": "Gene Therapy-Mediated Partial Reprogramming Extends Lifespan and Reverses Age-Related Changes in Aged Mice - PubMed",
+              "url": "https://pubmed.ncbi.nlm.nih.gov/38381405/",
+              "snippet": "Recent studies have demonstrated that partial reprogramming using the Yamanaka factors (or a subset; OCT4, SOX2, and KLF4; OSK) \u003cstrong\u003ecan reverse age-related changes in vitro and in vivo\u003c/strong\u003e.",
+              "provider": "brave",
+              "providers": [
+                "brave"
+              ],
+              "rank": 2,
+              "retrieved_at": "2026-11-14T08:28:58.781441149+08:00"
+            },
+            {
+              "title": "Gene Therapy-Mediated Partial Reprogramming Extends ...",
+              "url": "https://storage.prod.researchhub.com/uploads/papers/2024/02/24/macip-et-al-2024-gene-therapy-mediated-partial-reprogramming-extends-lifespan-and-reverses-age-related-changes-in-aged.pdf",
+              "snippet": "optimal function. Recent studies have demonstrated that partial reprogramming using the Yamanaka factors (or a",
+              "provider": "brave",
+              "providers": [
+                "brave"
+              ],
+              "rank": 3,
+              "retrieved_at": "2026-11-14T08:28:58.781441251+08:00"
+            },
+            {
+              "title": "A Review of the Present State of Epigenetic Reprogramming to Treat Aging – Fight Aging!",
+              "url": "https://www.fightaging.org/archives/2025/10/a-review-of-the-present-state-of-epigenetic-reprogramming-to-treat-aging/",
+              "snippet": "What is known as partial reprogramming involves \u003cstrong\u003eexposing cells to the Yamanaka factors for long enough to produce this desirable outcome of epigenetic rejuvenation, but not long enough to turn cells into induced pluripotent stem cells\u003c/strong\u003e.",
+              "provider": "brave",
+              "providers": [
+                "brave"
+              ],
+              "rank": 4,
+              "retrieved_at": "2026-11-14T08:28:58.781441353+08:00"
+            },
+            {
+              "title": "In vivo cyclic overexpression of Yamanaka factors restricted to neurons reverses age-associated phenotypes and enhances memory performance | Communications Biology",
+              "url": "https://www.nature.com/articles/s42003-024-06328-w",
+              "snippet": "Communications Biology volume 7, ... years, \u003cstrong\u003ethere has been success in partially reprogramming peripheral organ cells using cyclic Yamanaka transcription factor (YF) expression, resulting in the reversal of age-related pathologies\u003c/strong\u003e...",
+              "provider": "brave",
+              "providers": [
+                "brave"
+              ],
+              "rank": 5,
+              "retrieved_at": "2026-11-14T08:28:58.781441546+08:00"
+            }
+          ],
+          "duration": 2392318223
+        },
+        {
+          "provider": "tavily",
+          "result_count": 5,
+          "results": [
+            {
+              "title": "15K views · 260 reactions | Yamanaka factors have changed the way scientists think about cellular aging and regeneration.\nDiscovered by Nobel Prize-winning scientist Shinya Yamanaka, these four factors can reprogram mature cells into a pluripotent, stem cell-like state, demonstrating that cellular identity is not necessarily irreversible.\nThe discovery opened new areas of research in regenerative medicine and longevity, including the possibility of restoring some functions associated with younger cells.\nThese approaches remain largely experimental and are not currently used to reverse aging in humans. Researchers are also studying whether interventions such as nutrition and fasting may influence related cellular repair and regeneration pathways.\nFor more information, watch the documentary “Fasting \u0026 the Longevity Revolution” on demand (EN/IT):\nhttps://www.fastingandthelongevityrevolution.com/\nLink in bio on Instagram.\n#ProfValterLongo #YamanakaFactors #HealthyAging #fastingmimickingdiet #fastingandthelongevityrevolution | Prof. Valter Longo",
+              "url": "https://www.facebook.com/profvalterlongo/posts/yamanaka-factors-have-changed-the-way-scientists-think-about-cellular-aging-and-/1660440242112332",
+              "snippet": "Yamanaka factors have changed the way scientists think about cellular aging and regeneration. Discovered by Nobel Prize-winning scientist Shinya Yamanaka, these four factors can reprogram mature cells into a pluripotent, stem cell-like state, demonstrating that cellular identity is not necessarily irreversible. The discovery opened new areas of research in regenerative medicine and longevity, including the possibility of restoring some functions associated with younger cells. These approaches [...] #prevention #longevity [...] These approaches remain largely experimental and are not currently used to reverse aging in humans. Researchers are also studying whether interventions such as nutrition and fasting may influence related cellular repair and regeneration pathways. For more information, watch the documentary “Fasting \u0026 the Longevity Revolution” on demand (EN/IT):  Link in bio on Instagram. #ProfValterLongo #YamanakaFactors #HealthyAging #fastingmimickingdiet #fastingandthelongevityrevolution",
+              "provider": "tavily",
+              "providers": [
+                "tavily"
+              ],
+              "score": 0.6491339,
+              "rank": 1,
+              "retrieved_at": "2026-11-14T08:28:59.110587387+08:00"
+            },
+            {
+              "title": "Yamanaka Factors And Cellular Reprogramming | Lifespan Research Institute",
+              "url": "https://lifespan.io/topic/yamanaka-factors",
+              "snippet": "The researchers noted that the cells had a higher growth rate than the aged cells that they had been reprogrammed from; they also had longer telomeres as well as mitochondria that behaved in a youthful manner and were no longer dysfunctional. In other words, reprogramming the cells reversed some of the aspects of aging and rolled the cells back to a similar state as during development.\n\n## Yamanaka factors appear to reverse epigenetic aging [...] They used the Yamanaka factors to reprogram adult mouse fibroblasts (connective tissue cells) back to a state called pluripotency, in which the cell behaves like an embryonic stem cell and can become any other cell type in the body.\n\nThis discovery paved the way for research into how these Yamanaka factors might be used for cellular rejuvenation and a potential way to combat age-related diseases.\n\n## Yamanaka factors for cellular and animal rejuvenation [...] They allowed the Yamanaka factors to be transiently expressed by including doxycycline in the water for two days then removed it so that the OSKM genes were silenced again. The mice then had a five-day rest period before another two days of exposure to doxycycline; this cycle was repeated for the duration of the study.\n\n## Partial cellular reprogramming",
+              "provider": "tavily",
+              "providers": [
+                "tavily"
+              ],
+              "score": 0.6387226,
+              "rank": 2,
+              "retrieved_at": "2026-11-14T08:28:59.110588232+08:00"
+            },
+            {
+              "title": "The Emergence of Cellular Reprogramming: True Age Reversal Technology",
+              "url": "https://nad.com/news/cellular-reprogramming-age-reversal-technology",
+              "snippet": "Following the progeria mice studies, in early 2023, Rejuvenate Bio was the first to extend the lifespan of naturally aged mice with reprogramming. Because all four Yamanaka factors had been shown to cause tumor growth in normal mice, the Rejuvenate Bio researchers used only three (Oct3/3, Sox2, Klf4 [OSK]). Importantly, they used gene therapy methods to deliver the Yamanaka factors, technology that has already been used on humans (with other genes).\n\n#### Reprogramming Reverses Aging [...] Progeria mice model a human disease called Hutchinson-Gilford progeria syndrome, which causes premature aging. The Salk researchers bred progeria mice with mice genetically modified to carry Yamanaka factors, resulting in prolonged lifespan. Reprogramming also reversed signs of aging like elevated heart rate and skin thinning. [...] Japanese scientist Dr. Shinya Yamanaka won the Nobel Prize in Physiology or Medicine in 2012 for discovering how to turn normal mouse cells into stem cells00976-7#secd138397e890). He did so by forcibly activating a set of four genes (Oct3/3, Sox2, Klf4, and c-Myc) now called “Yamanaka factors.” It wasn’t too long before this cellular reprogramming technology was applied to age reversal experiments.\n\n### How Does Cellular Reprogramming Work?\n\n#### Biological Clocks",
+              "provider": "tavily",
+              "providers": [
+                "tavily"
+              ],
+              "score": 0.6268098,
+              "rank": 3,
+              "retrieved_at": "2026-11-14T08:28:59.110588401+08:00"
+            },
+            {
+              "title": "Reversing age by reprogramming gene expression networks",
+              "url": "https://wyss.harvard.edu/news/reversing-age-by-reprogramming-gene-expression-networks",
+              "snippet": "In 2006, Shinya Yamanaka’s Nobel Prize-winning discovery that the overexpression of four genes, the “Yamanaka factors,” can reprogram most mature cell types back to an undifferentiated, pluripotent ground state was a milestone in aging research. Interestingly, when expressed only in short bursts, the Yamanaka factors can also partially reprogram old cells back to a more youthful state, reversing multiple hallmarks of aging while maintaining their specialized functions. This and other insights [...] Unfortunately, the therapeutic use of Yamanaka factors is causing concern for some researchers because their overexpression also raises the risk of cancer formation. Researchers have therefore been hunting other factors for rejuvenating aging tissues in safer and more controllable ways. However, “in reprogramming, there is a fundamental tradeoff between rejuvenation and cell identity; achieving one without losing the other requires walking a fine line,” said Alex Plesa, Ph.D., the first",
+              "provider": "tavily",
+              "providers": [
+                "tavily"
+              ],
+              "score": 0.58699644,
+              "rank": 4,
+              "retrieved_at": "2026-11-14T08:28:59.110588533+08:00"
+            },
+            {
+              "title": "Shinya Yamanaka Made Cells Young Again. Can That Reverse Aging?",
+              "url": "https://time.com/collection/longevity-leaders/2026/shinya-yamanaka",
+              "snippet": "We may be at just the start of how Yamanaka’s discovery transforms human health. If diseased or injured cells can be replaced, then why not reprogram aging ones to become youthful and vigorous again? It is one of the most actively researched areas in the longevity field. Scientists are finding that it may not even be necessary to reprogram older cells all the way back to an embryonic, blank-slate state; even partially reprogramming them could rejuvenate cells enough to slow some aging [...] Yamanaka is cautiously optimistic about the expansion of interest in iPS cells in the field of longevity. “I think the potential is very high, but the application of partial reprogramming may be a bit more challenging,” he says. Because they are relatively new, it isn’t clear yet whether reprogrammed cells are exactly equivalent in function and safety to normally developed adult cells, so Yamanaka continues to study the process in depth. He splits his time between CiRA and his lab at the [...] to slow some aging processes. The hope is that one day, aging itself may be “treatable” with fresh sets of cells and tissues that work like decades-younger versions of themselves. “It’s a very active area [of research],” Yamanaka says. “And I think partial reprogramming is a very powerful potential way to live healthier and longer.”",
+              "provider": "tavily",
+              "providers": [
+                "tavily"
+              ],
+              "score": 0.5808871,
+              "rank": 5,
+              "retrieved_at": "2026-11-14T08:28:59.110588678+08:00"
+            }
+          ],
+          "duration": 350
+        }
+      ],
+      "results": [
+        {
+          "title": "The long and winding road of reprogramming-induced rejuvenation | Nature Communications",
+          "url": "https://www.nature.com/articles/s41467-024-46020-5",
+          "snippet": "\u003cstrong\u003eReducing the biological age of the organism may be assisted by reducing the age of its cells\u003c/strong\u003e - an approach exemplified by partial cell reprogramming through the expression of Yamanaka factors or exposure to chemical cocktails.",
+          "provider": "brave",
+          "providers": [
+            "brave"
+          ],
+          "rank": 1,
+          "retrieved_at": "2026-11-14T08:28:58.781440532+08:00"
+        },
+        {
+          "title": "Gene Therapy-Mediated Partial Reprogramming Extends Lifespan and Reverses Age-Related Changes in Aged Mice - PubMed",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/38381405/",
+          "snippet": "Recent studies have demonstrated that partial reprogramming using the Yamanaka factors (or a subset; OCT4, SOX2, and KLF4; OSK) \u003cstrong\u003ecan reverse age-related changes in vitro and in vivo\u003c/strong\u003e.",
+          "provider": "brave",
+          "providers": [
+            "brave"
+          ],
+          "rank": 2,
+          "retrieved_at": "2026-11-14T08:28:58.781441149+08:00"
+        },
+        {
+          "title": "Gene Therapy-Mediated Partial Reprogramming Extends ...",
+          "url": "https://storage.prod.researchhub.com/uploads/papers/2024/02/24/macip-et-al-2024-gene-therapy-mediated-partial-reprogramming-extends-lifespan-and-reverses-age-related-changes-in-aged.pdf",
+          "snippet": "optimal function. Recent studies have demonstrated that partial reprogramming using the Yamanaka factors (or a",
+          "provider": "brave",
+          "providers": [
+            "brave"
+          ],
+          "rank": 3,
+          "retrieved_at": "2026-11-14T08:28:58.781441251+08:00"
+        },
+        {
+          "title": "A Review of the Present State of Epigenetic Reprogramming to Treat Aging – Fight Aging!",
+          "url": "https://www.fightaging.org/archives/2025/10/a-review-of-the-present-state-of-epigenetic-reprogramming-to-treat-aging/",
+          "snippet": "What is known as partial reprogramming involves \u003cstrong\u003eexposing cells to the Yamanaka factors for long enough to produce this desirable outcome of epigenetic rejuvenation, but not long enough to turn cells into induced pluripotent stem cells\u003c/strong\u003e.",
+          "provider": "brave",
+          "providers": [
+            "brave"
+          ],
+          "rank": 4,
+          "retrieved_at": "2026-11-14T08:28:58.781441353+08:00"
+        },
+        {
+          "title": "In vivo cyclic overexpression of Yamanaka factors restricted to neurons reverses age-associated phenotypes and enhances memory performance | Communications Biology",
+          "url": "https://www.nature.com/articles/s42003-024-06328-w",
+          "snippet": "Communications Biology volume 7, ... years, \u003cstrong\u003ethere has been success in partially reprogramming peripheral organ cells using cyclic Yamanaka transcription factor (YF) expression, resulting in the reversal of age-related pathologies\u003c/strong\u003e...",
+          "provider": "brave",
+          "providers": [
+            "brave"
+          ],
+          "rank": 5,
+          "retrieved_at": "2026-11-14T08:28:58.781441546+08:00"
+        },
+        {
+          "title": "15K views · 260 reactions | Yamanaka factors have changed the way scientists think about cellular aging and regeneration.\nDiscovered by Nobel Prize-winning scientist Shinya Yamanaka, these four factors can reprogram mature cells into a pluripotent, stem cell-like state, demonstrating that cellular identity is not necessarily irreversible.\nThe discovery opened new areas of research in regenerative medicine and longevity, including the possibility of restoring some functions associated with younger cells.\nThese approaches remain largely experimental and are not currently used to reverse aging in humans. Researchers are also studying whether interventions such as nutrition and fasting may influence related cellular repair and regeneration pathways.\nFor more information, watch the documentary “Fasting \u0026 the Longevity Revolution” on demand (EN/IT):\nhttps://www.fastingandthelongevityrevolution.com/\nLink in bio on Instagram.\n#ProfValterLongo #YamanakaFactors #HealthyAging #fastingmimickingdiet #fastingandthelongevityrevolution | Prof. Valter Longo",
+          "url": "https://www.facebook.com/profvalterlongo/posts/yamanaka-factors-have-changed-the-way-scientists-think-about-cellular-aging-and-/1660440242112332",
+          "snippet": "Yamanaka factors have changed the way scientists think about cellular aging and regeneration. Discovered by Nobel Prize-winning scientist Shinya Yamanaka, these four factors can reprogram mature cells into a pluripotent, stem cell-like state, demonstrating that cellular identity is not necessarily irreversible. The discovery opened new areas of research in regenerative medicine and longevity, including the possibility of restoring some functions associated with younger cells. These approaches [...] #prevention #longevity [...] These approaches remain largely experimental and are not currently used to reverse aging in humans. Researchers are also studying whether interventions such as nutrition and fasting may influence related cellular repair and regeneration pathways. For more information, watch the documentary “Fasting \u0026 the Longevity Revolution” on demand (EN/IT):  Link in bio on Instagram. #ProfValterLongo #YamanakaFactors #HealthyAging #fastingmimickingdiet #fastingandthelongevityrevolution",
+          "provider": "tavily",
+          "providers": [
+            "tavily"
+          ],
+          "score": 0.6491339,
+          "rank": 1,
+          "retrieved_at": "2026-11-14T08:28:59.110587387+08:00"
+        },
+        {
+          "title": "Yamanaka Factors And Cellular Reprogramming | Lifespan Research Institute",
+          "url": "https://lifespan.io/topic/yamanaka-factors",
+          "snippet": "The researchers noted that the cells had a higher growth rate than the aged cells that they had been reprogrammed from; they also had longer telomeres as well as mitochondria that behaved in a youthful manner and were no longer dysfunctional. In other words, reprogramming the cells reversed some of the aspects of aging and rolled the cells back to a similar state as during development.\n\n## Yamanaka factors appear to reverse epigenetic aging [...] They used the Yamanaka factors to reprogram adult mouse fibroblasts (connective tissue cells) back to a state called pluripotency, in which the cell behaves like an embryonic stem cell and can become any other cell type in the body.\n\nThis discovery paved the way for research into how these Yamanaka factors might be used for cellular rejuvenation and a potential way to combat age-related diseases.\n\n## Yamanaka factors for cellular and animal rejuvenation [...] They allowed the Yamanaka factors to be transiently expressed by including doxycycline in the water for two days then removed it so that the OSKM genes were silenced again. The mice then had a five-day rest period before another two days of exposure to doxycycline; this cycle was repeated for the duration of the study.\n\n## Partial cellular reprogramming",
+          "provider": "tavily",
+          "providers": [
+            "tavily"
+          ],
+          "score": 0.6387226,
+          "rank": 2,
+          "retrieved_at": "2026-11-14T08:28:59.110588232+08:00"
+        },
+        {
+          "title": "The Emergence of Cellular Reprogramming: True Age Reversal Technology",
+          "url": "https://nad.com/news/cellular-reprogramming-age-reversal-technology",
+          "snippet": "Following the progeria mice studies, in early 2023, Rejuvenate Bio was the first to extend the lifespan of naturally aged mice with reprogramming. Because all four Yamanaka factors had been shown to cause tumor growth in normal mice, the Rejuvenate Bio researchers used only three (Oct3/3, Sox2, Klf4 [OSK]). Importantly, they used gene therapy methods to deliver the Yamanaka factors, technology that has already been used on humans (with other genes).\n\n#### Reprogramming Reverses Aging [...] Progeria mice model a human disease called Hutchinson-Gilford progeria syndrome, which causes premature aging. The Salk researchers bred progeria mice with mice genetically modified to carry Yamanaka factors, resulting in prolonged lifespan. Reprogramming also reversed signs of aging like elevated heart rate and skin thinning. [...] Japanese scientist Dr. Shinya Yamanaka won the Nobel Prize in Physiology or Medicine in 2012 for discovering how to turn normal mouse cells into stem cells00976-7#secd138397e890). He did so by forcibly activating a set of four genes (Oct3/3, Sox2, Klf4, and c-Myc) now called “Yamanaka factors.” It wasn’t too long before this cellular reprogramming technology was applied to age reversal experiments.\n\n### How Does Cellular Reprogramming Work?\n\n#### Biological Clocks",
+          "provider": "tavily",
+          "providers": [
+            "tavily"
+          ],
+          "score": 0.6268098,
+          "rank": 3,
+          "retrieved_at": "2026-11-14T08:28:59.110588401+08:00"
+        },
+        {
+          "title": "Reversing age by reprogramming gene expression networks",
+          "url": "https://wyss.harvard.edu/news/reversing-age-by-reprogramming-gene-expression-networks",
+          "snippet": "In 2006, Shinya Yamanaka’s Nobel Prize-winning discovery that the overexpression of four genes, the “Yamanaka factors,” can reprogram most mature cell types back to an undifferentiated, pluripotent ground state was a milestone in aging research. Interestingly, when expressed only in short bursts, the Yamanaka factors can also partially reprogram old cells back to a more youthful state, reversing multiple hallmarks of aging while maintaining their specialized functions. This and other insights [...] Unfortunately, the therapeutic use of Yamanaka factors is causing concern for some researchers because their overexpression also raises the risk of cancer formation. Researchers have therefore been hunting other factors for rejuvenating aging tissues in safer and more controllable ways. However, “in reprogramming, there is a fundamental tradeoff between rejuvenation and cell identity; achieving one without losing the other requires walking a fine line,” said Alex Plesa, Ph.D., the first",
+          "provider": "tavily",
+          "providers": [
+            "tavily"
+          ],
+          "score": 0.58699644,
+          "rank": 4,
+          "retrieved_at": "2026-11-14T08:28:59.110588533+08:00"
+        },
+        {
+          "title": "Shinya Yamanaka Made Cells Young Again. Can That Reverse Aging?",
+          "url": "https://time.com/collection/longevity-leaders/2026/shinya-yamanaka",
+          "snippet": "We may be at just the start of how Yamanaka’s discovery transforms human health. If diseased or injured cells can be replaced, then why not reprogram aging ones to become youthful and vigorous again? It is one of the most actively researched areas in the longevity field. Scientists are finding that it may not even be necessary to reprogram older cells all the way back to an embryonic, blank-slate state; even partially reprogramming them could rejuvenate cells enough to slow some aging [...] Yamanaka is cautiously optimistic about the expansion of interest in iPS cells in the field of longevity. “I think the potential is very high, but the application of partial reprogramming may be a bit more challenging,” he says. Because they are relatively new, it isn’t clear yet whether reprogrammed cells are exactly equivalent in function and safety to normally developed adult cells, so Yamanaka continues to study the process in depth. He splits his time between CiRA and his lab at the [...] to slow some aging processes. The hope is that one day, aging itself may be “treatable” with fresh sets of cells and tissues that work like decades-younger versions of themselves. “It’s a very active area [of research],” Yamanaka says. “And I think partial reprogramming is a very powerful potential way to live healthier and longer.”",
+          "provider": "tavily",
+          "providers": [
+            "tavily"
+          ],
+          "score": 0.5808871,
+          "rank": 5,
+          "retrieved_at": "2026-11-14T08:28:59.110588678+08:00"
+        }
+      ],
+      "duration": 0
+    }
+  ],
+  "results": [
+    {
+      "title": "Approved Cellular and Gene Therapy Products | FDA",
+      "url": "https://www.fda.gov/vaccines-blood-biologics/cellular-gene-therapy-products/approved-cellular-and-gene-therapy-products",
+      "snippet": "Listing of licensed and approved products from the Office of Therapeutic Products (OTP).",
+      "provider": "brave",
+      "providers": [
+        "brave",
+        "tavily"
+      ],
+      "rank": 1,
+      "retrieved_at": "2026-11-14T08:28:58.645921975+08:00"
+    },
+    {
+      "title": "List of U.S. FDA Approved Cell and Gene Therapy Products (46) | BioInformant",
+      "url": "https://bioinformant.com/u-s-fda-approved-cell-and-gene-therapies/",
+      "snippet": "Below is a list of all known cell and gene therapy products that have been licensed by the Office of Tissues and Advanced Therapies (OTAT), a division of the U.S. FDA. At present, \u003cstrong\u003e46 cell and gene therapies\u003c/strong\u003e have been approved within the U.S.",
+      "provider": "brave",
+      "providers": [
+        "brave"
+      ],
+      "rank": 2,
+      "retrieved_at": "2026-11-14T08:28:58.64592245+08:00"
+    },
+    {
+      "title": "Current FDA Approved Cell \u0026 Gene Therapies – Mirus Bio",
+      "url": "https://www.mirusbio.com/fda-approved-gene-cell-therapies/",
+      "snippet": "As of this writing, that makes \u003cstrong\u003e37\u003c/strong\u003e different cell and gene therapies that are licensed for use by the United States FDA. We will continue to update throughout 2024!",
+      "provider": "brave",
+      "providers": [
+        "brave"
+      ],
+      "rank": 3,
+      "retrieved_at": "2026-11-14T08:28:58.645922687+08:00"
+    },
+    {
+      "title": "2024 Breakthrough: 9 New Cell and Gene Therapies Approvals",
+      "url": "https://www.biopharmiq.com/post/2024-breakthrough-9-new-cell-and-gene-therapies-approvals",
+      "snippet": "In 2024, new Cell and gene therapies (CGT) continued to make there way to the market, with the FDA approving \u003cstrong\u003enine innovative products\u003c/strong\u003e in 2024 (FIG. 1). These therapies include stem cell therapies, gene therapi",
+      "provider": "brave",
+      "providers": [
+        "brave"
+      ],
+      "rank": 4,
+      "retrieved_at": "2026-11-14T08:28:58.645922849+08:00"
+    },
+    {
+      "title": "FDA approvals for cell and gene therapies stay on track | Cellgenetherapyreview.com",
+      "url": "https://www.cellgenetherapyreview.com/3975-Featured-Articles/616327-Regulatory-recap-2024/",
+      "snippet": "The industry stays on track with FDA approvals for cell and gene therapies",
+      "provider": "brave",
+      "providers": [
+        "brave"
+      ],
+      "rank": 5,
+      "retrieved_at": "2026-11-14T08:28:58.645922958+08:00"
+    },
+    {
+      "title": "From the Editors: Cell \u0026 Gene Therapy Approvals in 2024",
+      "url": "https://www.isctglobal.org/telegrafthub/blogs/ken-ip1/2025/01/16/cell-gene-therapy-approvals-in-2024",
+      "snippet": "In the USA, 7 CAR T-cell products have FDA marketing approval, and each has received marketing approval in other major healthcare markets. Unfortunately, some markets including New Zealand and emerging economies like India have not seen approval of any of these commercial products.\n\nSeven Cell and Gene Therapy products received approval by the FDA in 2024 (Amtagvi, Aucatzyl, Beqvez, Kebilidi, Ryoncil, Symvess, Tecelra). Many of these marked ‘firsts’ in the field for USA. [...] The year closed with 2 more approvals on December 19, 2024. Marking the first Mesenchymal stem cell product approval in USA, remestemcel-L-rknd (Ryoncil) was finally approved for the treatment of steroid-refractory acute graft versus host disease (SR-aGvHD) in pediatric patients 2 months of age and older. Mesoblast’s persistence in working with the FDA finally paid off adding USA to the list of countries where this product is approved. [...] To kick of the 2nd half of 2024, afamitresgene autoleucel, or afami-cel (Tecelra), from Adaptimmune LLC was approved to treat some people with metastatic synovial sarcoma, a soft tissue sarcoma. This is the first approved T-cell receptor (TCR) therapy for cancer. This therapy is only suitable for patients with specific HLA-A2 types and whose tumor expresses the MAGE-A4 antigen as determined by an FDA-approved test.",
+      "provider": "tavily",
+      "providers": [
+        "tavily"
+      ],
+      "score": 0.7439129,
+      "rank": 1,
+      "retrieved_at": "2026-11-14T08:28:59.002756908+08:00"
+    },
+    {
+      "title": "Cell and Gene Therapy in Numbers: $1.2B in Zolgensma Sales, $1.5B Yescarta Revenue, 46 FDA-Approved Therapies and $2B Strategic Deals",
+      "url": "https://ca.finance.yahoo.com/news/cell-gene-therapy-numbers-1-130000843.html",
+      "snippet": "In 2024, 9 new gene and cell therapies were approved by the FDA, including treatments for cancer, genetic disorders, and blood diseases.\n Insight: This highlights the accelerating pace at which gene and cell therapies are entering the market, reflecting their potential to treat diseases that were previously difficult to address.\n\nFDA Approval Breakdown (CAR-T Therapies) [...] |  |  |\n --- |\n| Regulatory Source | Data Point |\n| U.S. FDA — OTAT | Approved Cell \u0026 Gene Therapy Products list by FDA. |\n| Bioinformant FDA List | 46 FDA-approved cell \u0026 gene therapies in the U.S. |\n| ASGCT 2025 Landscape | 36 gene therapies approved globally, 71 non-genetically modified cell therapies. |\n| FDA Approval Trends | 9 new FDA CGT products in 2024, including cancer and genetic disorder targets. |\n\nFDA - U.S. Regulatory Landscape [...] |  |  |\n --- |\n| Category | Count/Number |\n| Total FDA-Approved CGT products (U.S.) | 46 products |\n| Approved Gene Therapies (Global) | 36 products |\n| CAR-T Therapies (FDA) | 7 distinct CAR-T products |\n| Umbilical Cord Cell Therapies (U.S.) | 9 products |\n\n|  |  |\n --- |\n| Therapy/Product | Reported Revenue / Scale |\n| Zolgensma (Novartis) | $1.2B (gene therapy sales) |\n| Yescarta (Gilead/Kite) | $1.498B (CAR-T sales) |\n| Abecma (BMS/2seventy bio) | $242M (2024) |",
+      "provider": "tavily",
+      "providers": [
+        "tavily"
+      ],
+      "score": 0.71671456,
+      "rank": 2,
+      "retrieved_at": "2026-11-14T08:28:59.002757698+08:00"
+    },
+    {
+      "title": "Watershed year of cell and gene therapy (CGT): A review of 2024 CGT approvals - ScienceDirect",
+      "url": "https://www.sciencedirect.com/science/article/abs/pii/S0304383525005506",
+      "snippet": "### Comparative analysis of FDA and NMPA CGTs’ approvals\n\n### Challenges and opportunities in CGTs’ development\n\n### Conclusion\n\n### CRediT authorship contribution statement\n\n### Funding\n\n## Declaration of competing interest\n\n## Acknowledgments\n\n## References (118)\n\n### Induced pluripotent stem cell-derived engineered T cells, natural killer cells, macrophages, and dendritic cells in immunotherapy\n\n### Trends Biotechnol.\n\n### Challenges in scaling up AAV-based gene therapy manufacturing [...] Elsevier logo\nCancer Letters\n\n## Cancer Letters\n\n### Published by\n\nSociety Logo\n\n# Review Articles Watershed year of cell and gene therapy (CGT): A review of 2024 CGT approvals\n\n## Article preview\n\n## Highlights\n\n## Abstract\n\n## Keywords\n\n## Introduction\n\n## Organizational access\n\n### Other access options\n\n## Section snippets\n\n### Translational gaps of CGTs: vigorous early development and strict regulatory policies\n\n### Overview of 2024 CGTs’ approvals [...] ### Cytotherapy\n\n### Afamitresgene autoleucel for advanced synovial sarcoma and myxoid round cell liposarcoma (SPEARHEAD-1): an international, open-label, phase 2 trial\n\n### Lancet (London, England)\n\n### Kebilidi (eladocagene exuparvovec-tneq)\n\n### Clin Ther\n\n### Efficacy outcomes and characteristics of patients with multiple myeloma (MM) who achieved sustained minimal residual disease negativity after treatment with equecabtagene autoleucel (Eque-cel, CT103A) in Fumanba-1\n\n### Blood",
+      "provider": "tavily",
+      "providers": [
+        "tavily"
+      ],
+      "score": 0.3915804,
+      "rank": 3,
+      "retrieved_at": "2026-11-14T08:28:59.002757862+08:00"
+    },
+    {
+      "title": "FDA Approves First Gene Therapies to Treat Patients with Sickle Cell Disease | FDA",
+      "url": "https://www.fda.gov/news-events/press-announcements/fda-approves-first-gene-therapies-treat-patients-sickle-cell-disease",
+      "snippet": "Today, the U.S. Food and Drug Administration approved two milestone treatments, Casgevy and Lyfgenia, representing the first cell-based gene therapies for the treatment of sickle cell disease (SCD) in patients 12 years and older. Additionally, one of these therapies, Casgevy, is the first FDA-approved treatment to utilize a type of novel genome editing technology, signaling an innovative advancement in the field of gene therapy. [...] Casgevy, a cell-based gene therapy, is approved for the treatment of sickle cell disease in patients 12 years of age and older with recurrent vaso-occlusive crises. Casgevy is the first FDA-approved therapy utilizing CRISPR/Cas9, a type of genome editing technology. Patients’ hematopoietic (blood) stem cells are modified by genome editing using CRISPR/Cas9 technology. [...] The FDA granted approval of Casgevy to Vertex Pharmaceuticals Inc. and approval of Lyfgenia to Bluebird Bio Inc.\n\n###",
+      "provider": "tavily",
+      "providers": [
+        "tavily"
+      ],
+      "score": 0.30580097,
+      "rank": 5,
+      "retrieved_at": "2026-11-14T08:28:59.002758193+08:00"
+    },
+    {
+      "title": "The long and winding road of reprogramming-induced rejuvenation | Nature Communications",
+      "url": "https://www.nature.com/articles/s41467-024-46020-5",
+      "snippet": "\u003cstrong\u003eReducing the biological age of the organism may be assisted by reducing the age of its cells\u003c/strong\u003e - an approach exemplified by partial cell reprogramming through the expression of Yamanaka factors or exposure to chemical cocktails.",
+      "provider": "brave",
+      "providers": [
+        "brave"
+      ],
+      "rank": 1,
+      "retrieved_at": "2026-11-14T08:28:58.781440532+08:00"
+    },
+    {
+      "title": "Gene Therapy-Mediated Partial Reprogramming Extends Lifespan and Reverses Age-Related Changes in Aged Mice - PubMed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/38381405/",
+      "snippet": "Recent studies have demonstrated that partial reprogramming using the Yamanaka factors (or a subset; OCT4, SOX2, and KLF4; OSK) \u003cstrong\u003ecan reverse age-related changes in vitro and in vivo\u003c/strong\u003e.",
+      "provider": "brave",
+      "providers": [
+        "brave"
+      ],
+      "rank": 2,
+      "retrieved_at": "2026-11-14T08:28:58.781441149+08:00"
+    },
+    {
+      "title": "Gene Therapy-Mediated Partial Reprogramming Extends ...",
+      "url": "https://storage.prod.researchhub.com/uploads/papers/2024/02/24/macip-et-al-2024-gene-therapy-mediated-partial-reprogramming-extends-lifespan-and-reverses-age-related-changes-in-aged.pdf",
+      "snippet": "optimal function. Recent studies have demonstrated that partial reprogramming using the Yamanaka factors (or a",
+      "provider": "brave",
+      "providers": [
+        "brave"
+      ],
+      "rank": 3,
+      "retrieved_at": "2026-11-14T08:28:58.781441251+08:00"
+    },
+    {
+      "title": "A Review of the Present State of Epigenetic Reprogramming to Treat Aging – Fight Aging!",
+      "url": "https://www.fightaging.org/archives/2025/10/a-review-of-the-present-state-of-epigenetic-reprogramming-to-treat-aging/",
+      "snippet": "What is known as partial reprogramming involves \u003cstrong\u003eexposing cells to the Yamanaka factors for long enough to produce this desirable outcome of epigenetic rejuvenation, but not long enough to turn cells into induced pluripotent stem cells\u003c/strong\u003e.",
+      "provider": "brave",
+      "providers": [
+        "brave"
+      ],
+      "rank": 4,
+      "retrieved_at": "2026-11-14T08:28:58.781441353+08:00"
+    },
+    {
+      "title": "In vivo cyclic overexpression of Yamanaka factors restricted to neurons reverses age-associated phenotypes and enhances memory performance | Communications Biology",
+      "url": "https://www.nature.com/articles/s42003-024-06328-w",
+      "snippet": "Communications Biology volume 7, ... years, \u003cstrong\u003ethere has been success in partially reprogramming peripheral organ cells using cyclic Yamanaka transcription factor (YF) expression, resulting in the reversal of age-related pathologies\u003c/strong\u003e...",
+      "provider": "brave",
+      "providers": [
+        "brave"
+      ],
+      "rank": 5,
+      "retrieved_at": "2026-11-14T08:28:58.781441546+08:00"
+    },
+    {
+      "title": "15K views · 260 reactions | Yamanaka factors have changed the way scientists think about cellular aging and regeneration.\nDiscovered by Nobel Prize-winning scientist Shinya Yamanaka, these four factors can reprogram mature cells into a pluripotent, stem cell-like state, demonstrating that cellular identity is not necessarily irreversible.\nThe discovery opened new areas of research in regenerative medicine and longevity, including the possibility of restoring some functions associated with younger cells.\nThese approaches remain largely experimental and are not currently used to reverse aging in humans. Researchers are also studying whether interventions such as nutrition and fasting may influence related cellular repair and regeneration pathways.\nFor more information, watch the documentary “Fasting \u0026 the Longevity Revolution” on demand (EN/IT):\nhttps://www.fastingandthelongevityrevolution.com/\nLink in bio on Instagram.\n#ProfValterLongo #YamanakaFactors #HealthyAging #fastingmimickingdiet #fastingandthelongevityrevolution | Prof. Valter Longo",
+      "url": "https://www.facebook.com/profvalterlongo/posts/yamanaka-factors-have-changed-the-way-scientists-think-about-cellular-aging-and-/1660440242112332",
+      "snippet": "Yamanaka factors have changed the way scientists think about cellular aging and regeneration. Discovered by Nobel Prize-winning scientist Shinya Yamanaka, these four factors can reprogram mature cells into a pluripotent, stem cell-like state, demonstrating that cellular identity is not necessarily irreversible. The discovery opened new areas of research in regenerative medicine and longevity, including the possibility of restoring some functions associated with younger cells. These approaches [...] #prevention #longevity [...] These approaches remain largely experimental and are not currently used to reverse aging in humans. Researchers are also studying whether interventions such as nutrition and fasting may influence related cellular repair and regeneration pathways. For more information, watch the documentary “Fasting \u0026 the Longevity Revolution” on demand (EN/IT):  Link in bio on Instagram. #ProfValterLongo #YamanakaFactors #HealthyAging #fastingmimickingdiet #fastingandthelongevityrevolution",
+      "provider": "tavily",
+      "providers": [
+        "tavily"
+      ],
+      "score": 0.6491339,
+      "rank": 1,
+      "retrieved_at": "2026-11-14T08:28:59.110587387+08:00"
+    },
+    {
+      "title": "Yamanaka Factors And Cellular Reprogramming | Lifespan Research Institute",
+      "url": "https://lifespan.io/topic/yamanaka-factors",
+      "snippet": "The researchers noted that the cells had a higher growth rate than the aged cells that they had been reprogrammed from; they also had longer telomeres as well as mitochondria that behaved in a youthful manner and were no longer dysfunctional. In other words, reprogramming the cells reversed some of the aspects of aging and rolled the cells back to a similar state as during development.\n\n## Yamanaka factors appear to reverse epigenetic aging [...] They used the Yamanaka factors to reprogram adult mouse fibroblasts (connective tissue cells) back to a state called pluripotency, in which the cell behaves like an embryonic stem cell and can become any other cell type in the body.\n\nThis discovery paved the way for research into how these Yamanaka factors might be used for cellular rejuvenation and a potential way to combat age-related diseases.\n\n## Yamanaka factors for cellular and animal rejuvenation [...] They allowed the Yamanaka factors to be transiently expressed by including doxycycline in the water for two days then removed it so that the OSKM genes were silenced again. The mice then had a five-day rest period before another two days of exposure to doxycycline; this cycle was repeated for the duration of the study.\n\n## Partial cellular reprogramming",
+      "provider": "tavily",
+      "providers": [
+        "tavily"
+      ],
+      "score": 0.6387226,
+      "rank": 2,
+      "retrieved_at": "2026-11-14T08:28:59.110588232+08:00"
+    },
+    {
+      "title": "The Emergence of Cellular Reprogramming: True Age Reversal Technology",
+      "url": "https://nad.com/news/cellular-reprogramming-age-reversal-technology",
+      "snippet": "Following the progeria mice studies, in early 2023, Rejuvenate Bio was the first to extend the lifespan of naturally aged mice with reprogramming. Because all four Yamanaka factors had been shown to cause tumor growth in normal mice, the Rejuvenate Bio researchers used only three (Oct3/3, Sox2, Klf4 [OSK]). Importantly, they used gene therapy methods to deliver the Yamanaka factors, technology that has already been used on humans (with other genes).\n\n#### Reprogramming Reverses Aging [...] Progeria mice model a human disease called Hutchinson-Gilford progeria syndrome, which causes premature aging. The Salk researchers bred progeria mice with mice genetically modified to carry Yamanaka factors, resulting in prolonged lifespan. Reprogramming also reversed signs of aging like elevated heart rate and skin thinning. [...] Japanese scientist Dr. Shinya Yamanaka won the Nobel Prize in Physiology or Medicine in 2012 for discovering how to turn normal mouse cells into stem cells00976-7#secd138397e890). He did so by forcibly activating a set of four genes (Oct3/3, Sox2, Klf4, and c-Myc) now called “Yamanaka factors.” It wasn’t too long before this cellular reprogramming technology was applied to age reversal experiments.\n\n### How Does Cellular Reprogramming Work?\n\n#### Biological Clocks",
+      "provider": "tavily",
+      "providers": [
+        "tavily"
+      ],
+      "score": 0.6268098,
+      "rank": 3,
+      "retrieved_at": "2026-11-14T08:28:59.110588401+08:00"
+    },
+    {
+      "title": "Reversing age by reprogramming gene expression networks",
+      "url": "https://wyss.harvard.edu/news/reversing-age-by-reprogramming-gene-expression-networks",
+      "snippet": "In 2006, Shinya Yamanaka’s Nobel Prize-winning discovery that the overexpression of four genes, the “Yamanaka factors,” can reprogram most mature cell types back to an undifferentiated, pluripotent ground state was a milestone in aging research. Interestingly, when expressed only in short bursts, the Yamanaka factors can also partially reprogram old cells back to a more youthful state, reversing multiple hallmarks of aging while maintaining their specialized functions. This and other insights [...] Unfortunately, the therapeutic use of Yamanaka factors is causing concern for some researchers because their overexpression also raises the risk of cancer formation. Researchers have therefore been hunting other factors for rejuvenating aging tissues in safer and more controllable ways. However, “in reprogramming, there is a fundamental tradeoff between rejuvenation and cell identity; achieving one without losing the other requires walking a fine line,” said Alex Plesa, Ph.D., the first",
+      "provider": "tavily",
+      "providers": [
+        "tavily"
+      ],
+      "score": 0.58699644,
+      "rank": 4,
+      "retrieved_at": "2026-11-14T08:28:59.110588533+08:00"
+    },
+    {
+      "title": "Shinya Yamanaka Made Cells Young Again. Can That Reverse Aging?",
+      "url": "https://time.com/collection/longevity-leaders/2026/shinya-yamanaka",
+      "snippet": "We may be at just the start of how Yamanaka’s discovery transforms human health. If diseased or injured cells can be replaced, then why not reprogram aging ones to become youthful and vigorous again? It is one of the most actively researched areas in the longevity field. Scientists are finding that it may not even be necessary to reprogram older cells all the way back to an embryonic, blank-slate state; even partially reprogramming them could rejuvenate cells enough to slow some aging [...] Yamanaka is cautiously optimistic about the expansion of interest in iPS cells in the field of longevity. “I think the potential is very high, but the application of partial reprogramming may be a bit more challenging,” he says. Because they are relatively new, it isn’t clear yet whether reprogrammed cells are exactly equivalent in function and safety to normally developed adult cells, so Yamanaka continues to study the process in depth. He splits his time between CiRA and his lab at the [...] to slow some aging processes. The hope is that one day, aging itself may be “treatable” with fresh sets of cells and tissues that work like decades-younger versions of themselves. “It’s a very active area [of research],” Yamanaka says. “And I think partial reprogramming is a very powerful potential way to live healthier and longer.”",
+      "provider": "tavily",
+      "providers": [
+        "tavily"
+      ],
+      "score": 0.5808871,
+      "rank": 5,
+      "retrieved_at": "2026-11-14T08:28:59.110588678+08:00"
+    },
+    {
+      "title": "A synthetic oscillatory network of transcriptional regulators - PubMed",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/10659856",
+      "snippet": "Add to Search . 2000 Jan 20;403(6767):335-8. doi: 10.1038/35002125. ... 1 Department of Molecular Biology and Physics, Princeton University, New Jersey 08544, USA. melowitz@princeton.edu ... M B Elowitz et al.",
+      "provider": "brave",
+      "providers": [
+        "brave",
+        "tavily"
+      ],
+      "rank": 1,
+      "retrieved_at": "2026-11-14T08:28:58.659150108+08:00"
+    },
+    {
+      "title": "Elowitz2000 - Repressilator | BioModels",
+      "url": "https://www.ebi.ac.uk/biomodels/BIOMD0000000012",
+      "snippet": "A synthetic oscillatory network of transcriptional regulators. Elowitz MB, Leibler S. Nature. 2000 Jan; 403(6767):335-338",
+      "provider": "brave",
+      "providers": [
+        "brave"
+      ],
+      "rank": 2,
+      "retrieved_at": "2026-11-14T08:28:58.659150512+08:00"
+    },
+    {
+      "title": "Synthetic Origins - Asimov Press",
+      "url": "https://www.asimov.press/p/synthetic-origins",
+      "snippet": "A gene encoding green fluorescent protein was placed alongside one of the three promoters, and as the engineered cells cycled from one gene to the next, they blinked between green—dark—green—dark. Elowitz had created cells that acted as living oscillators. The repressilator was published in Nature in 2000, back-to-back with another paper that reported a second kind of synthetic gene circuit, called the toggle switch.",
+      "provider": "brave",
+      "providers": [
+        "brave",
+        "tavily"
+      ],
+      "rank": 3,
+      "retrieved_at": "2026-11-14T08:28:58.659150666+08:00"
+    },
+    {
+      "title": "Repressilator - Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Repressilator",
+      "snippet": "Six differential equations were used to model the kinetics of the \u003cstrong\u003erepressilator\u003c/strong\u003e system based on protein and mRNA concentrations, as well as appropriate parameter and Hill coefficient values. In the study, \u003cstrong\u003eElowitz\u003c/strong\u003e and Leibler generated figures showing \u003cstrong\u003eoscillations\u003c/strong\u003e of repressor proteins, using ...",
+      "provider": "brave",
+      "providers": [
+        "brave",
+        "tavily"
+      ],
+      "rank": 4,
+      "retrieved_at": "2026-11-14T08:28:58.659150814+08:00"
+    },
+    {
+      "title": "© 2000 Macmillan Magazines Ltd letters to nature",
+      "url": "https://www.dna.caltech.edu/courses/cs191/paperscs191/ElowitzRepressilator2000.pdf",
+      "snippet": "operon (black boxes). b, Stability diagram for a continuous symmetric repressilator model · (Box 1). The parameter space is divided into two regions in which the steady state is stable · (top left) or unstable (bottom right). Curves A, B and C mark the boundaries between the · two regions for different parameter values: A, n  2:1, a0  0; B, n  2, a0  0; C, n  2, a0=a  10 2 3. The unstable region (A), which includes unstable regions (B) and · (C), is shaded. c, Oscillations in the levels of the three repressor proteins, as obtained by",
+      "provider": "brave",
+      "providers": [
+        "brave"
+      ],
+      "rank": 5,
+      "retrieved_at": "2026-11-14T08:28:58.659151022+08:00"
+    },
+    {
+      "title": "Simple Repressilator",
+      "url": "https://cac.cornell.edu/myers/teaching/ComputationalMethods/ComputerExercises/Repressilator/SimpleRepressilator.html",
+      "snippet": "### Procedure\n\n1. Read Elowitz and Leibler, \"A synthetic oscillatory network of transcriptional regulators\", Nature 403, 335-338, 2000.\n2. Start from the following equations of motion for the concentrations of the mRNAs m and the proteins p, and derive the reduced equations found under the heading \"Deterministic, continuous approximation\" found on p. 337 of the Repressilator paper: [...] ### Files\n\n Repressilator Exercise.\n Elowitz and Leibler, \"A synthetic oscillatory network of transcriptional regulators\", Nature 403, 335-338, 2000.\n SimpleRepressilator Hints file\n SimpleRepressilator Answer file\n\n### References\n\n Michael Elowitz and Stan Leibler, \"A synthetic oscillatory network of transcriptional regulators\", Nature 403, 335-338, 2000.\n section 19.3.3 of Physical Biology of the Cell [...] Note: The default parameter values given in the \\_\\_init\\_\\_ method for alpha, alpha0, and beta are chosen such that the Repressilator should spontaneously oscillate, rather than converge to a steady state. See Fig. 2(b) of the Repressilator paper: the X in parameter space is roughly at alpha=216, beta=5, with alpha0/alpha=0.001, and n=2. (Note that beta as defined on the y-axis of Fig. 2(b) is the inverse of that described on p. 337 of the paper, as lifetimes are proportional to the",
+      "provider": "tavily",
+      "providers": [
+        "tavily"
+      ],
+      "score": 0.6570985,
+      "rank": 2,
+      "retrieved_at": "2026-11-14T08:28:59.111039678+08:00"
+    },
+    {
+      "title": "The Making of a Gene Circuit",
+      "url": "https://press.asimov.com/articles/gene-circuit",
+      "snippet": "Elowitz’s oscillator design was made of just three genes — lacI, tetR, and cI — linked together in a negative feedback loop, reminiscent of a three-ring oscillator in electronics. Each gene encodes a repressor protein that binds to a specific DNA sequence upstream of a different repressor gene, called a promoter, and blocks RNA polymerase from transcribing that gene.3 [...] Early versions of the repressilator didn’t create a perfect rhythm in every cell. Elowitz observed oscillations of about 150 minutes, but the period varied from one cell to the next, and only around forty percent of the cells oscillated during any given movie. This variation underscored the immense challenge of coaxing thousands of individual bacterial cells to “tick” in near-unison. It also provoked the question of why a well-defined circuit, designed down to the nucleotide by a human being, [...] Before building the repressilator, Elowitz needed to understand the quantitative values of various parameters that would ensure its oscillations in the cell. He modeled the repressilator using six differential equations, a standard mathematical approach for describing how molecular concentrations change over time. Each of the three genes — lacI, tetR, and cI — makes both mRNA and a corresponding protein, so Elowitz wrote separate equations for both molecules and for each gene.",
+      "provider": "tavily",
+      "providers": [
+        "tavily"
+      ],
+      "score": 0.5952573,
+      "rank": 3,
+      "retrieved_at": "2026-11-14T08:28:59.111039923+08:00"
+    },
+    {
+      "title": "CRISPRoffT: comprehensive database of CRISPR/Cas off-targets | Nucleic Acids Research | Oxford Academic",
+      "url": "https://academic.oup.com/nar/article/53/D1/D914/7889256",
+      "snippet": "\u003cstrong\u003eCRISPRoffT integrates results of off-target analysis from 74 studies, encompassing 29 experimental prediction techniques, 368 guide sequences, 226 164 potential guide and off-target pairs and 8840 validated off-targets\u003c/strong\u003e.",
+      "provider": "brave",
+      "providers": [
+        "brave"
+      ],
+      "rank": 1,
+      "retrieved_at": "2026-11-14T08:28:58.510464376+08:00"
+    },
+    {
+      "title": "CRISPR 101: Off-Target Effects",
+      "url": "https://blog.addgene.org/crispr-101-off-target-effects",
+      "snippet": "Let’s consider several scenarios below for a CRISPR experiment which involves making specific knock-out edits in a gene(s) of interest and has an \u003cstrong\u003eaverage off-target frequency of 5%\u003c/strong\u003e.",
+      "provider": "brave",
+      "providers": [
+        "brave"
+      ],
+      "rank": 2,
+      "retrieved_at": "2026-11-14T08:28:58.51046469+08:00"
+    },
+    {
+      "title": "Measurement and clinical interpretation of CRISPR off-targets | Nature Genetics",
+      "url": "https://www.nature.com/articles/s41588-025-02428-3",
+      "snippet": "Nature Genetics - This Perspective provides a practical and clinically relevant framework rooted in benefit–risk analyses to evaluate genomic CRISPR off-targets. Such an approach is...",
+      "provider": "brave",
+      "providers": [
+        "brave"
+      ],
+      "rank": 3,
+      "retrieved_at": "2026-11-14T08:28:58.510464906+08:00"
+    },
+    {
+      "title": "Comprehensive analysis of off-target and on-target effects resulting from liver-directed CRISPR-Cas9-mediated gene targeting with AAV vectors - ScienceDirect",
+      "url": "https://www.sciencedirect.com/science/article/pii/S2329050124001815",
+      "snippet": "10.1016/j.omtm.2024.101365More actions · Comprehensive genome-wide studies are needed to assess the consequences of adeno-associated virus (AAV) vector-mediated gene editing. We evaluated CRISPR-Cas-mediated on-target and off-target effects and examined the integration of the AAV vectors employed to deliver the CRISPR-Cas components to neonatal mice livers.",
+      "provider": "brave",
+      "providers": [
+        "brave"
+      ],
+      "rank": 4,
+      "retrieved_at": "2026-11-14T08:28:58.510465006+08:00"
+    },
+    {
+      "title": "Tracking-seq reveals the heterogeneity of off-target effects in CRISPR–Cas9-mediated genome editing | Nature Biotechnology",
+      "url": "https://www.nature.com/articles/s41587-024-02307-y",
+      "snippet": "Nature Biotechnology - The off-target effects of any CRISPR-based genome editor are identified with Tracking-seq.",
+      "provider": "brave",
+      "providers": [
+        "brave"
+      ],
+      "rank": 5,
+      "retrieved_at": "2026-11-14T08:28:58.510465102+08:00"
+    },
+    {
+      "title": "Ultra-sensitive profiling of CRISPR-Cas off-target effects with Tracking-seq2 | Nature Communications",
+      "url": "https://www.nature.com/articles/s41467-026-76778-9",
+      "snippet": "Zhu, M. et al. Tracking-seq reveals the heterogeneity of off-target effects in CRISPR-Cas9-mediated genome editing. Nat. Biotechnol. 43, 799–810 (2024).\n\nArticle \nPubMed \nGoogle Scholar\n\nKim, D., Luk, K., Wolfe, S. A. \u0026 Kim, J.-S. Evaluating and Enhancing Target Specificity of Gene-Editing Nucleases and Deaminases. Annu. Rev. Biochem. 88, 191–220 (2019).\n\nArticle \nCAS \nPubMed \nGoogle Scholar [...] We compared Tracking-seq2 with the cell-free method CIRCLE-seq8.\") and the in-silico prediction tool Cas-OFFinder24.\") (Fig. 2a). To validate the off-target effects, we performed targeted hybrid capture sequencing, including probes targeting all off-target sites identified by CIRCLE-seq, Cas-OFFinder, and Tracking-seq2 for sgRNA VEGFA2 and HEK4, among which 5099 sites were successfully sequenced. The results revealed that most off-target sites detected solely by Tracking-seq2, or shared with [...] of Δindel rates measured by hybrid capture targeted sequencing at off-target sites belonging to different sets for Cas9 + VEGFA2 and Cas9 + HEK4. GUIDE-seq-2 and COSMID missed a considerable number of off-target sites detected by Tracking-seq2. Each inner box plot shows the median (central white line), interquartile range (black box bounds), and 1.5× the interquartile range (whiskers). (n = 1 for each off-target site) e Sequences, Track scores and Δindel rates of successfully sequenced",
+      "provider": "tavily",
+      "providers": [
+        "tavily"
+      ],
+      "score": 0.5283053,
+      "rank": 1,
+      "retrieved_at": "2026-11-14T08:28:59.131180247+08:00"
+    },
+    {
+      "title": "Frontiers | Beyond the promise: evaluating and mitigating off-target effects in CRISPR gene editing for safer therapeutics",
+      "url": "https://www.frontiersin.org/journals/bioengineering-and-biotechnology/articles/10.3389/fbioe.2023.1339189/full",
+      "snippet": "TABLE 2\n\nExperimental methods for the detection of off-target editing by CRISPR-Cas9.\n\n## MINI REVIEW article\n\nFront. Bioeng. Biotechnol., 18 January 2024\n\nSec. Preclinical Cell and Gene Therapy\n\nVolume 11 - 2023 | \n\n# Beyond the promise: evaluating and mitigating off-target effects in CRISPR gene editing for safer therapeutics\n\nRui Lopes † \\\n\nMegana K. Prasad † \\ [...] Several experimental methods have been developed to identify off-target (and on-target) edits induced by CRISPR systems. These can be broadly divided into in vitro cell-free methods and cell-based methods. More recently, methods have also been developed that can be applied in vivo in pre-clinical animal studies. Table 2 summarizes the most commonly used methods for off-target assessment as well as some relatively new methods that enable in vivo analyses. Cell-free methods such as CIRCLE-seq or [...] In some cases, alternative strategies have also been used for off-target assessment. For example, Stadtmauer et al. (2020) assessed off-target editing in their CRISPR-engineered CAR T-cells using a single unbiased assay, iGuide, at the end of manufacturing. The authors identified a few low frequency off-target edits associated with the different sgRNAs used to knock-out the endogenous T-cell receptor genes (TRAC and TRBC) and immune checkpoint inhibitor (PD-1), yet most of the off-targets were",
+      "provider": "tavily",
+      "providers": [
+        "tavily"
+      ],
+      "score": 0.4494228,
+      "rank": 2,
+      "retrieved_at": "2026-11-14T08:28:59.131180807+08:00"
+    },
+    {
+      "title": "Addressing Off-Target Effects in CRISPR Technologies - SEQanswers",
+      "url": "https://www.seqanswers.com/articles/326026-addressing-off-target-effects-in-crispr-technologies",
+      "snippet": "Dobbs noted that INDUCE-seq offers several advantages over alternative methods for detecting CRISPR off-target effects. One key benefit is its cell-based approach, which measures off-targets in physiologically or clinically relevant cell samples. \"Off-targets form in a very cell-type specific way,\" Dobbs stated, \"and there's a real need to measure these sites in your intended tissue target or actual cell therapy products.\" Another significant advantage is the technology's PCR-free nature, [...] Felix Dobbs, Ph.D., Co-Founder and CEO of Broken String Biosciences, stated that understanding and addressing the challenges of CRISPR off-target effects was the primary reason for founding the company. Originating from academic research, Broken String’s work led to the development of INDUCE-seq®, an NGS-based platform that enables high-precision measurement of CRISPR off-target effects25. “We realized that a key challenge in the space was not being able to measure [off-target edits] [...] Each of these methods has its own set of strengths and limitations. For example, GUIDE-seq provides a cell-based measurement of off-targets, but it has limitations in oligonucleotide integration efficiency and sensitivity, leading to poor performance in certain important cell types14. CIRCLE-seq, while streamlined and cell-free, demonstrates a high false positive rate for off-target nomination which requires downstream validation in cells6. DISCOVER-seq’s high precision and ability to",
+      "provider": "tavily",
+      "providers": [
+        "tavily"
+      ],
+      "score": 0.44489637,
+      "rank": 3,
+      "retrieved_at": "2026-11-14T08:28:59.131180925+08:00"
+    },
+    {
+      "title": "Comprehensive Analysis of CRISPR Off-Target Effects - CD Genomics",
+      "url": "https://www.cd-genomics.com/resource-comprehensive-analysis-crispr-off-target-effects.html",
+      "snippet": "1. Targeting with CRISPR: The CRISPR-Cas9 system is used to target specific genomic sites.\n\n2. PCR Amplification: Amplification of both target and potential off-target regions is performed.\n\n3. Sequencing: The amplified products are sequenced to identify any modifications, including those at predicted off-target sites.\n\nDeep sequencing provides a quantitative measure of off-target activity, allowing researchers to determine the frequency and nature of off-target mutations. [...] ### Methodologies for Validating Off-Target Effects\n\nSeveral methodologies are employed to validate off-target effects detected in CRISPR systems. These include:\n\n#### 1. Deep Sequencing\n\nDeep sequencing remains one of the most powerful techniques for validating off-target effects. This high-throughput method allows for comprehensive analysis of the genome and can detect low-frequency mutations. The validation process typically involves: [...] NGS techniques can be used to analyze off-target effects comprehensively. By sequencing potential off-target sites, researchers can identify unintended mutations and quantify their frequency. For instance, a study in Nature Biotechnology utilized NGS to validate off-target effects and demonstrated the ability to characterize CRISPR-induced mutations across the genome.\n\n#### b. In Vivo Models",
+      "provider": "tavily",
+      "providers": [
+        "tavily"
+      ],
+      "score": 0.4274565,
+      "rank": 4,
+      "retrieved_at": "2026-11-14T08:28:59.131181128+08:00"
+    },
+    {
+      "title": "Measurement and clinical interpretation of CRISPR off-targets",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12927645",
+      "snippet": "29. Kim D, Luk K, Wolfe SA \u0026 Kim J-S Evaluating and enhancing target specificity of gene-editing nucleases and deaminases. Annu. Rev. Biochem 88, 191 – 220 (2019). PMID:30883196 doi:10.1146/annurev-biochem-013118-111730\n30. Lopes R \u0026 Prasad MK Beyond the promise: evaluating and mitigating off-target effects in CRISPR gene editing for safer therapeutics. Front. Bioeng. Biotechnol 11, 1339189 (2024). PMID:38390600 doi:10.3389/fbioe.2023.1339189 PMCID:PMC10883050 [...] that can change on-target and off-target rates, such as delivery components, CRISPR reagents and the time window of editing, are an integral part of this analysis (Fig. 2).",
+      "provider": "tavily",
+      "providers": [
+        "tavily"
+      ],
+      "score": 0.41105178,
+      "rank": 5,
+      "retrieved_at": "2026-11-14T08:28:59.131181224+08:00"
+    },
+    {
+      "title": "FDA Investigating Deaths Due to Acute Liver Failure Following Treatment with Sarepta’s AAVrh74 Gene Therapies | FDA",
+      "url": "https://www.fda.gov/vaccines-blood-biologics/safety-availability-biologics/fda-investigating-deaths-due-acute-liver-failure-following-treatment-sareptas-aavrh74-gene-therapies",
+      "snippet": "\u003cstrong\u003eThe patient progressed to liver failure and died 80 days after he received the investigational gene therapy.\u003c/strong\u003e FDA is investigating the risk of acute liver failure with serious outcomes, including those such as hospitalization and death, following ...",
+      "provider": "brave",
+      "providers": [
+        "brave"
+      ],
+      "rank": 1,
+      "retrieved_at": "2026-11-14T08:28:58.660290295+08:00"
+    },
+    {
+      "title": "FDA Shuts Down Sarepta's Distribution of Gene Therapy Elevidys Following Patient Deaths | NeurologyLive - Clinical Neurology News and Neurology Expert Insights",
+      "url": "https://www.neurologylive.com/view/third-patient-death-leads-significant-concerns-sarepta-gene-therapy-program",
+      "snippet": "FDA halts Sarepta\u0026#x27;s Elevidys gene therapy distribution after \u003cstrong\u003ethree patient deaths\u003c/strong\u003e, prioritizing safety amid ongoing clinical trial evaluations.",
+      "provider": "brave",
+      "providers": [
+        "brave"
+      ],
+      "rank": 2,
+      "retrieved_at": "2026-11-14T08:28:58.660291058+08:00"
+    },
+    {
+      "title": "Sarepta gene therapy deaths highlight tragic rare disease dilemma | Business | Chemistry World",
+      "url": "https://www.chemistryworld.com/news/sarepta-gene-therapy-deaths-highlight-tragic-rare-disease-dilemma/4021935.article",
+      "snippet": "US-based Sarepta Therapeutics is in turmoil after revealing that \u003cstrong\u003ethree patients taking its gene therapies have died this year\u003c/strong\u003e. The deaths drove the US Food and Drug Administration (FDA) to ask Sarepta to halt shipments of Elevidys (delandistrogene ...",
+      "provider": "brave",
+      "providers": [
+        "brave"
+      ],
+      "rank": 3,
+      "retrieved_at": "2026-11-14T08:28:58.660291297+08:00"
+    },
+    {
+      "title": "Gene therapy trials’ secrecy puts participants’ lives at risk| STAT",
+      "url": "https://www.statnews.com/2024/12/20/gene-therapy-trials-safety-secrecy-patient-deaths/",
+      "snippet": "After two recent deaths in gene therapy clinical trials, the industry needs to be more open to sharing information to protect participants.",
+      "provider": "brave",
+      "providers": [
+        "brave"
+      ],
+      "rank": 4,
+      "retrieved_at": "2026-11-14T08:28:58.660291458+08:00"
+    },
+    {
+      "title": "FDA probing gene therapy deaths; Regeneron's plan for charities | STAT",
+      "url": "https://www.statnews.com/pharmalot/2025/06/25/cvs-pbm-louisiana-oz-cms-rebates-regeneron-charities-wegovy-zepbound-weight-obesity-lily-novo-sarepta-gene-dmd-death-fda/",
+      "snippet": "The FDA is investigating \u003cstrong\u003etwo deaths\u003c/strong\u003e in non-ambulatory Duchenne muscular dystrophy patients who received a Sarepta gene therapy",
+      "provider": "brave",
+      "providers": [
+        "brave"
+      ],
+      "rank": 5,
+      "retrieved_at": "2026-11-14T08:28:58.660291658+08:00"
+    },
+    {
+      "title": "FDA Announces Investigation of Deaths Following Treatment With Sarepta’s DMD Gene Therapy Elevidys | CGTlive®",
+      "url": "https://www.cgtlive.com/view/fda-announces-investigation-deaths-following-treatment-sarepta-dmd-gene-therapy-elevidys",
+      "snippet": "1. June 22, 2023 ·  FDA accelerated approval (ambulatory, ages 4–5)\n2. June 20, 2024 ·  Expanded approval: ambulatory ≥4y (traditional), non-ambulatory (accelerated)\n3. March 18, 2025 ·  First patient death from acute liver failure (non-ambulatory)\n4. June 15, 2025 ·  Second death (non-ambulatory); non-ambulatory dosing suspended\n5. July 22, 2025 ·  Sarepta voluntarily pauses all US shipments\n6. July 28, 2025 ·  FDA clears restart for ambulatory patients [...] Notably, both deaths occurred in patients who were nonambulatory at the time of treatment and both patients had been hospitalized within 2 months of treatment in relation to raised levels of transaminases. Both patients’ deaths were attributed to acute liver failure (ALF). The FDA stated that it is assessing the risk of ALF that results in hospitalization or death after treatment with the gene therapy and whether additional regulatory measures will be necessary. [...] The FDA stated that it is assessing the risk of ALF that results in hospitalization or death after treatment and whether additional regulatory measures will be necessary.\n\nAdvertisement\n\nThe FDA has announced that it is investigating the 2 deaths that Sareptha Therapeutics has reported in patients who received treatment with delandistrogene moxeparvovec-rokl (Elevidys), the company’s marketed adeno-associated virus (AAV) vector-based gene therapy for Duchenne muscular dystrophy (DMD).1",
+      "provider": "tavily",
+      "providers": [
+        "tavily"
+      ],
+      "score": 0.5912513,
+      "rank": 1,
+      "retrieved_at": "2026-11-14T08:28:59.397308202+08:00"
+    },
+    {
+      "title": "FDA adds strongest warning to Sarepta gene therapy linked to 2 patient deaths",
+      "url": "https://finance.yahoo.com/news/fda-adds-strongest-warning-sarepta-201442402.html",
+      "snippet": "The one-time therapy, Elevidys, has been under FDA scrutiny since the company reported the first of two deaths of teenage boys in March. Following a second death reported in June, the FDA briefly called for halting all shipments of the drug. But the agency quickly reversed course after facing pushback from patient families and libertarian activists close to President Donald Trump. [...] SRPT\n\n  +1.20%\n\nWASHINGTON (AP) — The Food and Drug Administration said Friday it will add a new warning and other limitations to a gene therapy for Duchenne's muscular dystrophy that's been linked to two patient deaths.\n\nThe infused therapy from Sarepta Therapeutics will carry a boxed warning — the most serious type — alerting doctors and patients to the risk of potentially fatal liver failure with the treatment, the FDA said in a release. [...] Elevidys is the first U.S.-approved gene therapy for Duchenne's muscular dystrophy, a fatal muscle-wasting disease that affects boys and young men.\n\nIn addition to the boxed warning, the FDA is also limiting the drug's approved use to patients who are 4 years old and up and can still walk. Previously the FDA had allowed the drug's use in immobile patients, who generally have more advanced disease.",
+      "provider": "tavily",
+      "providers": [
+        "tavily"
+      ],
+      "score": 0.5303277,
+      "rank": 2,
+      "retrieved_at": "2026-11-14T08:28:59.397308722+08:00"
+    },
+    {
+      "title": "FDA adds strongest warning to Sarepta gene therapy linked to 2 patient deaths",
+      "url": "https://finance.yahoo.com/news/fda-adds-strongest-warning-sarepta-201442688.html",
+      "snippet": "The one-time therapy, Elevidys, has been under FDA scrutiny since the company reported the first of two deaths of teenage boys in March. Following a second death reported in June, the FDA briefly called for halting all shipments of the drug. But the agency quickly reversed course after facing pushback from patient families and libertarian activists close to President Donald Trump. [...] MATTHEW PERRONE\n\n2 min read\n\n SRPT\n\n  +1.50%\n\nWASHINGTON (AP) — The Food and Drug Administration said Friday it will add a new warning and other limitations to a gene therapy for Duchenne's muscular dystrophy that's been linked to two patient deaths.\n\nThe infused therapy from Sarepta Therapeutics will carry a boxed warning — the most serious type — alerting doctors and patients to the risk of potentially fatal liver failure with the treatment, the FDA said in a release. [...] Elevidys is the first U.S.-approved gene therapy for Duchenne's muscular dystrophy, a fatal muscle-wasting disease that affects boys and young men.\n\nIn addition to the boxed warning, the FDA is also limiting the drug's approved use to patients who are 4 years old and up and can still walk. Previously the FDA had allowed the drug's use in immobile patients, who generally have more advanced disease.",
+      "provider": "tavily",
+      "providers": [
+        "tavily"
+      ],
+      "score": 0.5303277,
+      "rank": 3,
+      "retrieved_at": "2026-11-14T08:28:59.397308927+08:00"
+    },
+    {
+      "title": "Gene therapy maker Sarepta tells FDA it won't halt shipments despite patient deaths",
+      "url": "https://finance.yahoo.com/news/gene-therapy-maker-sarepta-tells-132053675.html",
+      "snippet": "The company also confirmed a third death Friday: a 51-year-old patient who was taking an experimental gene therapy in a trial for a different form of muscular dystrophy. Sarepta said it reported the death to the FDA on June 20. The FDA said Friday it placed that trial on hold.\n\nSarepta noted that the gene therapy involved in the incident uses \"a different dose and is manufactured using a different process,\" than Elevidys. [...] All three patient deaths were linked to liver injury, a side effect noted in Sarepta's prescribing information.\n\nEarlier this week Sarepta announced it would add a bold warning to drug and lay off a third of its employees. The company did not mention the third patient death in its news release or conference call announcing those changes, sparking pointed criticism from Wall Street analysts.\n\nCompany shares fell more than 35% Friday to close at $14.07. [...] \"We look forward to continued discussions and sharing of information with FDA,\" the company said in a statement.\n\nSarepta halted shipments last month of the therapy for older boys with Duchenne's, which gradually destroys muscle and skeletal strength, resulting in early death. The move followed the deaths of two teenage boys taking the therapy.",
+      "provider": "tavily",
+      "providers": [
+        "tavily"
+      ],
+      "score": 0.45277786,
+      "rank": 4,
+      "retrieved_at": "2026-11-14T08:28:59.397309122+08:00"
+    },
+    {
+      "title": "Gene therapy maker Sarepta tells FDA it won't halt shipments despite patient deaths",
+      "url": "https://finance.yahoo.com/news/gene-therapy-maker-sarepta-tells-132053891.html",
+      "snippet": "The company also confirmed a third death Friday: a 51-year-old patient who was taking an experimental gene therapy in a trial for a different form of muscular dystrophy. Sarepta said it reported the death to the FDA on June 20. The FDA said Friday it placed that trial on hold.\n\nSarepta noted that the gene therapy involved in the incident uses \"a different dose and is manufactured using a different process,\" than Elevidys. [...] All three patient deaths were linked to liver injury, a side effect noted in Sarepta's prescribing information.\n\nEarlier this week Sarepta announced it would add a bold warning to drug and lay off a third of its employees. The company did not mention the third patient death in its news release or conference call announcing those changes, sparking pointed criticism from Wall Street analysts.\n\nCompany shares fell more than 35% Friday to close at $14.07. [...] \"We look forward to continued discussions and sharing of information with FDA,\" the company said in a statement.\n\nSarepta halted shipments last month of the therapy for older boys with Duchenne's, which gradually destroys muscle and skeletal strength, resulting in early death. The move followed the deaths of two teenage boys taking the therapy.",
+      "provider": "tavily",
+      "providers": [
+        "tavily"
+      ],
+      "score": 0.45277786,
+      "rank": 5,
+      "retrieved_at": "2026-11-14T08:28:59.397309221+08:00"
+    }
+  ],
+  "duration": 3008847687
+}

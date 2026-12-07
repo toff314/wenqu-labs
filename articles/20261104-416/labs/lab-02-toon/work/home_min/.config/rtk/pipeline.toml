@@ -1,0 +1,6 @@
+[pipeline]
+
+[[hook.after_tool.read]]
+name = "json-minify-only"
+when = { format = "json" }
+use = ["minify-json"]

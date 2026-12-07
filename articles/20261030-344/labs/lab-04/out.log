@@ -1,0 +1,37 @@
+=== 按作者提交数 ===
+    10	袁兀
+     5	Kimi Agent
+     3	toff314
+     1	Kimi
+     1	agent
+
+=== 按日提交数 ===
+      8 2026-04-29
+      2 2026-04-30
+      2 2026-05-13
+      7 2026-05-14
+      1 2026-10-26
+
+=== 两次快照之间的休眠期 ===
+2026-10-26 6ccf8d1 Sync all 276 local skills to repo
+2026-05-14 023fbf9 修复 30 个 skill YAML frontmatter：将 version/type/tags 等字段移入 metadata
+2026-05-14 aa3a68b 修复 30 个 skill YAML frontmatter 格式：将非标准顶层字段移入 metadata
+2026-05-14 3528fa2 优化技能文档格式与描述：调整 metadata 结构、精简 description
+2026-05-14 436a4dd 删除 edge-tts 重复技能、translate_skills.py 过时脚本；添加 pptx converted_template 和 .sisyphus 任务状态
+2026-05-14 524e10e 添加 AGENTS.md：基于实际代码库验证的仓库使用指南
+2026-05-14 633f227 清理重复 skills：删除 20 个重复项，修复 longread 描述
+2026-05-14 992f541 Translate pptx skill to zh-CN: update SKILL.md and all documentation files
+2026-05-13 3abfd4a Update speech-synthesis and pptx skills with full runtime environments
+2026-05-13 6f0c103 Update speech-synthesis skill with full runtime environment (node_modules)
+2026-04-30 f321afd 删除9个重复技能，更新SKILLS_ANALYSIS.md
+2026-04-30 bebc052 Translate all skills to zh-CN: merge 244 translated skills from temporary directories
+2026-04-29 71c0396 Add SKILLS_ANALYSIS.md: comprehensive analysis of 261 skills with classification, top picks, and source attribution
+2026-04-29 377896e Add kimi compiled binaries: kimi_pptd (pptx + pptx-swarm), Xlsx
+2026-04-29 39a5344 Add batch 2: 1342 remaining skill files
+2026-04-29 a602623 Add batch 1: 1750 skill files
+2026-04-29 695f295 Add skills batch 3/33: batch-download, bloom-quiz-maker, brand-name-forge...
+2026-04-29 3d7e0f2 Add skills batch 2/33: astro-observation-report, astro-observation-report-cn, audience-adapter...
+2026-04-29 37d5590 Add skills batch 1/33: academic-paper-reviewer, ad-copywriter, ad-creative...
+2026-04-29 b76a66d Initial commit: add .gitignore
+
+[exit_code=0 elapsed=n/a runner=manual]

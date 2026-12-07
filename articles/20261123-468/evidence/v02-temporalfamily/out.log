@@ -1,0 +1,24 @@
+
+## 冻结画面（渲染纹理 → 代码卡片）
+   temporal_family = frozen
+   probs: code_render:0.85  screen_capture:0.09  static_hold:0.02
+   evidence: 画面几乎完全静止：97% 的相邻帧逐像素重复，首尾帧差 0.20
+   evidence: 纹理呈渲染特征：平坦色块 60%、95% 像素仅用 18 种颜色、横竖直边 50%
+
+## 整图刚体推拉（一张图做 Ken Burns）
+   temporal_family = planar
+   probs: still_motion:0.83  ai_video:0.11  screen_capture:0.01
+   evidence: 整帧按单一刚体变换运动（拟合内点 97%，残差 0.30px，无局部运动）→ 静态图推拉：缩放 +3.0%/s，平移 4px/s
+   evidence: 纹理呈照片/视频特征：噪声 σ=1.20、用色 6000 种、平坦块 10%
+
+## 动态 + 渲染纹理（代码/模板动效）
+   temporal_family = dynamic
+   probs: code_render:0.73  cg_3d:0.18  screen_capture:0.03
+   evidence: 纹理呈渲染特征：平坦色块 55%、95% 像素仅用 30 种颜色、横竖直边 50%
+   evidence: 背景 95% 像素逐帧完全不变、只有局部元素在动：2D 合成/代码动效特征
+
+## 动态 + 照片纹理（疑似实拍/AI）
+   temporal_family = dynamic
+   probs: live_action:0.67  ai_video:0.21  cg_3d:0.03
+   evidence: 纹理呈照片/视频特征：噪声 σ=1.60、用色 512 种、平坦块 5%
+   evidence: 时域噪声 1.20、逐像素不变比例 10%：存在传感器噪声，符合实拍

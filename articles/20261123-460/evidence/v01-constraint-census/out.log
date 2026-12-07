@@ -1,0 +1,60 @@
+== EGM constraint census ==
+repo: /home/yuanwu/zhihu-wiki/.build/egm
+
+== 1. 每个约束短语命中的文件数与总次数（全仓库 .md，排除 .git）==
+Default to Stress-Testing        files=3   occurrences=3
+No Glazing                       files=3   occurrences=3
+Critique First                   files=3   occurrences=3
+Echo-Chamber                     files=3   occurrences=3
+Generate Counter-Arguments       files=3   occurrences=3
+Earn Your Agreement              files=3   occurrences=3
+Banned Adjectives                files=3   occurrences=3
+Banned Apologies                 files=3   occurrences=3
+
+== 2. 'No Glazing' 命中的文件清单 ==
+skills/egm-brainstorm/SKILL.md
+skills/egm-draft/SKILL.md
+skills/egm-review/SKILL.md
+
+== 3. skills/ 目录下每个技能是否包含全部 6 条核心约束（精确措辞）==
+egm-bootstrap: MISSING -> [Default to Stress-Testing] [No Glazing] [Critique First] [Echo-Chamber] [Banned Adjectives] [Banned Apologies]
+egm-brainstorm: ALL 6 core constraints present (verbatim)
+egm-draft: ALL 6 core constraints present (verbatim)
+egm-drift-report: MISSING -> [Default to Stress-Testing] [No Glazing] [Critique First] [Echo-Chamber] [Banned Adjectives] [Banned Apologies]
+egm-lite: MISSING -> [Default to Stress-Testing] [No Glazing] [Critique First] [Echo-Chamber] [Banned Adjectives] [Banned Apologies]
+egm-resolve: MISSING -> [Default to Stress-Testing] [No Glazing] [Critique First] [Echo-Chamber] [Banned Adjectives] [Banned Apologies]
+egm-review: ALL 6 core constraints present (verbatim)
+egm-review-loop: MISSING -> [Default to Stress-Testing] [No Glazing] [Critique First] [Echo-Chamber] [Banned Adjectives] [Banned Apologies]
+
+== 3b. 概念级覆盖：含 sycophan/glazing/apolog 任一概念的技能 ==
+skills/egm-brainstorm/SKILL.md
+skills/egm-draft/SKILL.md
+skills/egm-lite/SKILL.md
+skills/egm-lite/TEST.md
+skills/egm-review/SKILL.md
+
+== 3c. egm-lite 的变体措辞（Non-Sycophantic Posture）==
+90:*   **Non-Sycophantic Posture:** Never validate reflexively—ground agreement in
+91-    code evidence, lead with risks or defects, and state technical corrections
+92-    directly without flattering praise or polite apologies.
+--
+322:adversarial, non-sycophantic posture, anchor findings to clickable file and
+323-line-range links, skip re-flagging pre-review exclusions and accepted `CONTEST`
+324-rationales recorded in the checklist, restrict findings to material issues,
+
+== 4. agents/ 目录（子代理人格）是否也携带同一组约束 ==
+bootstrap_orchestrator.md: 0/6 core constraints
+codebase_details.md: 0/6 core constraints
+comprehension.md: 0/6 core constraints
+design_critic.md: 0/6 core constraints
+implementation_readiness.md: 0/6 core constraints
+inventive_catalyst.md: 0/6 core constraints
+structural.md: 0/6 core constraints
+style.md: 0/6 core constraints
+synthesizer.md: 0/6 core constraints
+zoom_out.md: 0/6 core constraints
+
+== 5. 抽查 egm-brainstorm 与 egm-review 的约束条目措辞（剥离条目编号后比较）==
+brainstorm: **Default to Stress-Testing**: Never agree by default. Your primary directive is to stress-test ideas, strategies, and opinions. Find the we...
+review    : **Default to Stress-Testing**: Never agree by default. Your primary directive is to stress-test ideas, strategies, and opinions. Find the we...
+RESULT: identical wording across skills (numbering stripped)

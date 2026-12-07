@@ -1,0 +1,207 @@
+{
+  "sha": "a0cfd51f5838613d486f93c24ee77ec2690f3400",
+  "url": "https://api.github.com/repos/simonw/pelican-bicycle/git/trees/a0cfd51f5838613d486f93c24ee77ec2690f3400",
+  "tree": [
+    {
+      "path": "README.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7b070d49e4daba79e80486837779abf23b372c56",
+      "size": 2528,
+      "url": "https://api.github.com/repos/simonw/pelican-bicycle/git/blobs/7b070d49e4daba79e80486837779abf23b372c56"
+    },
+    {
+      "path": "cerebras-llama3.1-70b.svg",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a6fed2e1fdfade36a2846088fdee3a223f240e14",
+      "size": 1513,
+      "url": "https://api.github.com/repos/simonw/pelican-bicycle/git/blobs/a6fed2e1fdfade36a2846088fdee3a223f240e14"
+    },
+    {
+      "path": "cerebras-llama3.1-8b.svg",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b76fa96e6e41ea74a1a8f13a9d8cb4f6d89cc59b",
+      "size": 1786,
+      "url": "https://api.github.com/repos/simonw/pelican-bicycle/git/blobs/b76fa96e6e41ea74a1a8f13a9d8cb4f6d89cc59b"
+    },
+    {
+      "path": "claude-3-5-sonnet-20240620.svg",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "783162ca744cb4be497b854d56adb221fef85456",
+      "size": 1276,
+      "url": "https://api.github.com/repos/simonw/pelican-bicycle/git/blobs/783162ca744cb4be497b854d56adb221fef85456"
+    },
+    {
+      "path": "claude-3-5-sonnet-20241022.svg",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "758de64c3378c0f32ff2147d8a068aa1ddbc5ed6",
+      "size": 1328,
+      "url": "https://api.github.com/repos/simonw/pelican-bicycle/git/blobs/758de64c3378c0f32ff2147d8a068aa1ddbc5ed6"
+    },
+    {
+      "path": "claude-3-haiku-20240307.svg",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7f6e831e5984b1998fabed5bfe234123a4f9d036",
+      "size": 1219,
+      "url": "https://api.github.com/repos/simonw/pelican-bicycle/git/blobs/7f6e831e5984b1998fabed5bfe234123a4f9d036"
+    },
+    {
+      "path": "claude-3-opus-20240229.svg",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8c309f5139ee0cecd39bd442a352f8e1171e48f7",
+      "size": 851,
+      "url": "https://api.github.com/repos/simonw/pelican-bicycle/git/blobs/8c309f5139ee0cecd39bd442a352f8e1171e48f7"
+    },
+    {
+      "path": "gemini-1.5-flash-001.svg",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9082e83df7cce410665be82b5da52d9e90d9f707",
+      "size": 1113,
+      "url": "https://api.github.com/repos/simonw/pelican-bicycle/git/blobs/9082e83df7cce410665be82b5da52d9e90d9f707"
+    },
+    {
+      "path": "gemini-1.5-flash-002.svg",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "5e6df442f0af8a72dae6e6c0210dfb27f1c1650b",
+      "size": 1126,
+      "url": "https://api.github.com/repos/simonw/pelican-bicycle/git/blobs/5e6df442f0af8a72dae6e6c0210dfb27f1c1650b"
+    },
+    {
+      "path": "gemini-1.5-flash-8b-001.svg",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "38cbdfa218b1278661d8fd225eaffcbe0792ea14",
+      "size": 1684,
+      "url": "https://api.github.com/repos/simonw/pelican-bicycle/git/blobs/38cbdfa218b1278661d8fd225eaffcbe0792ea14"
+    },
+    {
+      "path": "gemini-1.5-pro-001.svg",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "89e31d6c4d1bf43ea29b6ddea0c1e38b552f66bd",
+      "size": 370,
+      "url": "https://api.github.com/repos/simonw/pelican-bicycle/git/blobs/89e31d6c4d1bf43ea29b6ddea0c1e38b552f66bd"
+    },
+    {
+      "path": "gemini-1.5-pro-002.svg",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6988edea95fb54ac2b585f47f24f79c15b312690",
+      "size": 1283,
+      "url": "https://api.github.com/repos/simonw/pelican-bicycle/git/blobs/6988edea95fb54ac2b585f47f24f79c15b312690"
+    },
+    {
+      "path": "gemini-exp-1114.svg",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "6f35d8a9ded230baf52ff646e9e52e4935a97fab",
+      "size": 1558,
+      "url": "https://api.github.com/repos/simonw/pelican-bicycle/git/blobs/6f35d8a9ded230baf52ff646e9e52e4935a97fab"
+    },
+    {
+      "path": "gemini-exp-1121.svg",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "49ee661956034056f492633e28953c62cdebc5bb",
+      "size": 1695,
+      "url": "https://api.github.com/repos/simonw/pelican-bicycle/git/blobs/49ee661956034056f492633e28953c62cdebc5bb"
+    },
+    {
+      "path": "gemini-exp-1206.svg",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "da51940d7447392f21b1c7a40e1802146223e300",
+      "size": 3530,
+      "url": "https://api.github.com/repos/simonw/pelican-bicycle/git/blobs/da51940d7447392f21b1c7a40e1802146223e300"
+    },
+    {
+      "path": "generate-svgs.sh",
+      "mode": "100755",
+      "type": "blob",
+      "sha": "8aba1a99cf40f9ea6e338690f14d0569adf31096",
+      "size": 1827,
+      "url": "https://api.github.com/repos/simonw/pelican-bicycle/git/blobs/8aba1a99cf40f9ea6e338690f14d0569adf31096"
+    },
+    {
+      "path": "gpt-3.5-turbo.svg",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "0e726130f87754d58f522247fad903b5550f35be",
+      "size": 623,
+      "url": "https://api.github.com/repos/simonw/pelican-bicycle/git/blobs/0e726130f87754d58f522247fad903b5550f35be"
+    },
+    {
+      "path": "gpt-4o-mini.svg",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1ef2b00167b0b19c18fdea920df357d97b3d0118",
+      "size": 1249,
+      "url": "https://api.github.com/repos/simonw/pelican-bicycle/git/blobs/1ef2b00167b0b19c18fdea920df357d97b3d0118"
+    },
+    {
+      "path": "gpt-4o.svg",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7686715fb51adcbfa75b41f4adb89340dc17709d",
+      "size": 1412,
+      "url": "https://api.github.com/repos/simonw/pelican-bicycle/git/blobs/7686715fb51adcbfa75b41f4adb89340dc17709d"
+    },
+    {
+      "path": "o1-mini.svg",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "814ddf9958007304c119103caca33f5476274bc6",
+      "size": 2336,
+      "url": "https://api.github.com/repos/simonw/pelican-bicycle/git/blobs/814ddf9958007304c119103caca33f5476274bc6"
+    },
+    {
+      "path": "o1-preview.svg",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e71d75e8344700f4d7f13e805375b500354afdb9",
+      "size": 1702,
+      "url": "https://api.github.com/repos/simonw/pelican-bicycle/git/blobs/e71d75e8344700f4d7f13e805375b500354afdb9"
+    },
+    {
+      "path": "requirements.txt",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "999eec184b2e3adb1b3d82b28f182a13c511d1f0",
+      "size": 53,
+      "url": "https://api.github.com/repos/simonw/pelican-bicycle/git/blobs/999eec184b2e3adb1b3d82b28f182a13c511d1f0"
+    },
+    {
+      "path": "us.amazon.nova-lite-v1-0.svg",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "539e72735e45986df76a22d384de66b596496176",
+      "size": 899,
+      "url": "https://api.github.com/repos/simonw/pelican-bicycle/git/blobs/539e72735e45986df76a22d384de66b596496176"
+    },
+    {
+      "path": "us.amazon.nova-micro-v1-0.svg",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8ec592d1b6102b454ee38fccb083ea270f13fff9",
+      "size": 1713,
+      "url": "https://api.github.com/repos/simonw/pelican-bicycle/git/blobs/8ec592d1b6102b454ee38fccb083ea270f13fff9"
+    },
+    {
+      "path": "us.amazon.nova-pro-v1-0.svg",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "72d13ec78835fcfd2cc8c9b0eaa6ad155153ddde",
+      "size": 1205,
+      "url": "https://api.github.com/repos/simonw/pelican-bicycle/git/blobs/72d13ec78835fcfd2cc8c9b0eaa6ad155153ddde"
+    }
+  ],
+  "truncated": false
+}

@@ -1,0 +1,28 @@
+Traceback (most recent call last):
+  File "/home/yuanwu/zhihu-wiki/web-system/data/local/articles/20261029/342/evidence/v02-bench/bench.py", line 28, in <module>
+    tree_ms, tree_out = bench(lambda: run_tree(prog))
+                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/yuanwu/zhihu-wiki/web-system/data/local/articles/20261029/342/evidence/v02-bench/bench.py", line 23, in bench
+    res = fn()
+          ^^^^
+  File "/home/yuanwu/zhihu-wiki/web-system/data/local/articles/20261029/342/evidence/v02-bench/bench.py", line 28, in <lambda>
+    tree_ms, tree_out = bench(lambda: run_tree(prog))
+                                      ^^^^^^^^^^^^^^
+  File "/home/yuanwu/zhihu-wiki/web-system/data/local/articles/20261029/342/evidence/v02-bench/../v01-compiler/compiler.py", line 251, in run_tree
+    exec_stmts(prog)
+  File "/home/yuanwu/zhihu-wiki/web-system/data/local/articles/20261029/342/evidence/v02-bench/../v01-compiler/compiler.py", line 250, in exec_stmts
+    for s in ss: exec_stmt(s)
+                 ^^^^^^^^^^^^
+  File "/home/yuanwu/zhihu-wiki/web-system/data/local/articles/20261029/342/evidence/v02-bench/../v01-compiler/compiler.py", line 247, in exec_stmt
+    while evaluate(s.cond, env): exec_stmts(s.body)
+                                 ^^^^^^^^^^^^^^^^^^
+  File "/home/yuanwu/zhihu-wiki/web-system/data/local/articles/20261029/342/evidence/v02-bench/../v01-compiler/compiler.py", line 250, in exec_stmts
+    for s in ss: exec_stmt(s)
+                 ^^^^^^^^^^^^
+  File "/home/yuanwu/zhihu-wiki/web-system/data/local/articles/20261029/342/evidence/v02-bench/../v01-compiler/compiler.py", line 242, in exec_stmt
+    elif isinstance(s, Assign): env[s.name] = evaluate(s.expr, env)
+                                              ^^^^^^^^^^^^^^^^^^^^^
+  File "/home/yuanwu/zhihu-wiki/web-system/data/local/articles/20261029/342/evidence/v02-bench/../v01-compiler/compiler.py", line 232, in evaluate
+    return {"+": a+b, "-": a-b, "*": a*b, "/": a//b,
+                                               ~^^~
+ZeroDivisionError: integer division or modulo by zero

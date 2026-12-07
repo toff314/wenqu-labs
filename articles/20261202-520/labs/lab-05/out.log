@@ -1,0 +1,39 @@
+# 镜像：sigterm-lab(lab基础,scratch) / sigterm-sh(nginx:alpine, STOPSIGNAL=SIGTERM)
+### direct | CMD=/app，应用直接做 PID1（推荐）
+    docker stop took 0.42s | graceful_done=YES
+    out| [app 1] started pid=1 ppid=0 SIGTERM_blocked=0
+    out| [app 1] GOT SIGTERM -> graceful
+    out| [app 1] graceful done
+### sh-simple | sh -c '/app'（单条命令，busybox 直接 exec）
+    docker stop took 0.41s | graceful_done=YES
+    out| [app 1] started pid=1 ppid=0 SIGTERM_blocked=0
+    out| [app 1] GOT SIGTERM -> graceful
+    out| [app 1] graceful done
+### sh-exec | sh -c 'exec /app'（exec 修法）
+    docker stop took 0.41s | graceful_done=YES
+    out| [app 1] started pid=1 ppid=0 SIGTERM_blocked=0
+    out| [app 1] GOT SIGTERM -> graceful
+    out| [app 1] graceful done
+### sh-redirect | sh -c '/app > log 2>&1'（单条+重定向，busybox 仍 exec）
+    docker stop took 0.42s | graceful_done=YES
+    file| [app 1] started pid=1 ppid=0 SIGTERM_blocked=0
+    file| [app 1] GOT SIGTERM -> graceful
+    file| [app 1] graceful done
+### sh-ampwait | sh -c '/app & wait'（& 强制 fork，SIGTERM 被 shell 吞）
+    docker stop took 4.14s | graceful_done=NO
+    out| [app 7] started pid=7 ppid=1 SIGTERM_blocked=0
+### sh-multi | sh -c '/app; echo exited'（多命令强制 fork，同样被吞）
+    docker stop took 4.14s | graceful_done=NO
+    out| [app 7] started pid=7 ppid=1 SIGTERM_blocked=0
+### sh-trap | sh -c '/app & trap只kill'（转发但不等子进程）
+    docker stop took 0.14s | graceful_done=NO
+    out| [app 7] started pid=7 ppid=1 SIGTERM_blocked=0
+    out| [app 7] GOT SIGTERM -> graceful
+### sh-trap2 | sh -c '/app & trap{kill;wait}'（正确修法）
+    docker stop took 0.42s | graceful_done=YES
+    out| [app 7] started pid=7 ppid=1 SIGTERM_blocked=0
+    out| [app 7] GOT SIGTERM -> graceful
+    out| [app 7] graceful done
+### sh-init-amp | --init(tini)+'/app & wait'（tini 只转发给 sh，仍被吞）
+    docker stop took 0.11s | graceful_done=NO
+    out| [app 8] started pid=8 ppid=7 SIGTERM_blocked=0

@@ -1,0 +1,41 @@
+90 matches in 3F:
+
+[file] /home/yuanwu/zhihu-wiki/web-system/data/local/articles/20261104/416/labs/lab-01-grep/work/src/a/mod.rs (30):
+     1: fn match_01() { /* TODO: refactor this long line with boilerplate */ }
+     2: fn match_02() { /* TODO: refactor this long line with boilerplate */ }
+     3: fn match_03() { /* TODO: refactor this long line with boilerplate */ }
+     4: fn match_04() { /* TODO: refactor this long line with boilerplate */ }
+     5: fn match_05() { /* TODO: refactor this long line with boilerplate */ }
+     6: fn match_06() { /* TODO: refactor this long line with boilerplate */ }
+     7: fn match_07() { /* TODO: refactor this long line with boilerplate */ }
+     8: fn match_08() { /* TODO: refactor this long line with boilerplate */ }
+     9: fn match_09() { /* TODO: refactor this long line with boilerplate */ }
+    10: fn match_10() { /* TODO: refactor this long line with boilerplate */ }
+  +20
+
+[file] /home/yuanwu/zhihu-wiki/web-system/data/local/articles/20261104/416/labs/lab-01-grep/work/src/b/mod.rs (30):
+     1: fn match_01() { /* TODO: refactor this long line with boilerplate */ }
+     2: fn match_02() { /* TODO: refactor this long line with boilerplate */ }
+     3: fn match_03() { /* TODO: refactor this long line with boilerplate */ }
+     4: fn match_04() { /* TODO: refactor this long line with boilerplate */ }
+     5: fn match_05() { /* TODO: refactor this long line with boilerplate */ }
+     6: fn match_06() { /* TODO: refactor this long line with boilerplate */ }
+     7: fn match_07() { /* TODO: refactor this long line with boilerplate */ }
+     8: fn match_08() { /* TODO: refactor this long line with boilerplate */ }
+     9: fn match_09() { /* TODO: refactor this long line with boilerplate */ }
+    10: fn match_10() { /* TODO: refactor this long line with boilerplate */ }
+  +20
+
+[file] /home/yuanwu/zhihu-wiki/web-system/data/local/articles/20261104/416/labs/lab-01-grep/work/src/c/mod.rs (30):
+     1: fn match_01() { /* TODO: refactor this long line with boilerplate */ }
+     2: fn match_02() { /* TODO: refactor this long line with boilerplate */ }
+     3: fn match_03() { /* TODO: refactor this long line with boilerplate */ }
+     4: fn match_04() { /* TODO: refactor this long line with boilerplate */ }
+     5: fn match_05() { /* TODO: refactor this long line with boilerplate */ }
+     6: fn match_06() { /* TODO: refactor this long line with boilerplate */ }
+     7: fn match_07() { /* TODO: refactor this long line with boilerplate */ }
+     8: fn match_08() { /* TODO: refactor this long line with boilerplate */ }
+     9: fn match_09() { /* TODO: refactor this long line with boilerplate */ }
+    10: fn match_10() { /* TODO: refactor this long line with boilerplate */ }
+  +20
+

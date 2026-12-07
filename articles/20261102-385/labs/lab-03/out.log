@@ -1,0 +1,12 @@
+--- 红灯： buggy 实现（Goal-Driven 的第一步：先复现） ---
+=========================== short test summary info ============================
+FAILED test_sort.py::test_duplicate_scores_are_deterministic - AssertionError...
+1 failed in 0.03s
+exit_code=1
+
+--- 绿灯： 修复后实现（确定性 tie-break） ---
+.                                                                        [100%]
+1 passed in 0.01s
+exit_code=0
+
+=> 红→绿闭环成立：success criteria（50 次运行唯一顺序）让 loop 可以自动终止。
